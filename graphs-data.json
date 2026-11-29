@@ -146,6 +146,20 @@
    "tri_n": 79,
    "sim_pct": 73.2,
    "tri_pct": 30.4
+  },
+  {
+   "date": "20261128",
+   "tri_hits": 10,
+   "tri_n": 78,
+   "sim_pct": 45.1,
+   "tri_pct": 12.8
+  },
+  {
+   "date": "20261129",
+   "tri_hits": 14,
+   "tri_n": 54,
+   "sim_pct": 76.6,
+   "tri_pct": 25.9
   }
  ],
  "boatrace": [
@@ -197,6 +211,20 @@
    "tri_n": 168,
    "sim_pct": 56.3,
    "tri_pct": 18.5
+  },
+  {
+   "date": "20261128",
+   "tri_hits": 23,
+   "tri_n": 126,
+   "sim_pct": 55.7,
+   "tri_pct": 18.3
+  },
+  {
+   "date": "20261129",
+   "tri_hits": 50,
+   "tri_n": 180,
+   "sim_pct": 100.0,
+   "tri_pct": 27.8
   }
  ]
 }

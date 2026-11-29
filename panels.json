@@ -1,30 +1,29 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "stats": {
-    "hpVisitors": 25,
-    "noteViews": 78,
-    "followers": 11,
-    "date": "2026-11-28"
+    "hpVisitors": 14,
+    "noteViews": 63,
+    "followers": 14,
+    "date": "2026-11-29"
   },
   "results": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "keirin": {
-      "races": 78,
-      "trifectaHits": 10,
-      "exactaHits": 20,
-      "returnRate": 45.1,
-      "simPnl": -37970,
-      "returnRateDiff": -28.1,
+      "races": 54,
+      "trifectaHits": 14,
+      "exactaHits": 25,
+      "returnRate": 76.6,
+      "simPnl": -11200,
+      "returnRateDiff": 31.5,
       "cumulative": {
-        "races": 1644,
-        "trifectaHits": 386,
-        "exactaHits": 667,
-        "returnRate": 67.6,
-        "simPnl": -458710,
-        "totalRaces": 1644
+        "races": 1698,
+        "trifectaHits": 400,
+        "exactaHits": 692,
+        "returnRate": 67.9,
+        "simPnl": -469910,
+        "totalRaces": 1698
       },
       "trend": [
-        77.5,
         73.1,
         76.5,
         112.6,
@@ -37,23 +36,24 @@
         60.8,
         70.5,
         73.2,
-        45.1
+        45.1,
+        76.6
       ]
     },
     "boat": {
-      "races": 126,
-      "trifectaHits": 23,
-      "exactaHits": 50,
-      "returnRate": 55.7,
-      "simPnl": -55630,
-      "returnRateDiff": -0.6,
+      "races": 180,
+      "trifectaHits": 50,
+      "exactaHits": 69,
+      "returnRate": 100.0,
+      "simPnl": -20,
+      "returnRateDiff": 44.3,
       "cumulative": {
-        "races": 1184,
-        "trifectaHits": 235,
-        "exactaHits": 420,
-        "returnRate": 75.6,
-        "simPnl": -283670,
-        "totalRaces": 1184
+        "races": 1364,
+        "trifectaHits": 285,
+        "exactaHits": 489,
+        "returnRate": 78.9,
+        "simPnl": -283690,
+        "totalRaces": 1364
       },
       "trend": [
         81.1,
@@ -63,7 +63,8 @@
         64.3,
         126.9,
         56.3,
-        55.7
+        55.7,
+        100.0
       ]
     }
   }
