@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ボートレースグランプリ2026特集｜AI研究部 予想検証ラボ</title>
+<meta name="description" content="2026年12月15日〜20日・ボートレース大村で開催されるSG第41回グランプリ（賞金王決定戦）の特集ページ。出場確定18選手（トライアル2nd 6名・トライアル1st 12名）と会場データ、AI研究部の検証予告を掲載。優勝戦後は結果もこのページに反映します。">
+<meta property="og:title" content="ボートレースグランプリ2026特集｜AI研究部 予想検証ラボ">
+<meta property="og:description" content="12月15日〜20日・ボートレース大村（ナイター）。出場確定18選手と会場データ、AI研究部の検証予告を掲載。優勝戦後は結果も反映します。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-kenkyubu.github.io/boat-gp2026.html">
+<meta property="og:image" content="https://ai-kenkyubu.github.io/banner-boat.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --bg:#070b1a; --panel:#0e1530; --panel2:#111a3d;
+    --cyan:#22d3ee; --violet:#a78bfa; --green:#34d399;
+    --text:#e8ecf8; --muted:#9aa7c7; --line:#23305e;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;line-height:1.7}
+  a{color:var(--cyan)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 16px 64px}
+  section{margin-top:40px}
+  h2{font-size:1.25rem;border-left:4px solid var(--cyan);padding-left:10px;margin-bottom:14px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+  table{width:100%;border-collapse:collapse;font-size:.95rem}
+  th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  th{color:var(--muted);font-weight:600;white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  .score{font-weight:700;color:var(--green);white-space:nowrap}
+  .note-small{color:var(--muted);font-size:.85rem}
+  .badge{display:inline-block;background:var(--panel2);border:1px solid var(--violet);color:var(--violet);border-radius:999px;padding:0 10px;font-size:.75rem;margin-left:8px}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center}
+  .back{margin-top:20px;display:inline-block}
+  @media (max-width:640px){ table{font-size:.85rem} th,td{padding:6px} }
+.ic{width:1.05em;height:1.05em;vertical-align:-.17em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* === GP2026 feature hero === */
+.gp-hero{margin-top:22px;text-align:center;border-radius:18px;padding:40px 20px 34px;position:relative;overflow:hidden;
+  background:radial-gradient(ellipse 90% 120% at 50% -20%,rgba(167,139,250,.35),transparent 60%),radial-gradient(ellipse 70% 100% at 85% 110%,rgba(52,211,153,.22),transparent 60%),radial-gradient(ellipse 70% 100% at 15% 110%,rgba(34,211,238,.22),transparent 60%),var(--panel);
+  border:2px solid var(--cyan);box-shadow:0 0 34px rgba(34,211,238,.28),inset 0 0 44px rgba(167,139,250,.10)}
+.gp-hero::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--cyan),var(--violet),var(--green))}
+.gp-kicker{display:inline-block;font-weight:800;letter-spacing:.28em;font-size:.8rem;color:var(--bg);background:linear-gradient(90deg,var(--cyan),var(--green));border-radius:999px;padding:3px 16px 3px 19px}
+.gp-hero h1{font-size:2.6rem;line-height:1.25;letter-spacing:.04em;margin-top:16px;font-weight:900}
+.gp-hero h1 .grad{background:linear-gradient(90deg,var(--cyan),var(--violet),var(--green));-webkit-background-clip:text;background-clip:text;color:transparent}
+.gp-meta{margin-top:10px;font-size:1.12rem;font-weight:700}
+.gp-meta .venue{color:var(--cyan)}
+.gp-count{margin-top:20px;color:var(--muted);font-size:1rem;letter-spacing:.12em}
+.gp-count .num{display:block;font-size:3.6rem;line-height:1.1;font-weight:900;letter-spacing:0;background:linear-gradient(90deg,var(--cyan),var(--green));-webkit-background-clip:text;background-clip:text;color:transparent}
+.gp-count .unit{font-size:1.3rem;font-weight:800;color:var(--text)}
+.specs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:.85rem}
+.chip b{color:var(--green)}
+.gplinks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.gplink{display:block;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:16px 18px;color:var(--text);text-decoration:none;transition:transform .2s ease,border-color .2s ease}
+.gplink:hover{transform:translateY(-3px);border-color:var(--cyan)}
+.gplink b{display:block;font-size:1rem;margin-bottom:4px}
+.gplink span{color:var(--muted);font-size:.85rem}
+.gplink .arrow{color:var(--cyan);font-weight:700}
+
+/* responsive polish 2026-11-24 */
+img{max-width:100%}
+html,body{overflow-x:clip}
+@media(max-width:640px){
+h1{font-size:1.4rem}
+.gp-hero{padding:30px 14px 26px}
+.gp-hero h1{font-size:1.9rem}
+.gp-count .num{font-size:2.7rem}
+h2{font-size:1.15rem}
+table{font-size:13px}
+}
+</style>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b0f1a">
+<link rel="apple-touch-icon" href="/icon-192.png">
+</head>
+<body>
+<a href="/portal/" style="display:block;text-align:center;padding:12px 10px;background:linear-gradient(92deg,#0e4d7a,#3b2a7a);color:#fff;font-weight:900;font-size:16px;text-decoration:none;letter-spacing:.05em;position:relative;z-index:99"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg> AI研究部ポータル TOPへ →</a>
+<div class="wrap">
+
+  <div class="gp-hero">
+    <span class="gp-kicker">SPECIAL FEATURE</span>
+    <h1>ボートレースグランプリ2026 <span class="grad">特集</span></h1>
+    <p class="gp-meta">SG第41回グランプリ（賞金王決定戦）<br>2026年12月15日（火）〜12月20日（日）開催 ／ <span class="venue">ボートレース大村</span>（ナイター）</p>
+    <p class="gp-count" id="gp-count-wrap">開催まで あと<span class="num"><span id="gp-count">15</span><span class="unit"> 日</span></span></p>
+    <p class="note-small" style="margin-top:14px">その年の獲得賞金ランキング上位18名が集う、競艇の頂点を決める一戦。優勝賞金は1億1,000万円です。出場18選手と会場データをまとめました。</p>
+  </div>
+  <a class="back" href="boat.html">← 競艇トップに戻る</a>
+
+  <section>
+    <h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M8.8 13.6L7 21l5-2.6L17 21l-1.8-7.4"/></svg> 出場選手（18名・確定）</h2>
+    <div class="panel">
+      <p>出場枠は、SGチャレンジカップ（常滑、2026年11月24日〜29日）終了時点の獲得賞金ランキング上位18名。<strong>2026年11月29日のチャレンジカップ終了をもって、全18名が確定しました。</strong>賞金上位6名は12月17日開始のトライアル2ndから、7位以下の12名はトライアル1stから出場します。</p>
+      <p class="note-small" style="margin-top:8px">トライアル2ndから出場（賞金上位6名）</p>
+      <table style="margin-top:8px">
+        <tr><th>氏名</th><th>登録番号</th><th>支部</th><th>級別</th><th>備考</th></tr>
+        <tr><td>峰 竜太</td><td>4320</td><td>佐賀</td><td>A1</td><td>賞金ランク上位。トライアル2nd初戦は1枠</td></tr>
+        <tr><td>山田 康二</td><td>4500</td><td>佐賀</td><td>A1</td><td>トライアル2nd初戦は1枠。SGダービー優勝</td></tr>
+        <tr><td>池田 浩二</td><td>3941</td><td>愛知</td><td>A1</td><td>チャレンジカップ優勝戦2着</td></tr>
+        <tr><td>定松 勇樹</td><td>5121</td><td>佐賀</td><td>A1</td><td>SGオーシャンカップ優勝</td></tr>
+        <tr><td>丸野 一樹</td><td>4686</td><td>滋賀</td><td>A1</td><td>SGオールスター優勝</td></tr>
+        <tr><td>白井 英治</td><td>3897</td><td>山口</td><td>A1</td><td>G1優勝4回（2026年11月20日現在）</td></tr>
+      </table>
+      <p class="note-small" style="margin-top:12px">トライアル1stから出場（12名）</p>
+      <table style="margin-top:8px">
+        <tr><th>氏名</th><th>登録番号</th><th>支部</th><th>級別</th><th>備考</th></tr>
+        <tr><td>吉田 拡郎</td><td>4166</td><td>岡山</td><td>A1</td><td>賞金ランク7位。SGグランドチャンピオン優勝</td></tr>
+        <tr><td>宮之原 輝紀</td><td>4939</td><td>東京</td><td>A1</td><td>賞金ランク8位。チャレンジカップでSG初優勝し、賞金1億883万9,000円でグランプリ初出場</td></tr>
+        <tr><td>馬場 貴也</td><td>4262</td><td>滋賀</td><td>A1</td><td>G1大村・海の王者決定戦優勝</td></tr>
+        <tr><td>茅原 悠紀</td><td>4418</td><td>岡山</td><td>A1</td><td>G1尼崎センプルカップ優勝</td></tr>
+        <tr><td>上條 暢嵩</td><td>4719</td><td>大阪</td><td>A1</td><td></td></tr>
+        <tr><td>宮地 元輝</td><td>4445</td><td>佐賀</td><td>A1</td><td>チャレンジカップ優勝戦出場</td></tr>
+        <tr><td>新田 雄史</td><td>4344</td><td>三重</td><td>A1</td><td>G1東海地区選手権優勝</td></tr>
+        <tr><td>毒島 誠</td><td>4238</td><td>群馬</td><td>A1</td><td>SG優勝通算10回（2026年11月20日現在）</td></tr>
+        <tr><td>桐生 順平</td><td>4444</td><td>埼玉</td><td>A1</td><td></td></tr>
+        <tr><td>西山 貴浩</td><td>4371</td><td>福岡</td><td>A1</td><td></td></tr>
+        <tr><td>平本 真之</td><td>4337</td><td>愛知</td><td>A1</td><td>チャレンジカップ優勝戦出場</td></tr>
+        <tr><td>山口 剛</td><td>4205</td><td>広島</td><td>A1</td><td>前年（第40回）グランプリ覇者</td></tr>
+      </table>
+      <p class="note-small" style="margin-top:12px">出典：中日スポーツ（2026年11月29日、チャレンジカップ終了後のグランプリ出場18選手の報道）。登録番号・支部・級別と主な実績は、当サイトの選手データ（獲得賞金ランキング2026年11月20日現在ほか）に基づきます。各選手の詳しいデータは<a href="boat-riders.html">競艇 選手データ</a>に掲載しています。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg> 会場：ボートレース大村</h2>
+    <div class="panel">
+      <div class="specs"><span class="chip">水質 <b>海水</b></span><span class="chip">1号艇 1着率（当サイト検証） <b>66.7%</b></span><span class="chip">三連単 平均配当（同） <b>9,053円</b></span></div>
+      <p>大村湾の穏やかな水面で、イン有利の代表格とされる競艇場です。グランプリはナイター開催で行われます。</p>
+      <p class="note-small" style="margin-top:8px">当サイトの検証データ（対象36レース）：1号艇1着率66.7%、1号艇3着内率80.6%、三連単平均配当9,053円、中央値1,865円、最高配当76,650円。各地の水面特性は<a href="venues-boat.html">競艇場データ</a>にまとめています。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3h5"/><path d="M10.5 3v5.2L5.2 18a2.3 2.3 0 0 0 2 3.5h9.6a2.3 2.3 0 0 0 2-3.5L13.5 8.2V3"/><path d="M7.6 14.5h8.8"/></svg> AI研究部の検証について</h2>
+    <div class="panel">
+      <p>AI研究部では、ボートレースグランプリ2026の開催期間中も通常の開催と同じ進め方で検証します。レース前にAI予想を公開し、レース後に実際の結果と照らし合わせて、的中・不的中をそのまま記録します。優勝戦（12月20日）後は、結果をこのページの結果セクションにも反映します。</p>
+      <p class="note-small" style="margin-top:8px">毎日の予想と検証の記録は、競艇トップページと note「競艇の検証記録」でも公開しています。</p>
+    </div>
+  </section>
+
+  <section id="result">
+    <h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21.5v-19"/><path d="M5 4.5c4-2.2 7 1.8 14 0v8.5c-7 1.8-10-2.2-14 0"/></svg> 結果</h2>
+    <div class="panel">
+      <p>結果は優勝戦後（2026年12月20日）に掲載します。AI予想と実際の着順、検証結果をこのセクションに追加します。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.4.4l3-3a5 5 0 0 0-7-7l-1.8 1.8"/><path d="M14 10a5 5 0 0 0-7.4-.4l-3 3a5 5 0 0 0 7 7l1.8-1.8"/></svg> 関連ページ</h2>
+    <div class="gplinks">
+      <a class="gplink" href="boat-riders.html"><b>競艇 選手データ <span class="arrow">›</span></b><span>グランプリ出場選手のデータ、全国勝率トップ10、注目選手の選出理由を掲載。毎週水曜更新。</span></a>
+      <a class="gplink" href="venues-boat.html"><b>競艇場データ <span class="arrow">›</span></b><span>全国24場の水質と特徴に、当サイトの検証データから計算した場別統計をまとめています。</span></a>
+      <a class="gplink" href="boat.html"><b>競艇トップ・ダッシュボード <span class="arrow">›</span></b><span>AI予想の検証成績（的中率・回収率）の累計と、日別のグラフはこちら。</span></a>
+    </div>
+  </section>
+
+  <footer>
+    AI研究部｜AI予想の全レース検証データを毎日公開しています<br>
+    運営：AI研究部（AIを使用して運営しています）<br>
+    <a href="boat.html">競艇トップ</a> ／ <a href="https://note.com/calm_dbai">note</a> ／ <a href="https://x.com/nukodbai">X</a>
+  </footer>
+
+</div>
+<script>
+(function(){
+  var target = new Date('2026-12-15T00:00:00+09:00');
+  var days = Math.ceil((target - new Date()) / 86400000);
+  var wrap = document.getElementById('gp-count-wrap');
+  var num = document.getElementById('gp-count');
+  if(!wrap || !num) return;
+  if(days > 0){ num.textContent = days; }
+  else if(days === 0){ wrap.textContent = '本日開幕'; }
+  else if(days <= 5){ wrap.textContent = '開催中です（結果は優勝戦後に掲載）'; }
+  else { wrap.textContent = '開催は終了しました（結果は下記セクションに掲載）'; }
+})();
+</script>
+<script data-goatcounter="https://ai-kenkyubu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
