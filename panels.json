@@ -1,30 +1,29 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "stats": {
-    "hpVisitors": 14,
-    "noteViews": 63,
-    "followers": 14,
-    "date": "2026-11-29"
+    "hpVisitors": 18,
+    "noteViews": 113,
+    "followers": 16,
+    "date": "2026-11-30"
   },
   "results": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "keirin": {
-      "races": 54,
+      "races": 63,
       "trifectaHits": 14,
       "exactaHits": 25,
-      "returnRate": 76.6,
-      "simPnl": -11200,
-      "returnRateDiff": 31.5,
+      "returnRate": 57.6,
+      "simPnl": -22980,
+      "returnRateDiff": -19.0,
       "cumulative": {
-        "races": 1698,
-        "trifectaHits": 400,
-        "exactaHits": 692,
-        "returnRate": 67.9,
-        "simPnl": -469910,
-        "totalRaces": 1698
+        "races": 1761,
+        "trifectaHits": 414,
+        "exactaHits": 717,
+        "returnRate": 67.5,
+        "simPnl": -492890,
+        "totalRaces": 1761
       },
       "trend": [
-        73.1,
         76.5,
         112.6,
         64.3,
@@ -37,23 +36,24 @@
         70.5,
         73.2,
         45.1,
-        76.6
+        76.6,
+        57.6
       ]
     },
     "boat": {
-      "races": 180,
-      "trifectaHits": 50,
-      "exactaHits": 69,
-      "returnRate": 100.0,
-      "simPnl": -20,
-      "returnRateDiff": 44.3,
+      "races": 144,
+      "trifectaHits": 29,
+      "exactaHits": 65,
+      "returnRate": 80.3,
+      "simPnl": -28100,
+      "returnRateDiff": -19.7,
       "cumulative": {
-        "races": 1364,
-        "trifectaHits": 285,
-        "exactaHits": 489,
-        "returnRate": 78.9,
-        "simPnl": -283690,
-        "totalRaces": 1364
+        "races": 1508,
+        "trifectaHits": 314,
+        "exactaHits": 554,
+        "returnRate": 79.0,
+        "simPnl": -311790,
+        "totalRaces": 1508
       },
       "trend": [
         81.1,
@@ -64,7 +64,8 @@
         126.9,
         56.3,
         55.7,
-        100.0
+        100.0,
+        80.3
       ]
     }
   }
