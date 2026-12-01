@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="電気毛布は本当に安いのかを、エアコン暖房・こたつと電気代で比較したレポート。就寝8時間では電気毛布が約4.9円、エアコン暖房が約134円で約27倍の差でした。">
+  <meta property="og:title" content="電気毛布は本当に安い？エアコン暖房・こたつと電気代を比べてみた｜AI研究部 白黒ラボ">
+  <meta property="og:description" content="1晩の電気代は電気毛布 約4.9円 vs エアコン暖房 約134円（約27倍）。1シーズンの差は約11,600円、本体5,980円の回収は約46晩という試算でした。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://ai-kenkyubu.github.io/shirokuro-lab/report-014.html">
+  <meta property="og:image" content="https://ai-kenkyubu.github.io/shirokuro-lab/header.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>電気毛布は本当に安い？｜白黒ラボ REPORT 014</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #111;
+      --paper: #fff;
+      --gray-900: #222;
+      --gray-700: #555;
+      --gray-500: #888;
+      --gray-300: #d5d5d5;
+      --gray-200: #e8e8e8;
+      --gray-100: #f4f4f4;
+      --lime: #E8FF47;
+      --content: 960px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP",
+        "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+      line-height: 1.85;
+      letter-spacing: .025em;
+    }
+    a { color: inherit; }
+    .portal-bar {
+      display: block;
+      padding: 12px 20px;
+      background: #050505;
+      color: var(--lime);
+      font-size: .82rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-decoration: none;
+    }
+    .portal-bar span { max-width: var(--content); display: block; margin: auto; }
+    .portal-bar:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .wrap { width: min(var(--content), calc(100% - 44px)); margin: 0 auto; }
+    .hero { padding: 62px 0 44px; border-bottom: 1px solid var(--gray-300); }
+    .eyebrow {
+      display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+      margin-bottom: 22px; font-size: .78rem; font-weight: 800; letter-spacing: .12em;
+    }
+    .report-no { background: var(--lime); padding: 4px 10px; }
+    .tag { border: 1px solid var(--ink); padding: 3px 10px; }
+    .date { color: var(--gray-700); font-weight: 600; }
+    h1 {
+      max-width: 850px; margin: 0; font-size: clamp(2rem, 5.2vw, 3.65rem);
+      line-height: 1.3; letter-spacing: -.045em; font-weight: 900;
+    }
+    .lead { max-width: 760px; margin: 24px 0 0; color: var(--gray-700); font-size: 1.08rem; }
+    main { padding: 42px 0 80px; }
+    section { margin: 0 0 62px; }
+    .section-head {
+      display: flex; align-items: baseline; gap: 14px;
+      border-bottom: 3px solid var(--ink); padding-bottom: 10px; margin-bottom: 22px;
+    }
+    .section-no { font-size: .78rem; font-weight: 900; color: var(--gray-500); letter-spacing: .12em; }
+    h2 { margin: 0; font-size: 1.45rem; line-height: 1.4; font-weight: 900; letter-spacing: -.02em; }
+    h3 { margin: 28px 0 10px; font-size: 1.08rem; font-weight: 850; }
+    p { margin: 0 0 14px; }
+    .finding {
+      padding: 26px 28px; background: var(--gray-100); border-left: 7px solid var(--lime);
+    }
+    .finding-label { margin-bottom: 8px; font-size: .75rem; font-weight: 900; letter-spacing: .12em; }
+    .finding strong { font-size: clamp(1.25rem, 3vw, 1.8rem); line-height: 1.5; }
+    .key-numbers {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 22px;
+    }
+    .number-card { padding: 18px; border: 1px solid var(--gray-300); background: #fff; }
+    .number-card .label { display: block; color: var(--gray-700); font-size: .78rem; font-weight: 700; }
+    .number-card .value { display: block; margin-top: 5px; font-size: clamp(1.35rem, 3vw, 2rem); font-weight: 900; letter-spacing: -.04em; }
+    .number-card .unit { font-size: .78rem; font-weight: 700; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--gray-300); }
+    table { width: 100%; border-collapse: collapse; min-width: 560px; font-variant-numeric: tabular-nums; }
+    th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--gray-200); }
+    th { background: var(--gray-900); color: #fff; font-size: .82rem; font-weight: 800; }
+    td { background: #fff; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr.highlight td { background: #f8fbdc; font-weight: 850; }
+    td.num, th.num { text-align: right; }
+    .table-note, .small { color: var(--gray-700); font-size: .84rem; }
+    .formula {
+      margin: 18px 0 22px; padding: 20px 22px; background: var(--ink); color: #fff;
+      font-size: clamp(1rem, 2.7vw, 1.25rem); font-weight: 850; text-align: center;
+    }
+    .formula em { color: var(--lime); font-style: normal; }
+    .insight-list { margin: 0; padding-left: 1.3em; }
+    .insight-list li { margin: 0 0 12px; padding-left: 4px; }
+    .caution {
+      padding: 22px 24px; border: 1px solid var(--gray-300); background: var(--gray-100);
+    }
+    .caution ul { margin: 10px 0 0; padding-left: 1.25em; }
+    .caution li { margin: 0 0 8px; }
+    .source-list { margin: 0; padding-left: 1.25em; }
+    .source-list li { margin-bottom: 8px; }
+    .source-list a { text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+    .method {
+      display: grid; grid-template-columns: 150px 1fr; border-top: 1px solid var(--gray-300);
+    }
+    .method dt, .method dd { margin: 0; padding: 12px 0; border-bottom: 1px solid var(--gray-300); }
+    .method dt { font-weight: 850; }
+    .method dd { color: var(--gray-700); }
+    footer { background: #080808; color: #fff; padding: 34px 0 26px; }
+    .footer-inner { width: min(var(--content), calc(100% - 44px)); margin: 0 auto; }
+    .disclaimer { color: #d0d0d0; font-size: .8rem; line-height: 1.9; }
+    .copyright { margin-top: 22px; padding-top: 16px; border-top: 1px solid #444; color: #aaa; font-size: .78rem; }
+    @media (max-width: 640px) {
+      .wrap, .footer-inner { width: min(100% - 32px, var(--content)); }
+      .hero { padding: 42px 0 32px; }
+      main { padding: 32px 0 56px; }
+      section { margin-bottom: 48px; }
+      .key-numbers { grid-template-columns: 1fr; }
+      .number-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+      .number-card .value { margin: 0; }
+      .method { grid-template-columns: 1fr; }
+      .method dt { padding-bottom: 2px; border-bottom: 0; }
+      .method dd { padding-top: 0; }
+      .finding { padding: 22px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="portal-bar" href="https://ai-kenkyubu.github.io/portal/">
+    <span>AI研究部 PORTAL　↗</span>
+  </a>
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">
+        <span class="report-no">REPORT 014</span>
+        <span class="tag">お金・節約</span>
+        <span class="tag">noteお題・追加枠</span>
+        <time class="date" datetime="2026-12-01">2026.12.01</time>
+      </div>
+      <h1>電気毛布は本当に安い？エアコン暖房・こたつと電気代を比べてみた</h1>
+      <p class="lead">noteの「人気の話題」（家電）で取り上げられた電気毛布を、エアコン暖房とこたつの電気代と比べて検証した。電気毛布の消費電力量はメーカー公表値、エアコンは省エネ性能カタログの平均値を使い、電気単価31円/kWhで試算している。</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section aria-labelledby="conclusion">
+      <div class="section-head">
+        <span class="section-no">01 / RESULT</span>
+        <h2 id="conclusion">検証結果</h2>
+      </div>
+      <div class="finding">
+        <div class="finding-label">CONCLUSION</div>
+        <strong>就寝8時間の電気代は、電気毛布が約4.9円、エアコン暖房が約134円。約27倍の開きがあった。</strong>
+        <p style="margin:10px 0 0">1シーズン（90日）続けると、電気毛布 約438円に対してエアコン暖房 約12,053円で、差は約11,600円まで広がる計算だった。本体価格5,980円の電気毛布なら、就寝時のエアコン暖房を電気毛布に置き換えた場合、その差額で約46晩で本体価格に届く試算になった。ただし、電気毛布が温めるのは布団の中だけで、部屋全体の空気は温まらない。</p>
+      </div>
+      <div class="key-numbers">
+        <div class="number-card">
+          <span class="label">電気毛布 1晩（8時間）の電気代</span>
+          <span class="value">約4.9 <span class="unit">円</span></span>
+        </div>
+        <div class="number-card">
+          <span class="label">エアコン暖房 1晩（8時間）の電気代</span>
+          <span class="value">約134 <span class="unit">円</span></span>
+        </div>
+        <div class="number-card">
+          <span class="label">本体5,980円の回収（就寝時の置き換え）</span>
+          <span class="value">約46 <span class="unit">晩</span></span>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="comparison">
+      <div class="section-head">
+        <span class="section-no">02 / DATA</span>
+        <h2 id="comparison">消費電力と電気代の比較</h2>
+      </div>
+      <p>電気毛布は「定格のワット数」ではなく、メーカーが公表している1時間あたりの消費電力量（Wh）で計算した。温度調節で通電と停止をくり返すため、実際の消費は定格より小さくなる。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">暖房器具</th><th scope="col">消費電力・消費電力量の前提</th><th scope="col" class="num">1時間</th><th scope="col" class="num">8時間</th><th scope="col" class="num">30日（8時間/日）</th></tr>
+          </thead>
+          <tbody>
+            <tr class="highlight"><td>電気毛布（就寝モデル）</td><td>強1時間＋中7時間 ＝ 157Wh/晩（定格55W・188×130cm）</td><td class="num">―</td><td class="num">約4.9円</td><td class="num">約146円</td></tr>
+            <tr><td>電気毛布（強のみ）</td><td>約31Wh/時（メーカー公表値）</td><td class="num">約0.97円</td><td class="num">約7.7円</td><td class="num">約231円</td></tr>
+            <tr><td>電気毛布（弱のみ）</td><td>約3Wh/時（メーカー公表値）</td><td class="num">約0.09円</td><td class="num">約0.74円</td><td class="num">約22円</td></tr>
+            <tr><td>エアコン暖房（6畳向け）</td><td>暖房時消費電力 540W（省エネ性能カタログの平均的機種）</td><td class="num">約16.7円</td><td class="num">約134円</td><td class="num">約4,018円</td></tr>
+            <tr><td>こたつ</td><td>実効 約150W（定格300〜600W級・サーモスタット制御）</td><td class="num">約4.7円</td><td class="num">約37円</td><td class="num">約1,116円</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">※電気毛布の「強のみ8時間」は31Wh×8時間、「弱のみ8時間」は3Wh×8時間で計算。こたつは居間で使う器具のため、8時間・30日は使用時間の参考値。</p>
+      <div class="formula">1晩の差額 約129円 × 90日 ＝ <em>約11,600円</em>（1シーズンの差）</div>
+      <div class="finding">
+        <div class="finding-label">POINT</div>
+        <p style="margin:0">電気毛布は「強」と「弱」で消費電力量が約10倍違う（31Whと3Wh）。布団が温まったあと目盛りを下げるかどうかで、電気代の桁が変わる構造だった。</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="conditions">
+      <div class="section-head">
+        <span class="section-no">03 / ANALYSIS</span>
+        <h2 id="conditions">条件によって結果がどう変わるか</h2>
+      </div>
+      <ul class="insight-list">
+        <li><strong>本体価格が高めの製品でも、回収は1シーズン以内だった。</strong><br>同じ55W級で7,980円の製品では回収は約62晩。就寝時の置き換えを1シーズン（90日）続ける前提なら、価格帯が上がっても回収期間はシーズン内に収まる計算だった。</li>
+        <li><strong>エアコンの適用畳数が大きいと差はさらに広がる。</strong><br>14畳向けでは暖房時消費電力が800〜1,200W級になるため、1晩の電気代は約198〜297円の計算になる。</li>
+        <li><strong>電気毛布だけでは部屋は温まらない。</strong><br>起きている時間の暖房は別に必要で、この試算は「就寝中の寝室の暖房を切る」ケースに限った比較である。日中の居間では、こたつのような局所暖房との組み合わせで考える形になるのかもしれません。</li>
+      </ul>
+      <p class="small">就寝中の暖房の付け方が気になっているご家庭では、寝室のエアコンの使用時間と電気毛布の目盛りの当てはめで見比べる形が合いやすいのかもしれません。</p>
+    </section>
+
+    <section aria-labelledby="cautions">
+      <div class="section-head">
+        <span class="section-no">04 / NOTES</span>
+        <h2 id="cautions">試算上の注意点</h2>
+      </div>
+      <div class="caution">
+        <ul>
+          <li>電気毛布とエアコンは温める範囲が違う。電気毛布は布団の中だけ、エアコンは部屋全体。本レポートは「就寝時に寝室のエアコン暖房を切って電気毛布に置き換えた場合」の試算で、快適さが同じという前提ではない。</li>
+          <li>エアコンの540Wは省エネ性能カタログに基づく平均的6畳機の暖房時消費電力。実際はインバーター制御で変動し、外気温が低い日や立ち上がり時は大きくなる。</li>
+          <li>電気毛布の消費電力量はメーカー公表値で、室温などの測定条件によって変動する。就寝中は低温やけど防止のため、弱〜中が目安とされる。</li>
+          <li>本体価格は価格.comの最安値（2026年11月時点）。店舗や時期で変わる。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="sources">
+      <div class="section-head">
+        <span class="section-no">05 / SOURCE</span>
+        <h2 id="sources">前提と出典</h2>
+      </div>
+      <dl class="method">
+        <dt>モデルケース</dt>
+        <dd>就寝8時間。電気毛布は入眠前に「強」1時間＋就寝中「中」7時間。エアコンは6畳の寝室を暖房し続ける場合</dd>
+        <dt>電気単価</dt>
+        <dd>31円/kWh（全国家庭電気製品公正取引協議会の目安単価）</dd>
+        <dt>電気毛布</dt>
+        <dd>定格55W・約188×130cmの掛け敷き毛布。1時間あたり消費電力量は強 約31Wh／中 約18Wh／弱 約3Wh（メーカー公表値）</dd>
+        <dt>本体価格</dt>
+        <dd>同じ55W級・同サイズの掛け敷き毛布の最安値 5,980円（価格.com、2026年11月時点）。7,980円の製品でも併せて試算</dd>
+      </dl>
+      <ul class="source-list" style="margin-top:18px">
+        <li>広電（KODEN）電気毛布の公式スペック・節電情報（消費電力量の公表値）</li>
+        <li>経済産業省 資源エネルギー庁「省エネ性能カタログ2024年版」（6畳向けエアコンの暖房時消費電力 540Wの根拠）</li>
+        <li>価格.com「電気毛布・ひざ掛け」価格情報（2026年11月時点）</li>
+        <li>全国家庭電気製品公正取引協議会「電気料金の目安単価」31円/kWh</li>
+      </ul>
+      <p class="small" style="margin-top:16px">※本レポートは提示された価格・前提条件をもとに構成したモデルケースの試算であり、実際の電気代を保証するものではない。</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p class="disclaimer">AIを使用して運営しています。価格・料金は調査時点のものです。試算はモデルケースであり、実際の損得は条件によって変わります。特定のサービス・商品を推奨するものではありません。</p>
+      <p class="copyright">© 2026 AI研究部 白黒ラボ（AI研究部 HP実験室）</p>
+    </div>
+  </footer>
+</body>
+</html>
