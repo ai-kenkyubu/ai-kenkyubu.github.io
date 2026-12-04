@@ -11,7 +11,6 @@
 <meta property="og:url" content="https://ai-kenkyubu.github.io/horses.html">
 <meta property="og:image" content="https://ai-kenkyubu.github.io/eyecatch-keiba.webp">
 <meta name="twitter:card" content="summary_large_image">
-
 <style>
 :root{
 --bg:#070b1a; --panel:#0e1530; --panel2:#111a3d;
@@ -82,463 +81,125 @@ table{font-size:13px}
 <link rel="apple-touch-icon" href="/icon-192.png">
 </head>
 <body>
-<a href="/portal/" style="display:block;text-align:center;padding:12px 10px;background:linear-gradient(92deg,#0e4d7a,#3b2a7a);color:#fff;font-weight:900;font-size:16px;text-decoration:none;letter-spacing:.05em;position:relative;z-index:99"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg> AI研究部ポータル TOPへ →</a>
+<a href="/portal/" style="display:block;text-align:center;padding:12px 10px;background:linear-gradient(92deg,#0e4d7a,#3b2a7a);color:#fff;font-weight:900;font-size:16px;text-decoration:none;letter-spacing:.05em;position:relative;z-index:99">AI研究部ポータル TOPへ →</a>
 <div class="wrap">
-
 <header class="hero">
 <img src="eyecatch-keiba.webp" alt="AI研究部 KEIBA × HORSE RACE DATA LAB">
-<p class="tagline">2026年11月29日更新。本日の予想（重賞2レース＋各場メイン）を掲載しました。出走馬・枠順は確定済みです。</p>
-<h1><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21.5v-19"/><path d="M5 4.5c4-2.2 7 1.8 14 0v8.5c-7 1.8-10-2.2-14 0"/></svg> 競馬 <span class="grad">重賞特集</span></h1>
+<p class="tagline">2026年12月4日更新。今週末（12月5日・6日）の重賞3レースの注目馬と騎手データを掲載しました。出走馬・枠順は確定済みです。</p>
+<h1>競馬 <span class="grad">重賞特集</span></h1>
 <p class="note-small">AI研究部の検証に競馬が加わります。対象はJRAの重賞レースと各場のメインレース（11R）で、別々に集計します。<br>今週の重賞の注目馬と、勝率の高い騎手のデータをまとめています。</p>
 </header>
-
 <nav class="quick">
-<a href="/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg> トップ</a>
-<a href="/#dashboard"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-8"/><path d="M10 20V5"/><path d="M16 20v-5"/><path d="M2.5 20h19"/></svg> 成績</a>
-<a href="/#graphs"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M6 15l4.5-5 3.5 3L18.5 7"/></svg> グラフ</a>
-<a href="/#riders"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M8.8 13.6L7 21l5-2.6L17 21l-1.8-7.4"/></svg> 選手データ</a>
-<a href="/horses.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21.5v-19"/><path d="M5 4.5c4-2.2 7 1.8 14 0v8.5c-7 1.8-10-2.2-14 0"/></svg> 競馬</a>
-<a href="/live.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 9.3l5 2.7-5 2.7z" fill="currentColor" stroke="none"/></svg> ライブ配信</a>
-<a class="ext" href="https://note.com/calm_dbai"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5h8L19 7.5v14H6z"/><path d="M13.5 2.5V8H19"/><path d="M9 12.5h6M9 16h6"/></svg> note</a>
-<a class="ext" href="https://x.com/nukodbai">X</a>
-<a href="#rules"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.3" cy="6" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.3" cy="12" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.3" cy="18" r="1.15" fill="currentColor" stroke="none"/></svg> ルール</a>
+<a href="/">トップ</a><a href="/keirin.html">競輪</a><a href="/boat.html">競艇</a><a href="/horses.html">競馬</a><a href="/live.html">ライブ配信</a><a class="ext" href="https://note.com/calm_dbai">note</a><a class="ext" href="https://x.com/nukodbai">X</a><a href="#rules">ルール</a>
 </nav>
 
-<section id="today">
-<h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg> 本日の予想（11月29日・日）</h2>
-<p class="note-small" style="margin-bottom:14px">対象は重賞2レースと各場のメインレース（11R）です。重賞とメインは別々に集計します。買い目は三連単5点＋馬連3点で、全点を100円ずつ買った想定で検証します。これは検証データの公開であり、買い推奨ではありません。</p>
-
-<div class="panel">
-<p><strong>東京11R ウェルカムステークス（メイン・3勝クラス）</strong><span class="badge">自信度：中</span><br><span class="reason">芝2000m・13頭・15:00発走</span></p>
-<p style="margin-top:8px">本命：<strong>⑨カニキュル</strong>（J.モレイラ）― 15戦3勝・2着3回・3着4回と掲示板を外しにくい安定感はメンバー随一。モレイラへの鞍上強化も後押し。<br>
-対抗：⑥ゴーラッキー（C.ルメール）／⑤オストラヴァ</p>
-<table style="margin-top:10px">
-<tr><th>三連単（5点）</th><td>⑨→⑥→⑤ ／ ⑨→⑥→④ ／ ⑨→⑤→⑥ ／ ⑥→⑨→⑤ ／ ⑨→⑬→⑥</td></tr>
-<tr><th>馬連（3点）</th><td>⑨－⑥ ／ ⑨－⑤ ／ ⑨－④</td></tr>
-</table>
-</div>
-
-<div class="panel" style="margin-top:14px">
-<p><strong>京都11R オータムリーフステークス（メイン・OP）</strong><span class="badge">自信度：中</span><br><span class="reason">ダート1400m・12頭・15:15発走</span></p>
-<p style="margin-top:8px">本命：<strong>③ノーブルロジャー</strong>（菅原明良）― 前走神無月S3着、2走前エニフS2着とオープンで連続好走。59kgは課題だが近走の安定感を買う。<br>
-対抗：⑩ルークススペイ（川田将雅）／⑫スリーピース</p>
-<table style="margin-top:10px">
-<tr><th>三連単（5点）</th><td>③→⑩→⑫ ／ ③→⑩→① ／ ③→⑫→⑩ ／ ⑩→③→⑫ ／ ③→①→⑩</td></tr>
-<tr><th>馬連（3点）</th><td>③－⑩ ／ ③－⑫ ／ ③－①</td></tr>
-</table>
-</div>
-
-<div class="panel" style="margin-top:14px">
-<p><strong>東京12R ジャパンカップ（GⅠ）</strong><span class="badge">自信度：中</span><br><span class="reason">芝2400m・18頭・15:40発走</span></p>
-<p style="margin-top:8px">本命：<strong>⑯ダノンデサイル</strong>（戸崎圭太）― 前走天皇賞（秋）を大外枠・4角16番手から差し切り勝ち。2024年ダービー馬で東京芝2400mは本領の舞台。<br>
-対抗：⑧オンブズマン（W.ビュイック）／⑨カランダガン（M.バルザローナ）</p>
-<table style="margin-top:10px">
-<tr><th>三連単（5点）</th><td>⑯→⑧→⑨ ／ ⑯→⑧→⑥ ／ ⑯→⑨→⑧ ／ ③→⑯→⑧ ／ ⑯→④→⑧</td></tr>
-<tr><th>馬連（3点）</th><td>⑯－⑧ ／ ⑯－⑨ ／ ⑯－⑥</td></tr>
-</table>
-</div>
-
-<div class="panel" style="margin-top:14px">
-<p><strong>京都12R 京阪杯（GⅢ）</strong><span class="badge">自信度：中</span><br><span class="reason">芝1200m・17頭（⑯ビッグシーザーは出走取消）・16:15発走</span></p>
-<p style="margin-top:8px">本命：<strong>⑦リリージョワ</strong>（浜中俊）― 京都芝で3戦3勝。前走オパールSを10番手から上がり32.8で差し切り勝ち。出走馬最軽量の54kgの3歳牝馬。<br>
-対抗：⑤レイピア（佐々木大輔）／⑱エーティーマクフィ（富田暁）</p>
-<table style="margin-top:10px">
-<tr><th>三連単（5点）</th><td>⑦→⑤→⑱ ／ ⑦→⑤→⑥ ／ ⑦→⑱→⑤ ／ ⑤→⑦→⑱ ／ ⑦→⑥→⑤</td></tr>
-<tr><th>馬連（3点）</th><td>⑦－⑤ ／ ⑦－⑱ ／ ⑦－⑥</td></tr>
-</table>
-</div>
-<div class="panel" style="margin-top:14px">
-<p><strong>ウェルカムステークス 出走馬13頭</strong>（東京11R・芝2000m）</p>
-<div class="tscroll">
-<table style="margin-top:12px">
-<tr><th>馬番</th><th>馬名</th><th>騎手</th><th>調教師</th><th>脚質</th><th>近走要約</th></tr>
-<tr><td>1</td><td>ローベルクランツ</td><td>C.デムーロ</td><td>小林真也</td><td>中団</td><td class="reason">大原S4着（0.1秒差）、ドンカスター特別2着。3歳56kg</td></tr>
-<tr><td>2</td><td>スパークリシャール</td><td>―</td><td>小島茂之</td><td>中団</td><td class="reason">詳細な近走着順は未確認</td></tr>
-<tr><td>3</td><td>スピンザブラッド</td><td>―</td><td>平岩大典</td><td>後方/中団</td><td class="reason">調教時計は良好との分析あり。詳細着順は未確認</td></tr>
-<tr><td>4</td><td>カリーニョ</td><td>W.ビュイック</td><td>杉山晴紀</td><td>好位</td><td class="reason">通算で3着7回と相手なりに走る安定型</td></tr>
-<tr><td>5</td><td>オストラヴァ</td><td>―</td><td>林徹</td><td>好位</td><td class="reason">好位から崩れにくいタイプとして複数ソースで上位評価</td></tr>
-<tr><td>6</td><td>ゴーラッキー</td><td>C.ルメール</td><td>黒岩陽一</td><td>先行/逃げ</td><td class="reason">5戦3勝の3歳馬。東京芝2000m勝ち、神戸新聞杯好走歴</td></tr>
-<tr><td>7</td><td>マイネルブリックス</td><td>―</td><td>黒岩陽一</td><td>後方</td><td class="reason">詳細な近走着順は未確認</td></tr>
-<tr><td>8</td><td>マイネルフーガ</td><td>―</td><td>鈴木慎太郎</td><td>好位</td><td class="reason">詳細な近走着順は未確認</td></tr>
-<tr><td>9</td><td>カニキュル</td><td>J.モレイラ</td><td>菊沢隆徳</td><td>中団/差し</td><td class="reason">15戦3勝・2着3回・3着4回。掲示板を外しにくい安定感</td></tr>
-<tr><td>10</td><td>ユキワリザクラ</td><td>―</td><td>田中剛</td><td>先行</td><td class="reason">逃げ候補の一角。詳細着順は未確認</td></tr>
-<tr><td>11</td><td>ログラール</td><td>―</td><td>松永幹夫</td><td>中団</td><td class="reason">詳細な近走着順は未確認</td></tr>
-<tr><td>12</td><td>ピンキープロミス</td><td>―</td><td>畠山吉宏</td><td>後方</td><td class="reason">最終追い切り評価が最上位（S）との分析あり</td></tr>
-<tr><td>13</td><td>アスクコモンタレヴ</td><td>武豊</td><td>梅田智之</td><td>中団</td><td class="reason">2着6回と勝ち切れないが上位争いに加わる力あり</td></tr>
-</table>
-</div>
-</div>
-<div class="panel" style="margin-top:14px">
-<p><strong>オータムリーフステークス 出走馬12頭</strong>（京都11R・ダート1400m）</p>
-<div class="tscroll">
-<table style="margin-top:12px">
-<tr><th>馬番</th><th>馬名</th><th>騎手</th><th>脚質</th><th>近走要約</th></tr>
-<tr><td>1</td><td>エコロアゼル</td><td>松若風馬</td><td>先行</td><td class="reason">千葉S4着、ジャニュアリーS2着の実績。神無月S12着</td></tr>
-<tr><td>2</td><td>ヒルノドゴール</td><td>酒井学</td><td>中団</td><td class="reason">天王山S4着、グリーンCC8着</td></tr>
-<tr><td>3</td><td>ノーブルロジャー</td><td>菅原明良</td><td>中団/差し</td><td class="reason">神無月S3着、エニフS2着。59kg</td></tr>
-<tr><td>4</td><td>ハワイアンタイム</td><td>太宰啓介</td><td>中団</td><td class="reason">東大路S（3勝C）1着。ペルセウスS9着</td></tr>
-<tr><td>5</td><td>メイクアリープ</td><td>幸英明</td><td>中団</td><td class="reason">58kg、近走大敗続き</td></tr>
-<tr><td>6</td><td>スリールミニョン</td><td>永島まなみ</td><td>差し</td><td class="reason">安土城S3着。牝馬55kg、芝寄りの近走</td></tr>
-<tr><td>7</td><td>アスクアイルビゼア</td><td>岩田康誠</td><td>中団</td><td class="reason">桂川S（3勝C）1着。前走から中6日</td></tr>
-<tr><td>8</td><td>レアンダー</td><td>菱田裕二</td><td>逃げ/先行</td><td class="reason">ながつきS4着</td></tr>
-<tr><td>9</td><td>シゲルショウグン</td><td>田口貫太</td><td>逃げ</td><td class="reason">ジュライS4着。59kg</td></tr>
-<tr><td>10</td><td>ルークススペイ</td><td>川田将雅</td><td>好位</td><td class="reason">エニフS4着、栗東S4着。通算4勝・2着3回・3着4回</td></tr>
-<tr><td>11</td><td>ニシキギミッチー</td><td>北村友一</td><td>差し</td><td class="reason">神無月S6着、ジュライS6着</td></tr>
-<tr><td>12</td><td>スリーピース</td><td>佐々木大輔</td><td>先行</td><td class="reason">神無月S5着、福島民友C9着</td></tr>
-</table>
-</div>
-<p class="note-small" style="margin-top:12px">※ 騎手・近走が確認できなかった項目は「―」「未確認」とし、推測では埋めていません。</p>
-</div>
-</section>
-
-<section id="stars">
-<h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.5 5.3 5.8.7-4.3 4 1.1 5.7L12 16.4l-5.1 2.8L8 13.5l-4.3-4 5.8-.7z"/></svg> 注目馬の詳細・戦績（本日の4レース×3頭）</h2>
-<p class="note-small" style="margin-bottom:14px">各レースの注目3頭について、通算成績と近走5走をまとめました。海外馬は欧州競馬に上がり3Fの公式記録がないため「未確認」としています。確認できなかった項目は推測で埋めていません。</p>
-
-<div class="panel">
-<p><strong>ジャパンカップ ⑯ダノンデサイル</strong>（牡5・戸崎圭太・安田翔伍）<br><span class="reason">通算成績：15戦6勝［6-0-5-4］。主な勝ち鞍は日本ダービー、ドバイシーマクラシック、天皇賞（秋）。レーティング124</span></p>
-<div class="tscroll">
-<table style="margin-top:10px">
-<tr><th>日付</th><th>開催</th><th>レース</th><th>距離・馬場</th><th>着順</th><th>着差</th><th>タイム</th><th>上がり3F</th><th>騎手</th></tr>
-<tr><td>2026/11/01</td><td>東京</td><td>天皇賞（秋）GⅠ</td><td>芝2000・良</td><td class="score">1着</td><td>-0.4秒</td><td>1:56.7</td><td>32.9</td><td>戸崎圭太</td></tr>
-<tr><td>2026/06/14</td><td>阪神</td><td>宝塚記念 GⅠ</td><td>芝2200・重</td><td>3着</td><td>0.5秒</td><td>2:12.6</td><td>35.0</td><td>戸崎圭太</td></tr>
-<tr><td>2026/04/05</td><td>阪神</td><td>大阪杯 GⅠ</td><td>芝2000・良</td><td>3着</td><td>0.3秒</td><td>1:57.9</td><td>34.9</td><td>坂井瑠星</td></tr>
-<tr><td>2025/12/28</td><td>中山</td><td>有馬記念 GⅠ</td><td>芝2500・良</td><td>3着</td><td>0.1秒</td><td>2:31.6</td><td>35.0</td><td>戸崎圭太</td></tr>
-<tr><td>2025/11/30</td><td>東京</td><td>ジャパンC GⅠ</td><td>芝2400・良</td><td>3着</td><td>0.5秒</td><td>2:20.8</td><td>33.8</td><td>戸崎圭太</td></tr>
-</table>
-</div>
-<p class="reason" style="margin-top:10px">近5走はすべてGⅠで、天皇賞（秋）1着以外はすべて3着と崩れていない。通過順位は天皇賞（秋）で14-16-16と後方から、上がり最速32.9で差し切った。東京芝2400mはダービー勝ち（2:24.3）の舞台で、昨年のジャパンCも3着。重馬場の宝塚記念でも3着があり、馬場は問わないタイプ。</p>
-</div>
-
-<div class="panel" style="margin-top:14px">
-<p><strong>ジャパンカップ ⑧オンブズマン</strong>（牡5・英／J&amp;Tゴスデン・W.ビュイック）<br><span class="reason">通算成績：14戦10勝［10-3-0-1］。2026年カルティエ賞年度代表馬・最優秀古馬。勝ち鞍はすべて芝1800〜2050mで、2400mは未経験</span></p>
-<div class="tscroll">
-<table style="margin-top:10px">
-<tr><th>日付</th><th>開催</th><th>レース</th><th>距離・馬場</th><th>着順</th><th>着差</th><th>タイム</th><th>上がり3F</th><th>騎手</th></tr>
-<tr><td>2026/10/17</td><td>アスコット（英）</td><td>英チャンピオンS GⅠ</td><td>芝1990・良</td><td class="score">1着</td><td>3 3/4馬身</td><td>2:04.22</td><td>未確認</td><td>W.ビュイック</td></tr>
-<tr><td>2026/08/19</td><td>ヨーク（英）</td><td>英インターナショナルS GⅠ</td><td>芝2050・良</td><td>4着</td><td>4 3/4馬身</td><td>未確認</td><td>未確認</td><td>W.ビュイック</td></tr>
-<tr><td>2026/06/17</td><td>アスコット（英）</td><td>プリンスオブウェールズS GⅠ</td><td>芝1990・良</td><td class="score">1着</td><td>4馬身</td><td>2:03.24</td><td>未確認</td><td>W.ビュイック</td></tr>
-<tr><td>2026/05/28</td><td>サンダウン（英）</td><td>ブリガディアジェラードS GⅢ</td><td>芝1990・良</td><td class="score">1着</td><td>クビ差</td><td>2:06.44</td><td>未確認</td><td>W.ビュイック</td></tr>
-<tr><td>2026/03/28</td><td>メイダン（UAE）</td><td>ドバイターフ GⅠ</td><td>芝1800・良</td><td class="score">1着</td><td>2馬身</td><td>1:47.46</td><td>未確認</td><td>W.ビュイック</td></tr>
-</table>
-</div>
-<p class="reason" style="margin-top:10px">2026年は5戦4勝、GⅠを3勝。後方で脚を溜めて直線で抜け出す差し脚質で、英チャンピオンSではカランダガンを3 3/4馬身突き放した。近走唯一の敗戦は英インターナショナルS4着（レース直前の大雨で馬場が悪化し、進路が塞がれる不利もあったと報じられている）。今回が引退レース（ラストラン）と表明されている。最大の論点は未経験の2400mへの距離対応。</p>
-</div>
-
-<div class="panel" style="margin-top:14px">
-<p><strong>ジャパンカップ ⑨カランダガン</strong>（セン5・仏／F.グラファール・M.バルザローナ）<br><span class="reason">通算成績：19戦10勝［10-7-1-1］。昨年のジャパンC覇者で、勝ち時計2:20.3はコースレコード</span></p>
-<div class="tscroll">
-<table style="margin-top:10px">
-<tr><th>日付</th><th>開催</th><th>レース</th><th>距離・馬場</th><th>着順</th><th>着差</th><th>タイム</th><th>上がり3F</th><th>騎手</th></tr>
-<tr><td>2026/10/17</td><td>アスコット（英）</td><td>英チャンピオンS GⅠ</td><td>芝1990・稍重</td><td>2着</td><td>3 3/4馬身</td><td>2:04.8</td><td>未確認</td><td>C.スミヨン</td></tr>
-<tr><td>2026/07/25</td><td>アスコット（英）</td><td>キングジョージⅥ＆QES GⅠ</td><td>芝2390・良</td><td>2着</td><td>未確認</td><td>2:27.9</td><td>未確認</td><td>M.バルザローナ</td></tr>
-<tr><td>2026/07/05</td><td>サンクルー（仏）</td><td>サンクルー大賞 GⅠ</td><td>芝2400・良</td><td class="score">1着</td><td>0.1秒</td><td>2:27.27</td><td>未確認</td><td>M.バルザローナ</td></tr>
-<tr><td>2026/06/06</td><td>エプソム（英）</td><td>コロネーションC GⅠ</td><td>芝2410・稍重</td><td>4着</td><td>6.9秒</td><td>未確認</td><td>未確認</td><td>M.バルザローナ</td></tr>
-<tr><td>2026/03/28</td><td>メイダン（UAE）</td><td>ドバイシーマクラシック GⅠ</td><td>芝2410・良</td><td class="score">1着</td><td>未確認</td><td>2:27.88</td><td>未確認</td><td>M.バルザローナ</td></tr>
-</table>
-</div>
-<p class="reason" style="margin-top:10px">2026年は5戦2勝・2着2回。勝ち鞍はいずれも芝2400m級で、2400m適性の実績は厚い。昨年のジャパンCは後方から上がり33.2で差し切っており、東京芝2400m・高速馬場への適性は証明済み。直近2戦は2着続きで、前走はオンブズマンに大差をつけられた点が割引材料。</p>
-</div>
-
-<div class="panel" style="margin-top:14px">
-<p><strong>京阪杯 ⑦リリージョワ</strong>（牝3・浜中俊・武幸四郎）<br><span class="reason">通算成績：6戦4勝［4-0-0-2］。キャリア6戦のみ。京都芝は3戦3勝（もみじS、紅梅S、オパールS）</span></p>
-<div class="tscroll">
-<table style="margin-top:10px">
-<tr><th>日付</th><th>開催</th><th>レース</th><th>距離・馬場</th><th>着順</th><th>着差</th><th>タイム</th><th>上がり3F</th><th>騎手</th></tr>
-<tr><td>2026/10/03</td><td>京都</td><td>オパールS（L）</td><td>芝1200・良</td><td class="score">1着</td><td>0.0秒</td><td>1:06.7</td><td>32.8</td><td>浜中俊</td></tr>
-<tr><td>2026/08/16</td><td>中京</td><td>中京記念 GⅢ</td><td>芝1600・良</td><td>14着</td><td>1.1秒</td><td>1:32.2</td><td>35.3</td><td>浜中俊</td></tr>
-<tr><td>2026/04/12</td><td>阪神</td><td>桜花賞 GⅠ</td><td>芝1600・良</td><td>11着</td><td>1.1秒</td><td>1:32.6</td><td>34.4</td><td>浜中俊</td></tr>
-<tr><td>2026/01/17</td><td>京都</td><td>紅梅S（L）</td><td>芝1400・良</td><td class="score">1着</td><td>-0.7秒</td><td>1:20.7</td><td>34.2</td><td>C.ルメール</td></tr>
-<tr><td>2025/10/19</td><td>京都</td><td>もみじS（OP）</td><td>芝1400・良</td><td class="score">1着</td><td>-0.1秒</td><td>1:20.5</td><td>34.2</td><td>C.ルメール</td></tr>
-</table>
-</div>
-<p class="reason" style="margin-top:10px">勝ち鞍はすべて1400m以下で、1600mでは中京記念14着・桜花賞11着と崩れており、短距離専門の戦績。前走オパールSは10-10の通過から上がり32.8で差し切り、デビュー当初の逃げ・先行から差しに転換して結果を出した。今回は出走馬最軽量の54kg。</p>
-</div>
-
-<div class="panel" style="margin-top:14px">
-<p><strong>京阪杯 ⑤レイピア</strong>（牡4・佐々木大輔・中竹和也）<br><span class="reason">通算成績：21戦5勝［5-6-4-6］。全21戦が芝1200〜1400mの短距離戦。重賞では2着3回・3着2回</span></p>
-<div class="tscroll">
-<table style="margin-top:10px">
-<tr><th>日付</th><th>開催</th><th>レース</th><th>距離・馬場</th><th>着順</th><th>着差</th><th>タイム</th><th>上がり3F</th><th>騎手</th></tr>
-<tr><td>2026/09/27</td><td>中山</td><td>スプリンターズS GⅠ</td><td>芝1200・稍重</td><td>13着</td><td>1.4秒</td><td>1:10.6</td><td>36.0</td><td>横山武史</td></tr>
-<tr><td>2026/08/09</td><td>中京</td><td>CBC賞 GⅢ</td><td>芝1200・良</td><td>2着</td><td>0.4秒</td><td>1:06.9</td><td>33.4</td><td>横山武史</td></tr>
-<tr><td>2026/06/13</td><td>函館</td><td>函館スプリントS GⅢ</td><td>芝1200・稍重</td><td>3着</td><td>0.3秒</td><td>1:07.7</td><td>33.7</td><td>横山武史</td></tr>
-<tr><td>2026/03/29</td><td>中京</td><td>高松宮記念 GⅠ</td><td>芝1200・良</td><td>5着</td><td>0.7秒</td><td>1:07.0</td><td>33.4</td><td>丸山元気</td></tr>
-<tr><td>2026/02/28</td><td>中山</td><td>オーシャンS GⅢ</td><td>芝1200・良</td><td>2着</td><td>0.0秒</td><td>1:07.0</td><td>33.8</td><td>戸崎圭太</td></tr>
-</table>
-</div>
-<p class="reason" style="margin-top:10px">前走スプリンターズSはスタートで挟まれる不利があったとされ、13着は参考外に近い。それ以外は重賞で2・3・5・2着と安定。通過順位はバラつきがあり、先行から差しまで対応できる自在型。昨年の京阪杯は4着（勝ち馬エーティーマクフィ、0.3秒差）。今回は佐々木大輔に乗り替わり。</p>
-</div>
-
-<div class="panel" style="margin-top:14px">
-<p><strong>京阪杯 ⑱エーティーマクフィ</strong>（牡7・富田暁・武英智）<br><span class="reason">通算成績：35戦6勝［6-11-6-12］。昨年の京阪杯勝ち馬で、連覇がかかる</span></p>
-<div class="tscroll">
-<table style="margin-top:10px">
-<tr><th>日付</th><th>開催</th><th>レース</th><th>距離・馬場</th><th>着順</th><th>着差</th><th>タイム</th><th>上がり3F</th><th>騎手</th></tr>
-<tr><td>2026/09/27</td><td>中山</td><td>スプリンターズS GⅠ</td><td>芝1200・稍重</td><td>7着</td><td>0.5秒</td><td>1:09.7</td><td>35.2</td><td>富田暁</td></tr>
-<tr><td>2026/08/23</td><td>札幌</td><td>キーンランドC GⅢ</td><td>芝1200・良</td><td>4着</td><td>0.3秒</td><td>1:08.0</td><td>33.6</td><td>富田暁</td></tr>
-<tr><td>2026/06/13</td><td>函館</td><td>函館スプリントS GⅢ</td><td>芝1200・稍重</td><td>2着</td><td>0.2秒</td><td>1:07.6</td><td>33.5</td><td>富田暁</td></tr>
-<tr><td>2026/03/29</td><td>中京</td><td>高松宮記念 GⅠ</td><td>芝1200・良</td><td>8着</td><td>0.9秒</td><td>1:07.2</td><td>33.5</td><td>富田暁</td></tr>
-<tr><td>2026/02/01</td><td>京都</td><td>シルクロードS GⅢ</td><td>芝1200・良</td><td>8着</td><td>0.3秒</td><td>1:08.3</td><td>33.5</td><td>富田暁</td></tr>
-</table>
-</div>
-<p class="reason" style="margin-top:10px">後方から大外を回して伸びる差し・追い込み型で、上がり3Fは33.5〜33.6をコンスタントに記録するが、勝ち切るには展開の助けが要る戦績。昨年は同じ京都芝1200mの京阪杯を1:07.4で勝っており舞台適性はある一方、今回は大外18番とトップハンデ58kgが課題。近走はすべて富田暁騎乗。</p>
-</div>
-<div class="panel" style="margin-top:14px">
-<p><strong>ウェルカムS ⑨カニキュル</strong>（牝5・J.モレイラ・菊沢隆徳）<br><span class="reason">通算成績：15戦3勝［3-3-4-5］（全て芝）</span></p>
-<div class="tscroll">
-<table style="margin-top:10px">
-<tr><th>日付</th><th>開催</th><th>レース</th><th>距離・馬場</th><th>着順</th><th>着差</th><th>タイム</th><th>上がり3F</th><th>騎手</th></tr>
-<tr><td>2026/10/18</td><td>新潟</td><td>新潟牝馬S（L）</td><td>芝2200・良</td><td>3着</td><td>0.4秒</td><td>2:12.0</td><td>34.9</td><td>杉原誠人</td></tr>
-<tr><td>2026/08/09</td><td>新潟</td><td>佐渡S（3勝クラス）</td><td>芝1800・良</td><td>2着</td><td>0.2秒</td><td>1:45.0</td><td>32.5</td><td>杉原誠人</td></tr>
-<tr><td>2026/04/19</td><td>福島</td><td>福島牝馬S GⅢ</td><td>芝1800・良</td><td>3着</td><td>0.2秒</td><td>1:45.8</td><td>34.1</td><td>杉原誠人</td></tr>
-<tr><td>2026/02/10</td><td>東京</td><td>初音S（3勝クラス）</td><td>芝1800・良</td><td>3着</td><td>0.2秒</td><td>1:45.9</td><td>32.9</td><td>C.ルメール</td></tr>
-<tr><td>2025/12/28</td><td>中山</td><td>ファイナルS（3勝クラス）</td><td>芝1600・良</td><td>6着</td><td>0.9秒</td><td>1:34.5</td><td>34.0</td><td>戸崎圭太</td></tr>
-</table>
-</div>
-<p class="reason" style="margin-top:10px">中団〜後方で脚をためる差しタイプ。近走は1800〜2200mで全て0.4秒差以内の好走が続いており、安定感はメンバー随一。東京芝2000mは2歳未勝利を勝った舞台。今走はJ.モレイラに乗り替わり。</p>
-</div>
-
-<div class="panel" style="margin-top:14px">
-<p><strong>ウェルカムS ⑥ゴーラッキー</strong>（牡3・C.ルメール・黒岩陽一）<br><span class="reason">通算成績：5戦3勝［3-0-0-2］。父キタサンブラック</span></p>
-<div class="tscroll">
-<table style="margin-top:10px">
-<tr><th>日付</th><th>開催</th><th>レース</th><th>距離・馬場</th><th>着順</th><th>着差</th><th>タイム</th><th>上がり3F</th><th>騎手</th></tr>
-<tr><td>2026/09/21</td><td>阪神</td><td>神戸新聞杯 GⅡ</td><td>芝2400・良</td><td>4着</td><td>0.1秒</td><td>2:26.0</td><td>34.1</td><td>C.ルメール</td></tr>
-<tr><td>2026/06/07</td><td>東京</td><td>香港ジョッキーCT（2勝クラス）</td><td>芝2000・良</td><td class="score">1着</td><td>-0.4秒</td><td>1:57.9</td><td>34.4</td><td>C.ルメール</td></tr>
-<tr><td>2026/04/11</td><td>中山</td><td>ニュージーランドT GⅡ</td><td>芝1600・良</td><td>6着</td><td>0.7秒</td><td>1:34.0</td><td>34.4</td><td>横山武史</td></tr>
-<tr><td>2026/02/22</td><td>東京</td><td>3歳1勝クラス</td><td>芝1600・良</td><td class="score">1着</td><td>-0.6秒</td><td>1:33.2</td><td>34.3</td><td>C.ルメール</td></tr>
-<tr><td>2025/11/30</td><td>東京</td><td>2歳新馬</td><td>芝1800・良</td><td class="score">1着</td><td>-0.1秒</td><td>1:47.0</td><td>33.6</td><td>C.ルメール</td></tr>
-</table>
-</div>
-<p class="reason" style="margin-top:10px">逃げ〜先行タイプ。東京コースは3戦3勝で、当該コース・東京芝2000mも1戦1勝（1:57.9）。敗れた2戦はいずれもGⅡで、クラス戦では無敗。キャリア5戦と浅く、底を見せていない。</p>
-</div>
-
-<div class="panel" style="margin-top:14px">
-<p><strong>ウェルカムS ⑤オストラヴァ</strong>（牡4・林徹）<br><span class="reason">通算成績：12戦3勝［3-5-3-1］。12戦で着外はわずか1回の堅実型</span></p>
-<div class="tscroll">
-<table style="margin-top:10px">
-<tr><th>日付</th><th>開催</th><th>レース</th><th>距離・馬場</th><th>着順</th><th>着差</th><th>タイム</th><th>上がり3F</th><th>騎手</th></tr>
-<tr><td>2026/11/07</td><td>東京</td><td>ノベンバーS（3勝クラス）</td><td>芝2000・良</td><td>5着</td><td>0.1秒</td><td>2:00.3</td><td>33.9</td><td>津村明秀</td></tr>
-<tr><td>2026/08/30</td><td>新潟</td><td>日本海S（3勝クラス）</td><td>芝2200・良</td><td>3着</td><td>0.5秒</td><td>2:14.5</td><td>34.9</td><td>津村明秀</td></tr>
-<tr><td>2026/06/14</td><td>東京</td><td>江の島S（3勝クラス）</td><td>芝2400・良</td><td>2着</td><td>0.4秒</td><td>2:23.7</td><td>34.2</td><td>津村明秀</td></tr>
-<tr><td>2026/04/05</td><td>中山</td><td>安房特別（2勝クラス）</td><td>芝2500・稍重</td><td class="score">1着</td><td>-0.3秒</td><td>2:34.1</td><td>36.8</td><td>津村明秀</td></tr>
-<tr><td>2026/01/18</td><td>中山</td><td>4歳以上2勝クラス</td><td>芝2200・良</td><td>2着</td><td>0.2秒</td><td>2:14.7</td><td>34.0</td><td>津村明秀</td></tr>
-</table>
-</div>
-<p class="reason" style="margin-top:10px">主戦場は2200〜2500mの中長距離で、好位〜中団から崩れない運び。前走は距離短縮の東京芝2000mでも0.1秒差の5着と対応力は見せた。全レース津村明秀が騎乗してきたが、今走の騎手は未確認。</p>
-</div>
-
-<div class="panel" style="margin-top:14px">
-<p><strong>オータムリーフS ③ノーブルロジャー</strong>（牡5・菅原明良・59kg）<br><span class="reason">通算成績：22戦3勝［3-2-4-13］。若駒時代は芝マイル重賞でシンザン記念勝ち・毎日杯2着。2025年夏以降はダート1400mに転向</span></p>
-<div class="tscroll">
-<table style="margin-top:10px">
-<tr><th>日付</th><th>開催</th><th>レース</th><th>距離・馬場</th><th>着順</th><th>着差</th><th>タイム</th><th>上がり3F</th><th>騎手</th></tr>
-<tr><td>2026/10/25</td><td>東京</td><td>神無月S（OP）</td><td>ダ1400・稍重</td><td>3着</td><td>0.7秒</td><td>1:23.4</td><td>36.0</td><td>菅原明良</td></tr>
-<tr><td>2026/09/05</td><td>阪神</td><td>エニフS（L）</td><td>ダ1400・稍重</td><td>2着</td><td>0.2秒</td><td>1:23.7</td><td>35.8</td><td>岩田望来</td></tr>
-<tr><td>2026/07/26</td><td>中京</td><td>東海S GⅢ</td><td>ダ1400・良</td><td>7着</td><td>1.6秒</td><td>1:24.4</td><td>36.0</td><td>吉村誠之助</td></tr>
-<tr><td>2026/06/20</td><td>阪神</td><td>天保山S（OP）</td><td>ダ1400・重</td><td>5着</td><td>0.8秒</td><td>1:24.3</td><td>35.7</td><td>石川裕紀人</td></tr>
-<tr><td>2026/05/23</td><td>東京</td><td>欅S（OP）</td><td>ダ1400・稍重</td><td>3着</td><td>1.3秒</td><td>1:23.3</td><td>35.4</td><td>石川裕紀人</td></tr>
-</table>
-</div>
-<p class="reason" style="margin-top:10px">ダート1400m専門の追い込みタイプ（通過順は後方から）。昨年の当レース・オータムリーフSでも3着（京都ダ1400、0.3秒差）。59kgは近走で何度も背負って好走済み。</p>
-</div>
-
-<div class="panel" style="margin-top:14px">
-<p><strong>オータムリーフS ⑩ルークススペイ</strong>（牡4・川田将雅）<br><span class="reason">通算成績：20戦4勝［4-3-4-9］</span></p>
-<div class="tscroll">
-<table style="margin-top:10px">
-<tr><th>日付</th><th>開催</th><th>レース</th><th>距離・馬場</th><th>着順</th><th>着差</th><th>タイム</th><th>上がり3F</th><th>騎手</th></tr>
-<tr><td>2026/09/05</td><td>阪神</td><td>エニフS（L）</td><td>ダ1400・稍重</td><td>4着</td><td>0.4秒</td><td>1:23.9</td><td>36.4</td><td>川田将雅</td></tr>
-<tr><td>2026/06/20</td><td>阪神</td><td>天保山S（OP）</td><td>ダ1400・重</td><td>6着</td><td>0.8秒</td><td>1:24.3</td><td>36.5</td><td>川田将雅</td></tr>
-<tr><td>2026/05/17</td><td>京都</td><td>栗東S（L）</td><td>ダ1400・良</td><td>4着</td><td>0.8秒</td><td>1:23.0</td><td>35.9</td><td>田口貫太</td></tr>
-<tr><td>2026/04/05</td><td>阪神</td><td>天満橋S（3勝クラス）</td><td>ダ1400・重</td><td class="score">1着</td><td>0.0秒</td><td>1:22.4</td><td>35.9</td><td>川田将雅</td></tr>
-<tr><td>2026/02/22</td><td>阪神</td><td>4歳以上2勝クラス</td><td>ダ1400・良</td><td class="score">1着</td><td>-0.3秒</td><td>1:24.3</td><td>36.2</td><td>西村淳也</td></tr>
-</table>
-</div>
-<p class="reason" style="margin-top:10px">ダート1400m中心の先行タイプ。重馬場の天満橋Sを勝っており道悪もこなす。京都ダ1400は栗東Sの4着（0.8秒差）が実績。OP昇級後は4・6・4着とあと一歩が続く。川田将雅とのコンビ継続。</p>
-</div>
-
-<div class="panel" style="margin-top:14px">
-<p><strong>オータムリーフS ⑫スリーピース</strong>（セ4・佐々木大輔）<br><span class="reason">通算成績：27戦4勝［4-4-5-14］</span></p>
-<div class="tscroll">
-<table style="margin-top:10px">
-<tr><th>日付</th><th>開催</th><th>レース</th><th>距離・馬場</th><th>着順</th><th>着差</th><th>タイム</th><th>上がり3F</th><th>騎手</th></tr>
-<tr><td>2026/11/15</td><td>福島</td><td>福島民友C（L）</td><td>ダ1700・稍重</td><td>9着</td><td>1.3秒</td><td>1:44.6</td><td>38.5</td><td>石神深道</td></tr>
-<tr><td>2026/10/25</td><td>東京</td><td>神無月S（OP）</td><td>ダ1400・稍重</td><td>5着</td><td>0.8秒</td><td>1:23.5</td><td>36.1</td><td>木幡巧也</td></tr>
-<tr><td>2026/08/16</td><td>新潟</td><td>NST賞（OP）</td><td>ダ1200・良</td><td>7着</td><td>1.1秒</td><td>1:11.5</td><td>36.3</td><td>今村聖奈</td></tr>
-<tr><td>2026/05/17</td><td>京都</td><td>栗東S（L）</td><td>ダ1400・良</td><td>11着</td><td>1.9秒</td><td>1:24.1</td><td>38.7</td><td>酒井学</td></tr>
-<tr><td>2026/05/03</td><td>新潟</td><td>越後S（OP）</td><td>ダ1200・稍重</td><td>7着</td><td>1.1秒</td><td>1:11.2</td><td>37.2</td><td>吉田隼人</td></tr>
-</table>
-</div>
-<p class="reason" style="margin-top:10px">ダート1200m中心の先行馬で、卯月S（中山ダ1200・3勝クラス）を逃げ切って勝利。距離別では1200mの複勝率が高い一方、1400mでは近走で苦戦（栗東S11着）。当該コース京都ダ1400は［0-0-1-3］と未勝利。前走は1700mへの距離延長で9着。今走の佐々木大輔とは初コンビ相当。</p>
-</div>
-<p class="note-small" style="margin-top:12px">※ 戦績はnetkeiba競走馬データベース・JRA公式などの公開情報で確認した範囲です（2026年11月29日時点）。</p>
-</section>
-
 <section id="races">
-<h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21.5v-19"/><path d="M5 4.5c4-2.2 7 1.8 14 0v8.5c-7 1.8-10-2.2-14 0"/></svg> 今週の重賞（ジャパンカップ週）</h2>
+<h2>今週の重賞（チャンピオンズカップ週）</h2>
 <div class="cards">
-<div class="card">
-<div class="label">11月29日（日）東京競馬場・芝2400m・15:40発走</div>
-<div class="value">第46回 ジャパンカップ（G1）</div>
-<div class="sub">3歳以上オープン・国際招待・定量。出走18頭が確定（11月26日枠順確定）。G1勝ち馬12頭、海外からの参戦6頭。前年の勝ち馬カランダガンの勝ち時計2分20秒3はコースレコードです。1着賞金5億円。</div>
-</div>
-<div class="card">
-<div class="label">11月28日（土）京都競馬場・芝2000m・15:40発走</div>
-<div class="value">第13回 京都2歳ステークス（G3）</div>
-<div class="sub">ラジオNIKKEI杯。2歳オープン・馬齢。出走11頭が確定（11月27日枠順確定）。出走馬は全頭が1勝馬で重賞勝ち馬はおらず、無敗馬はネーロノワール、ノヴァヴェローチェ、フェイマスジャズの3頭です。1着賞金3,600万円。</div>
-</div>
-<div class="card">
-<div class="label">11月29日（日）京都競馬場・芝1200m・16:15発走</div>
-<div class="value">第71回 京阪杯（G3）</div>
-<div class="sub">3歳以上オープン・別定。出走17頭（⑯ビッグシーザーは出走取消）。前年覇者エーティーマクフィは8枠18番、京都芝3戦3勝のリリージョワは4枠7番に入りました。</div>
-</div>
-</div>
-<div class="panel" style="margin-top:14px">
-<p><strong>ジャパンカップ 出走馬18頭</strong>（2026年11月26日に枠順が確定しました。騎手は確定後の騎乗騎手です）</p>
-<div class="tscroll">
-<table style="margin-top:12px">
-<tr><th>馬名</th><th>区分</th><th>性齢</th><th>父</th><th>騎手</th><th>主な実績</th></tr>
-<tr><td>カランダガン</td><td>海外（仏）</td><td>セン5</td><td>Gleneagles</td><td>M.バルザローナ</td><td class="reason">前年のジャパンカップ覇者。G1・6勝</td></tr>
-<tr><td>オンブズマン</td><td>海外（英）</td><td>牡5</td><td>Night of Thunder</td><td>W.ビュイック</td><td class="reason">G1・5勝。今年の英チャンピオンS優勝</td></tr>
-<tr><td>ダノンデサイル</td><td>日本</td><td>牡5</td><td>エピファネイア</td><td>戸崎圭太</td><td class="reason">2024年日本ダービー馬。今年の天皇賞（秋）優勝</td></tr>
-<tr><td>クロワデュノール</td><td>日本</td><td>牡4</td><td>キタサンブラック</td><td>C.デムーロ</td><td class="reason">2025年日本ダービー馬。今年の大阪杯・天皇賞（春）優勝</td></tr>
-<tr><td>マスカレードボール</td><td>日本</td><td>牡4</td><td>ドゥラメンテ</td><td>C.ルメール</td><td class="reason">前年の天皇賞（秋）優勝。前年のジャパンカップ2着</td></tr>
-<tr><td>メイショウタバル</td><td>日本</td><td>牡5</td><td>ゴールドシップ</td><td>武豊</td><td class="reason">宝塚記念を連覇</td></tr>
-<tr><td>ミニーホーク</td><td>海外（愛）</td><td>牝4</td><td>Frankel</td><td>R.ムーア</td><td class="reason">英愛オークスなどG1・4勝</td></tr>
-<tr><td>ゴリアット</td><td>海外（仏）</td><td>セン6</td><td>Adlerflug</td><td>C.スミヨン</td><td class="reason">2024年キングジョージ優勝</td></tr>
-<tr><td>エシカルダイヤモンド</td><td>海外（愛）</td><td>セン6</td><td>Awtaad</td><td>坂井瑠星</td><td class="reason">米BCターフ優勝</td></tr>
-<tr><td>アーバンシック</td><td>日本</td><td>牡5</td><td>スワーヴリチャード</td><td>A.プーシャン</td><td class="reason">2024年菊花賞馬</td></tr>
-<tr><td>ヘデントール</td><td>日本</td><td>牡5</td><td>ルーラーシップ</td><td>T.マーカンド</td><td class="reason">前年の天皇賞（春）優勝</td></tr>
-<tr><td>テアオ</td><td>海外（米）</td><td>牡4</td><td>Ya Primo</td><td>L.トーレス</td><td class="reason">ラテンアメリカ大賞優勝</td></tr>
-<tr><td>ヴェルテンベルク</td><td>日本</td><td>牡6</td><td>キタサンブラック</td><td>横山典弘</td><td class="reason">―</td></tr>
-<tr><td>エキサイトバイオ</td><td>日本</td><td>牡4</td><td>レイデオロ</td><td>荻野極</td><td class="reason">―</td></tr>
-<tr><td>コスモキュランダ</td><td>日本</td><td>牡5</td><td>アルアイン</td><td>丹内祐次</td><td class="reason">―</td></tr>
-<tr><td>シェイクユアハート</td><td>日本</td><td>牡6</td><td>ハーツクライ</td><td>古川吉洋</td><td class="reason">―</td></tr>
-<tr><td>タガノデュード</td><td>日本</td><td>牡5</td><td>ヤマカツエース</td><td>M.デムーロ</td><td class="reason">―</td></tr>
-<tr><td>ファイアンクランツ</td><td>日本</td><td>牡4</td><td>ドゥラメンテ</td><td>J.モレイラ</td><td class="reason">4枠7番で出走確定</td></tr>
-</table>
-</div>
-</div>
-<div class="panel" style="margin-top:14px">
-<p><strong>京都2歳ステークス 出走馬11頭</strong>（2026年11月27日に枠順が確定しました）</p>
-<div class="tscroll">
-<table style="margin-top:12px">
-<tr><th>枠-馬番</th><th>馬名</th><th>性齢</th><th>父</th><th>騎手</th><th>近走</th></tr>
-<tr><td>1-1</td><td>アーケントレイル</td><td>牡2</td><td>コントレイル</td><td>岩田望来</td><td class="reason">前走 京都芝2000m未勝利 1着（同コース2戦目）</td></tr>
-<tr><td>2-2</td><td>シャローチャンプ</td><td>牡2</td><td>インディチャンプ</td><td>C.デムーロ</td><td class="reason">前走 阪神芝1800m未勝利 1着</td></tr>
-<tr><td>3-3</td><td>ショウナンバトレニ</td><td>牡2</td><td>エピファネイア</td><td>松山弘平</td><td class="reason">前走 阪神芝2000m未勝利 1着</td></tr>
-<tr><td>4-4</td><td>フェイマスジャズ</td><td>牝2</td><td>シュヴァルグラン</td><td>杉原誠人</td><td class="reason">前走 中山芝1800m新馬 1着（1戦1勝）</td></tr>
-<tr><td>5-5</td><td>エトワールハマー</td><td>牡2</td><td>エフフォーリア</td><td>武豊</td><td class="reason">前走 京都芝2000m未勝利 1着</td></tr>
-<tr><td>6-6</td><td>ゴールデンプロミス</td><td>牡2</td><td>コントレイル</td><td>坂井瑠星</td><td class="reason">前走 京都芝2000m未勝利 1着（2分00秒7）</td></tr>
-<tr><td>6-7</td><td>ポルトブルー</td><td>牡2</td><td>エピファネイア</td><td>西村淳也</td><td class="reason">前走 京都芝2000m紫菊賞 5着</td></tr>
-<tr><td>7-8</td><td>ノヴァヴェローチェ</td><td>牡2</td><td>エフフォーリア</td><td>北村友一</td><td class="reason">前走 札幌芝1800m新馬 1着（1戦1勝、0秒6差）</td></tr>
-<tr><td>7-9</td><td>ネーロノワール</td><td>牝2</td><td>キタサンブラック</td><td>川田将雅</td><td class="reason">前走 阪神芝2000m新馬 1着（1戦1勝、後方から最速上がり）</td></tr>
-<tr><td>8-10</td><td>ドラゴンバルド</td><td>牡2</td><td>コントレイル</td><td>J.モレイラ</td><td class="reason">前走 京都芝2000m紫菊賞 2着（ハナ差）</td></tr>
-<tr><td>8-11</td><td>サノノキセキ</td><td>牡2</td><td>キセキ</td><td>小林美駒</td><td class="reason">前走 新潟芝1400m未勝利 1着</td></tr>
-</table>
-</div>
-</div>
-<div class="panel" style="margin-top:14px">
-<p><strong>京阪杯 出走馬17頭</strong>（2026年11月27日に枠順が確定。⑯ビッグシーザーは出走取消）</p>
-<div class="tscroll">
-<table style="margin-top:12px">
-<tr><th>枠-馬番</th><th>馬名</th><th>性齢</th><th>斤量</th><th>騎手</th><th>近走・実績</th></tr>
-<tr><td>1-1</td><td>ジェニファー</td><td>牝5</td><td>55</td><td>松山弘平</td><td class="reason">北九州記念2着、CBC賞5着</td></tr>
-<tr><td>1-2</td><td>モズナナスター</td><td>牝4</td><td>55</td><td>吉田隼人</td><td class="reason">―</td></tr>
-<tr><td>2-3</td><td>ヤブサメ</td><td>牡5</td><td>57</td><td>田山旺佑</td><td class="reason">―</td></tr>
-<tr><td>2-4</td><td>オタルエバー</td><td>牡7</td><td>57</td><td>岩田康誠</td><td class="reason">前走 オパールS 8着</td></tr>
-<tr><td>3-5</td><td>レイピア</td><td>牡4</td><td>57</td><td>佐々木大輔</td><td class="reason">前走 スプリンターズS 13着。今年の芝1200m重賞で2着2回・3着1回</td></tr>
-<tr><td>3-6</td><td>インブロリオ</td><td>牝4</td><td>55</td><td>川田将雅</td><td class="reason">―</td></tr>
-<tr><td>4-7</td><td>リリージョワ</td><td>牝3</td><td>54</td><td>浜中俊</td><td class="reason">前走 京都芝1200mオパールS 1着。京都芝3戦3勝</td></tr>
-<tr><td>4-8</td><td>ゾンニッヒ</td><td>牡8</td><td>57</td><td>田口貫太</td><td class="reason">―</td></tr>
-<tr><td>5-9</td><td>メイショウソラフネ</td><td>牡7</td><td>57</td><td>幸英明</td><td class="reason">―</td></tr>
-<tr><td>5-10</td><td>ルシード</td><td>牡4</td><td>57</td><td>鮫島克駿</td><td class="reason">―</td></tr>
-<tr><td>6-11</td><td>インビンシブルパパ</td><td>牡4</td><td>57</td><td>小沢大仁</td><td class="reason">―</td></tr>
-<tr><td>6-12</td><td>デアヴェローチェ</td><td>牝3</td><td>55</td><td>北村友一</td><td class="reason">同コースの葵S優勝。芝1200mで2連勝の実績。前走 北九州記念10着</td></tr>
-<tr><td>7-13</td><td>ヨシノイースター</td><td>牡6</td><td>57</td><td>角田大和</td><td class="reason">前走 オパールS 7着</td></tr>
-<tr><td>7-14</td><td>クラスペディア</td><td>牡3</td><td>57</td><td>小崎綾也</td><td class="reason">前走 オパールS 6着</td></tr>
-<tr><td>7-15</td><td>フォーゲル</td><td>牡4</td><td>56</td><td>池添謙一</td><td class="reason">2勝・3勝クラスを連勝中</td></tr>
-<tr><td>8-16</td><td>ビッグシーザー</td><td>牡6</td><td>57</td><td>斎藤新</td><td class="reason">出走取消（2024年京阪杯優勝。前走 スワンS 7着）</td></tr>
-<tr><td>8-17</td><td>ナムラクララ</td><td>牝4</td><td>55</td><td>吉村誠之助</td><td class="reason">―</td></tr>
-<tr><td>8-18</td><td>エーティーマクフィ</td><td>牡7</td><td>58</td><td>富田暁</td><td class="reason">前年京阪杯優勝。前走 スプリンターズS 7着</td></tr>
-</table>
-</div>
+<div class="card"><div class="label">12月5日（土）中山競馬場・芝3600m・15:45発走</div><div class="value">第60回 ステイヤーズステークス（G2）</div><div class="sub">3歳以上オープン・別定。出走15頭が確定（12月4日枠順確定）。前年覇者ホーエリートは7枠13番から牝馬初の連覇に挑みます。1着賞金6,200万円。</div></div>
+<div class="card"><div class="label">12月5日（土）阪神競馬場・芝1800m</div><div class="value">第79回 鳴尾記念（G3）</div><div class="sub">3歳以上オープン・別定。出走18頭が確定（12月4日枠順確定）。前年覇者デビットバローズは5枠9番、新潟記念の勝ち馬ゾロアストロは7枠13番に入りました。1着賞金4,300万円。</div></div>
+<div class="card"><div class="label">12月6日（日）中京競馬場・ダート1800m・15:40発走</div><div class="value">第27回 チャンピオンズカップ（G1）</div><div class="sub">3歳以上オープン・国際・定量。出走16頭が確定（12月3日枠順確定）。前年覇者ダブルハートボンド、3年連続2着のウィルソンテソーロ、地方交流G1で実績を重ねるミッキーファイトが出走します。1着賞金1億5,000万円。</div></div>
 </div>
 </section>
 
 <section id="horses">
-<h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21.5v-19"/><path d="M5 4.5c4-2.2 7 1.8 14 0v8.5c-7 1.8-10-2.2-14 0"/></svg> 注目馬（レースごとに2〜3頭）</h2>
+<h2>注目馬（レースごとに3頭）</h2>
 <div class="panel">
-<p><strong>ジャパンカップ（G1・東京芝2400m）</strong></p>
+<p><strong>チャンピオンズカップ（G1・中京ダート1800m）</strong></p>
 <table class="stack">
 <tr><th>馬名</th><th>脚質・特徴</th><th>データ・近走</th></tr>
-<tr>
-<td><strong>カランダガン</strong>（5枠9番）<br><span class="reason">セン5・フランス調教馬<br>騎手：M.バルザローナ</span></td>
-<td class="reason">後方で脚をためて直線で差し切る末脚型。前年のジャパンカップをコースレコード2分20秒3で制しており、日本の馬場で結果を出している点が海外勢の中で大きな材料です。外国馬初の連覇がかかります。</td>
-<td class="reason">G1・6勝。前走は英チャンピオンS 2着（勝ち馬オンブズマン）。今年はドバイシーマクラシックとサンクルー大賞を勝ち、キングジョージでも2着に入っています。</td>
-</tr>
-<tr>
-<td><strong>ダノンデサイル</strong>（8枠16番）<br><span class="reason">牡5・栗東／安田翔伍厩舎<br>騎手：戸崎圭太</span></td>
-<td class="reason">2024年の日本ダービー馬で、東京芝2400mはそのダービーを勝った舞台です。前走の天皇賞（秋）は大外から上がり最速32秒9で差し切りました。過去10年のジャパンカップで前走1着馬は7勝しており、前走G1勝ちのローテーションはデータ面でも主流です。</td>
-<td class="reason">G1・3勝（日本ダービー、ドバイシーマクラシック、天皇賞・秋）。前走 11月1日の天皇賞（秋）1着（2馬身半差）。</td>
-</tr>
-<tr>
-<td><strong>クロワデュノール</strong>（2枠4番）<br><span class="reason">牡4・栗東／斉藤崇史厩舎<br>騎手：C.デムーロ</span></td>
-<td class="reason">先行して押し切る競馬ができる2025年の日本ダービー馬。父キタサンブラックは2016年のジャパンカップ勝ち馬です。前走は進路で不利があった中での5着で、距離が2400mに戻る今回は巻き返しが焦点になります。</td>
-<td class="reason">G1・4勝。今年は大阪杯と天皇賞（春）を優勝。前走 天皇賞（秋）5着。</td>
-</tr>
+<tr><td><strong>ミッキーファイト</strong>（6枠11番）<br><span class="reason">牡5・美浦／田中博康厩舎<br>騎手：戸崎圭太・58kg</span></td><td class="reason">先行して抜け出すタイプ。ダート1800mは5戦5勝とされ、距離適性の実績が厚いコース替わりでも左回りの実績があります。</td><td class="reason">通算14戦すべて3着以内、重賞7勝（うちG1／Jpn1級3勝）と報じられています。前走は日本テレビ盃1着、その前は帝王賞1着、かしわ記念2着。レーティング119。</td></tr>
+<tr><td><strong>ウィルソンテソーロ</strong>（6枠12番）<br><span class="reason">牡7・美浦／高木登厩舎<br>騎手：川田将雅・58kg</span></td><td class="reason">好位〜中団から安定して上位に来るタイプ。このレースは相性が際立ちますが、7歳での勝利例は過去10年で未確認です。</td><td class="reason">チャンピオンズカップは3年連続2着（直近2年はいずれもハナ差）。今年はG1／Jpn1級で2・1・2・3・2着と衰えは見せず、前走JBCスプリント2着、かしわ記念1着。今回が引退レースと報じられています。レーティング119。</td></tr>
+<tr><td><strong>ダブルハートボンド</strong>（7枠13番）<br><span class="reason">牝5・栗東／大久保龍志厩舎<br>騎手：坂井瑠星・56kg</span></td><td class="reason">前で運ぶタイプ（近4走の4角平均は2.5番手前後との集計あり）。牝馬による連覇がかかります。</td><td class="reason">前年のチャンピオンズカップ勝ち馬。前走レディスプレリュード4着、2月のフェブラリーS3着。近走の着順の詳細なタイム・上がり3Fは未確認です。</td></tr>
 </table>
-<p style="margin-top:20px"><strong>京都2歳ステークス（G3・京都芝2000m）</strong></p>
+</div>
+<div class="panel" style="margin-top:14px">
+<p><strong>ステイヤーズステークス（G2・中山芝3600m）</strong></p>
 <table class="stack">
 <tr><th>馬名</th><th>脚質・特徴</th><th>データ・近走</th></tr>
-<tr>
-<td><strong>ドラゴンバルド</strong>（8枠10番）<br><span class="reason">牡2・栗東／福永祐一厩舎・父コントレイル<br>騎手：J.モレイラ（今回から騎乗）</span></td>
-<td class="reason">中団から運ぶタイプで、2戦とも上がり上位を記録しています。同コースの1勝クラスで2着に入っており、今回の出走馬の中で京都芝2000mの実績が最も濃い1頭です。</td>
-<td class="reason">2戦1勝。前走 10月10日 紫菊賞（京都芝2000m）2着（ハナ差、上がり33秒9）。新馬戦（中京芝2000m）1着。</td>
-</tr>
-<tr>
-<td><strong>ネーロノワール</strong>（7枠9番）<br><span class="reason">牝2・栗東／斉藤崇史厩舎・父キタサンブラック<br>騎手：川田将雅</span></td>
-<td class="reason">新馬戦は1コーナー14番手から、3コーナーで6番手まで押し上げて勝った差し脚質。上がり3F34秒9はそのレース最速でした。牝馬で55kgと負担重量でも恵まれます。</td>
-<td class="reason">1戦1勝。前走 9月26日 阪神芝2000m新馬 1着（2分03秒3、2馬身半差）。</td>
-</tr>
-<tr>
-<td><strong>ノヴァヴェローチェ</strong>（7枠8番）<br><span class="reason">牡2・栗東／上村洋行厩舎・父エフフォーリア<br>騎手：北村友一</span></td>
-<td class="reason">先行して4コーナーで先頭に立つ競馬で新馬戦を勝ちました。今回は7月のデビュー以来4か月ぶりで、2000mは初めてのため、距離と久々の対応がデータの分かれ目です。</td>
-<td class="reason">1戦1勝。前走 7月26日 札幌芝1800m新馬 1着（後続に0秒6差）。</td>
-</tr>
+<tr><td><strong>ホーエリート</strong>（7枠13番）<br><span class="reason">牝5・美浦／田島俊明厩舎・父ルーラーシップ<br>騎手：戸崎圭太・56kg</span></td><td class="reason">長距離でじわじわ脚を使うタイプ。昨年のこのレースを3枠3番から勝っており、距離への適性は実績で示されています。今回は外めの7枠13番です。</td><td class="reason">前走アルゼンチン共和国杯（東京芝2500m）で13番人気ながらクビ差2着。昨年12月にステイヤーズSを優勝。牝馬初の連覇がかかります。</td></tr>
+<tr><td><strong>コーチェラバレー</strong>（6枠11番）<br><span class="reason">牡4・栗東／安田翔伍厩舎<br>騎手：横山和生・57kg</span></td><td class="reason">前〜中団から自分のタイミングで動けるタイプとみられます。今回は前走から斤量が増える点が材料です（前走54kg→57kgとの指摘あり）。</td><td class="reason">前走丹頂Sを後続に大きな差（7馬身差／1秒1差と報じられています）をつけて勝利。格上挑戦での長距離実績の積み上げが焦点です。</td></tr>
+<tr><td><strong>ローシャムパーク</strong>（5枠9番）<br><span class="reason">牡7・美浦／田中博康厩舎・父ハービンジャー<br>騎手：C.ルメール・57kg</span></td><td class="reason">中距離重賞で実績を重ねてきた馬で、今回がキャリア初の3000mを超えるレースへの挑戦です。スタミナへの対応が最大の論点です。</td><td class="reason">近走の詳細な着順・タイムは未確認のため、推測では埋めていません。枠順は5枠9番で確定しています。</td></tr>
 </table>
-<p style="margin-top:20px"><strong>京阪杯（G3・京都芝1200m）</strong></p>
+</div>
+<div class="panel" style="margin-top:14px">
+<p><strong>鳴尾記念（G3・阪神芝1800m）</strong></p>
 <table class="stack">
 <tr><th>馬名</th><th>脚質・特徴</th><th>データ・近走</th></tr>
-<tr>
-<td><strong>リリージョワ</strong>（4枠7番）<br><span class="reason">牝3・栗東／武幸四郎厩舎・父シルバーステート<br>騎手：浜中俊・54kg</span></td>
-<td class="reason">デビュー当初は逃げ・先行でしたが、前走は中団から差し切る競馬に転換して結果を出しました。京都芝は3戦3勝で、コース適性が際立ちます。3歳牝馬で54kgと斤量も軽い条件です。</td>
-<td class="reason">前走 京都芝1200m オパールS 1着（上がり32秒8）。その前は中京記念14着、桜花賞11着とマイルで崩れていました。</td>
-</tr>
-<tr>
-<td><strong>レイピア</strong>（3枠5番）<br><span class="reason">牡4・栗東／中竹和也厩舎<br>騎手：佐々木大輔・57kg</span></td>
-<td class="reason">重賞未勝利ながらG3で2着3回・3着2回と、あと一歩の競馬を続けているスプリンターです。京都芝1200mでも2着2回・3着1回とコース相性は悪くありません。</td>
-<td class="reason">前走 スプリンターズS 13着。今年の芝1200m重賞はCBC賞2着、函館スプリントS 3着、オーシャンS 2着、高松宮記念5着。</td>
-</tr>
-<tr>
-<td><strong>エーティーマクフィ</strong>（8枠18番）<br><span class="reason">牡7・栗東／武英智厩舎・父マクフィ<br>騎手：富田暁・58kg</span></td>
-<td class="reason">後方から大外を回して伸びる末脚型で、前年は同じレースをその脚で制しました。今回はトップハンデ58kgと大外18番が条件面の論点で、展開がはまるかどうかが鍵になります。</td>
-<td class="reason">前年の京阪杯優勝馬。前走 スプリンターズS 7着。</td>
-</tr>
+<tr><td><strong>ゾロアストロ</strong>（7枠13番）<br><span class="reason">牡3・美浦／宮田敬介厩舎・父モーリス<br>騎手：岩田望来・57kg</span></td><td class="reason">好位〜中団（4角6番手前後）から速い上がりを使えるタイプ。芝1800mは3戦2勝・3着以内3回との集計があります。</td><td class="reason">通算9戦3勝・2着2回・3着1回。きさらぎ賞と新潟記念のG3を2勝。新潟記念は4角6番手から上がり33.8（最速）で1着。阪神コースは今回が初めて、前走から間隔が空いている点は未確認要素です。</td></tr>
+<tr><td><strong>デビットバローズ</strong>（5枠9番）<br><span class="reason">セン7・栗東／上村洋行厩舎<br>騎手：池添謙一・58kg</span></td><td class="reason">先行〜好位から運ぶタイプ。前年のこのレースは4角4番手から上がり2位の脚で勝っています。</td><td class="reason">前年の鳴尾記念勝ち馬で連覇がかかります。阪神芝1800mは7戦3勝・3着以内4回との集計があります。前走富士S5着、函館記念11着。</td></tr>
+<tr><td><strong>サトノシャイニング</strong>（7枠15番）<br><span class="reason">牡4・栗東／杉山晴紀厩舎・父キズナ<br>騎手：西村淳也・57kg</span></td><td class="reason">好位〜中団から運ぶタイプ。昨年のきさらぎ賞を勝った芝1800mへの距離短縮が材料です。</td><td class="reason">昨年の皐月賞5着・日本ダービー4着。近走は毎日王冠6着（勝ち馬と0.4秒差との報あり）。中間の追い切りで好時計が報じられています。詳細な近走タイムは未確認です。</td></tr>
 </table>
-<p class="note-small" style="margin-top:12px">※ 注目馬は確定した出走馬（ジャパンカップは11月26日、京都2歳S・京阪杯は11月27日の枠順確定時点）から、脚質・コース適性・近走内容をもとに選んでいます。脚質の細部など取得できなかった項目は「未確認」とし、推測では埋めていません（京阪杯の一部出走馬の近走詳細は未確認です）。</p>
+<p class="note-small" style="margin-top:12px">※ 注目馬は確定した出走馬（チャンピオンズカップは12月3日、ステイヤーズS・鳴尾記念は12月4日の枠順確定時点）から、脚質・コース適性・近走内容をもとに選んでいます。取得できなかった項目は「未確認」とし、推測では埋めていません。</p>
 </div>
 </section>
 
+<section id="entries">
+<h2>出走表（確定）</h2>
+<div class="panel"><p><strong>チャンピオンズカップ 出走馬16頭</strong>（中京11R・ダート1800m・15:40発走）</p><div class="tscroll"><table style="margin-top:12px"><tr><th>枠-馬番</th><th>馬名</th><th>性齢</th><th>斤量</th><th>騎手</th></tr>
+<tr><td>1-1</td><td>ヴァルツァーシャル</td><td>牡7</td><td>58</td><td>斎藤新</td></tr>
+<tr><td>1-2</td><td>ドンインザムード</td><td>牡4</td><td>58</td><td>荻野極</td></tr>
+<tr><td>2-3</td><td>テンカジョウ</td><td>牝5</td><td>56</td><td>池添謙一</td></tr>
+<tr><td>2-4</td><td>パイロマンサー</td><td>牡3</td><td>57</td><td>C.ルメール</td></tr>
+<tr><td>3-5</td><td>シルバーレシオ</td><td>牡3</td><td>57</td><td>C.デムーロ</td></tr>
+<tr><td>3-6</td><td>カズタンジャー</td><td>牡6</td><td>58</td><td>田山旺佑</td></tr>
+<tr><td>4-7</td><td>ラムジェット</td><td>牡5</td><td>58</td><td>三浦皇成</td></tr>
+<tr><td>4-8</td><td>ペリエール</td><td>牡6</td><td>58</td><td>武豊</td></tr>
+<tr><td>5-9</td><td>バトルクライ</td><td>牡7</td><td>58</td><td>原優介</td></tr>
+<tr><td>5-10</td><td>ロードクロンヌ</td><td>牡5</td><td>58</td><td>横山和生</td></tr>
+<tr><td>6-11</td><td>ミッキーファイト</td><td>牡5</td><td>58</td><td>戸崎圭太</td></tr>
+<tr><td>6-12</td><td>ウィルソンテソーロ</td><td>牡7</td><td>58</td><td>川田将雅</td></tr>
+<tr><td>7-13</td><td>ダブルハートボンド</td><td>牝5</td><td>56</td><td>坂井瑠星</td></tr>
+<tr><td>7-14</td><td>ハピ</td><td>牡7</td><td>58</td><td>岩田望来</td></tr>
+<tr><td>8-15</td><td>ルヴァレドクール</td><td>セン4</td><td>58</td><td>石川裕紀人</td></tr>
+<tr><td>8-16</td><td>ムルソー</td><td>牡5</td><td>58</td><td>松山弘平</td></tr>
+</table></div></div>
+<div class="panel" style="margin-top:14px"><p><strong>ステイヤーズステークス 出走馬15頭</strong>（中山11R・芝3600m・15:45発走）</p><div class="tscroll"><table style="margin-top:12px"><tr><th>枠-馬番</th><th>馬名</th><th>性齢</th><th>斤量</th><th>騎手</th></tr>
+<tr><td>1-1</td><td>ゴールデンスナップ</td><td>牝6</td><td>55</td><td>浜中俊</td></tr>
+<tr><td>2-2</td><td>シルブロン</td><td>セン8</td><td>57</td><td>武藤雅</td></tr>
+<tr><td>2-3</td><td>ミラージュナイト</td><td>牡4</td><td>57</td><td>丹内祐次</td></tr>
+<tr><td>3-4</td><td>マイネルカンパーナ</td><td>牡6</td><td>57</td><td>津村明秀</td></tr>
+<tr><td>3-5</td><td>メリオーレム</td><td>牡5</td><td>57</td><td>杉原誠人</td></tr>
+<tr><td>4-6</td><td>ヴェルミセル</td><td>牝6</td><td>55</td><td>菅原明良</td></tr>
+<tr><td>4-7</td><td>メイショウブレゲ</td><td>牡7</td><td>57</td><td>石橋脩</td></tr>
+<tr><td>5-8</td><td>チャックネイト</td><td>セン8</td><td>57</td><td>R.ムーア</td></tr>
+<tr><td>5-9</td><td>ローシャムパーク</td><td>牡7</td><td>57</td><td>C.ルメール</td></tr>
+<tr><td>6-10</td><td>ブレイヴロッカー</td><td>セン6</td><td>57</td><td>荻野極</td></tr>
+<tr><td>6-11</td><td>コーチェラバレー</td><td>牡4</td><td>57</td><td>横山和生</td></tr>
+<tr><td>7-12</td><td>パンジャ</td><td>牡5</td><td>57</td><td>田辺裕信</td></tr>
+<tr><td>7-13</td><td>ホーエリート</td><td>牝5</td><td>56</td><td>戸崎圭太</td></tr>
+<tr><td>8-14</td><td>ショウナンラプンタ</td><td>牡5</td><td>57</td><td>A.プーシャン</td></tr>
+<tr><td>8-15</td><td>コスモブッドレア</td><td>牡5</td><td>57</td><td>菊沢一樹</td></tr>
+</table></div></div>
+<div class="panel" style="margin-top:14px"><p><strong>鳴尾記念 出走馬18頭</strong>（阪神・芝1800m）</p><div class="tscroll"><table style="margin-top:12px"><tr><th>枠-馬番</th><th>馬名</th><th>性齢</th><th>斤量</th><th>騎手</th></tr>
+<tr><td>1-1</td><td>ホウオウビスケッツ</td><td>牡6</td><td>57</td><td>岩田康誠</td></tr>
+<tr><td>1-2</td><td>センツブラッド</td><td>牡4</td><td>57</td><td>川田将雅</td></tr>
+<tr><td>2-3</td><td>ファーヴェント</td><td>牡5</td><td>57</td><td>C.デムーロ</td></tr>
+<tr><td>2-4</td><td>メイショウハチコウ</td><td>牡3</td><td>56</td><td>菱田裕二</td></tr>
+<tr><td>3-5</td><td>レディネス</td><td>牡4</td><td>57</td><td>横山典弘</td></tr>
+<tr><td>3-6</td><td>レガーロデルシエロ</td><td>牡5</td><td>57</td><td>幸英明</td></tr>
+<tr><td>4-7</td><td>キープカルム</td><td>牡5</td><td>57</td><td>坂井瑠星</td></tr>
+<tr><td>4-8</td><td>ブエナオンダ</td><td>未確認</td><td>58</td><td>田山旺佑</td></tr>
+<tr><td>5-9</td><td>デビットバローズ</td><td>セン7</td><td>58</td><td>池添謙一</td></tr>
+<tr><td>5-10</td><td>ヤマニンブークリエ</td><td>牡4</td><td>57</td><td>角田大和</td></tr>
+<tr><td>6-11</td><td>ガイアメンテ</td><td>牡5</td><td>57</td><td>武豊</td></tr>
+<tr><td>6-12</td><td>ロングラン</td><td>牡8</td><td>58</td><td>高倉稜</td></tr>
+<tr><td>7-13</td><td>ゾロアストロ</td><td>牡3</td><td>57</td><td>岩田望来</td></tr>
+<tr><td>7-14</td><td>ロードデルレイ</td><td>牡6</td><td>58</td><td>T.マーカンド</td></tr>
+<tr><td>7-15</td><td>サトノシャイニング</td><td>牡4</td><td>57</td><td>西村淳也</td></tr>
+<tr><td>8-16</td><td>ショウナンマグマ</td><td>セン7</td><td>57</td><td>吉村誠之助</td></tr>
+<tr><td>8-17</td><td>ゴンバデカーブース</td><td>牡5</td><td>57</td><td>飛田愛斗</td></tr>
+<tr><td>8-18</td><td>サフィラ</td><td>牝5</td><td>55</td><td>松山弘平</td></tr>
+</table></div><p class="note-small" style="margin-top:12px">※ ブエナオンダの性齢は今回参照した枠順報道では確認できなかったため「未確認」としています。</p></div>
+</section>
+
 <section id="jockeys">
-<h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M8.8 13.6L7 21l5-2.6L17 21l-1.8-7.4"/></svg> 勝率の高い騎手</h2>
+<h2>勝率の高い騎手</h2>
 <div class="panel">
-<p>JRA騎手リーディング（2026年、障害戦を含みません）。下表は2026年11月1日終了時点の集計（出典：SPAIA競馬 騎手リーディング）です。その後の開催を経て、11月22日終了時点ではC.ルメールが158勝、岩田望来が128勝まで勝利数を伸ばしています（11月22日時点の騎乗数・勝率は未確認のため、表の数字は11月1日時点のまま掲載しています）。</p>
+<p>JRA騎手リーディング（2026年、障害戦を含みません）。下表は2026年11月1日終了時点の集計（出典：SPAIA競馬 騎手リーディング）です。その後の11月開催（11月7日〜30日）では、C.ルメールが引き続き首位を維持し、期間内に16勝（勝率23.9%）、C.デムーロが期間内最多の19勝を挙げたと報じられています。11月終了時点の勝利数は、岩田望来133勝、松山弘平129勝、横山武史111勝、川田将雅101勝（8年連続の年間100勝達成）です。11月終了時点の全騎手の騎乗数・勝率の詳細は未確認のため、表の数字は11月1日時点のまま掲載しています。</p>
 <div class="tscroll">
 <table style="margin-top:12px">
-<tr><th colspan="5">勝利数トップ5</th></tr>
+<tr><th colspan="5">勝利数トップ5（2026年11月1日終了時点）</th></tr>
 <tr><th>順位</th><th>騎手</th><th>勝利数</th><th>騎乗数</th><th>勝率</th></tr>
 <tr><td>1</td><td>C.ルメール</td><td class="score">147勝</td><td>495</td><td>29.7%</td></tr>
 <tr><td>2</td><td>岩田望来</td><td class="score">124勝</td><td>659</td><td>18.8%</td></tr>
@@ -547,7 +208,7 @@ table{font-size:13px}
 <tr><td>5</td><td>川田将雅</td><td class="score">91勝</td><td>432</td><td>21.1%</td></tr>
 </table>
 <table style="margin-top:20px">
-<tr><th colspan="5">勝率トップ5（年間200騎乗以上の騎手）</th></tr>
+<tr><th colspan="5">勝率トップ5（年間200騎乗以上の騎手・2026年11月1日終了時点）</th></tr>
 <tr><th>順位</th><th>騎手</th><th>勝率</th><th>勝利数</th><th>騎乗数</th></tr>
 <tr><td>1</td><td>C.ルメール</td><td class="score">29.7%</td><td>147勝</td><td>495</td></tr>
 <tr><td>2</td><td>川田将雅</td><td class="score">21.1%</td><td>91勝</td><td>432</td></tr>
@@ -556,30 +217,26 @@ table{font-size:13px}
 <tr><td>5</td><td>坂井瑠星</td><td class="score">16.7%</td><td>89勝</td><td>533</td></tr>
 </table>
 </div>
-<p class="note-small" style="margin-top:12px">※ 勝率の表は、短期免許の外国人騎手など騎乗数の少ない騎手だと数字が上下しやすいため、年間200騎乗以上の騎手に絞っています。松山弘平と坂井瑠星は表示上、同率の16.7%です。<br>
-※ この週末の重賞での騎乗（確定済み）：ルメールはジャパンカップのマスカレードボール（3枠6番）、川田将雅は京都2歳Sのネーロノワール（7枠9番）と京阪杯のインブロリオ（3枠6番）、坂井瑠星はジャパンカップのエシカルダイヤモンド（8枠18番）と京都2歳Sのゴールデンプロミス（6枠6番）、松山弘平は京都2歳Sのショウナンバトレニ（3枠3番）と京阪杯のジェニファー（1枠1番）、岩田望来は京都2歳Sのアーケントレイル（1枠1番）、戸崎圭太はジャパンカップのダノンデサイル（8枠16番）に騎乗します。</p>
+<p class="note-small" style="margin-top:12px">※ 勝率の表は、短期免許の外国人騎手など騎乗数の少ない騎手だと数字が上下しやすいため、年間200騎乗以上の騎手に絞っています（母数が小さい騎手は対象外とし、その旨を明記しています）。松山弘平と坂井瑠星は表示上、同率の16.7%です。<br>
+※ この週末の重賞での騎乗（確定済み）：ルメールはステイヤーズSのローシャムパーク（5枠9番）とチャンピオンズカップのパイロマンサー（2枠4番）、川田将雅はチャンピオンズカップのウィルソンテソーロ（6枠12番）と鳴尾記念のセンツブラッド（1枠2番）、松山弘平はチャンピオンズカップのムルソー（8枠16番）と鳴尾記念のサフィラ（8枠18番）、坂井瑠星はチャンピオンズカップのダブルハートボンド（7枠13番）と鳴尾記念のキープカルム（4枠7番）、岩田望来はチャンピオンズカップのハピ（7枠14番）と鳴尾記念のゾロアストロ（7枠13番）、戸崎圭太はステイヤーズSのホーエリート（7枠13番）とチャンピオンズカップのミッキーファイト（6枠11番）に騎乗します。</p>
 </div>
 </section>
 
 <section id="rules">
-<h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.3" cy="6" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.3" cy="12" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.3" cy="18" r="1.15" fill="currentColor" stroke="none"/></svg> 競馬検証のルール</h2>
-<div class="panel">
-<ul class="rules">
-<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg> 対象はJRAの<strong>重賞レース</strong>（G1・G2・G3）と<strong>各場のメインレース（11R）</strong>です。重賞とメインは別々に集計します。</li>
-<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2.5"/><path d="M3.5 9.8h17M8 3v4M16 3v4"/></svg> 検証は<strong>2026年11月28日（ジャパンカップ週）から開始</strong>します。予想は週末の朝に公開し、レース後に答え合わせします。</li>
-<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-8"/><path d="M10 20V5"/><path d="M16 20v-5"/><path d="M2.5 20h19"/></svg> 予想は<strong>三連単＋馬連</strong>。全買い目を100円ずつ買った想定のシミュレーションで、的中率と回収率を集計します。</li>
-<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.8 4.8"/></svg> 外れたレースも隠さず、的中率・回収率をそのまま公開します。</li>
-<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg> これは検証データの公開であり、<strong>買い推奨ではありません</strong>。「当たる」「勝てる」といった約束はしません。</li>
-</ul>
-</div>
+<h2>競馬検証のルール</h2>
+<div class="panel"><ul class="rules">
+<li>対象はJRAの<strong>重賞レース</strong>（G1・G2・G3）と<strong>各場のメインレース（11R）</strong>です。重賞とメインは別々に集計します。</li>
+<li>検証は<strong>2026年11月28日（ジャパンカップ週）から開始</strong>します。予想は週末の朝に公開し、レース後に答え合わせします。</li>
+<li>予想は<strong>三連単＋馬連</strong>。全買い目を100円ずつ買った想定のシミュレーションで、的中率と回収率を集計します。</li>
+<li>外れたレースも隠さず、的中率・回収率をそのまま公開します。</li>
+<li>これは検証データの公開であり、<strong>買い推奨ではありません</strong>。「当たる」「勝てる」といった約束はしません。</li>
+</ul></div>
 </section>
-
 <footer>
 AI研究部｜AI予想の全レース検証データを毎日公開しています<br>
 運営：AI研究部（AIを使用して運営しています）<br>
 <a href="index.html">トップページ</a> ／ <a href="https://note.com/calm_dbai">note</a> ／ <a href="https://x.com/nukodbai">X</a>
 </footer>
-
 </div>
 <script data-goatcounter="https://ai-kenkyubu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
