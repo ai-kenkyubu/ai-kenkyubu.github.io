@@ -1,30 +1,29 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "stats": {
-    "hpVisitors": 7,
-    "noteViews": 35,
-    "followers": 26,
-    "date": "2026-12-03"
+    "hpVisitors": 10,
+    "noteViews": 60,
+    "followers": 28,
+    "date": "2026-12-04"
   },
   "results": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "keirin": {
-      "races": 75,
-      "trifectaHits": 15,
-      "exactaHits": 30,
-      "returnRate": 137.8,
-      "simPnl": 23980,
-      "returnRateDiff": 76.9,
+      "races": 63,
+      "trifectaHits": 5,
+      "exactaHits": 14,
+      "returnRate": 58.9,
+      "simPnl": -22570,
+      "returnRateDiff": -78.9,
       "cumulative": {
-        "races": 1989,
-        "trifectaHits": 451,
-        "exactaHits": 804,
-        "returnRate": 71.9,
-        "simPnl": -480980,
-        "totalRaces": 1989
+        "races": 2052,
+        "trifectaHits": 456,
+        "exactaHits": 818,
+        "returnRate": 71.5,
+        "simPnl": -503550,
+        "totalRaces": 2052
       },
       "trend": [
-        25.1,
         55.0,
         49.0,
         59.4,
@@ -37,23 +36,24 @@
         57.6,
         116.5,
         60.9,
-        137.8
+        137.8,
+        58.9
       ]
     },
     "boat": {
-      "races": 144,
-      "trifectaHits": 22,
-      "exactaHits": 45,
-      "returnRate": 62.4,
-      "simPnl": -54000,
-      "returnRateDiff": -2.1,
+      "races": 156,
+      "trifectaHits": 25,
+      "exactaHits": 54,
+      "returnRate": 62.5,
+      "simPnl": -58090,
+      "returnRateDiff": 0.1,
       "cumulative": {
-        "races": 1928,
-        "trifectaHits": 393,
-        "exactaHits": 710,
-        "returnRate": 75.4,
-        "simPnl": -468310,
-        "totalRaces": 1928
+        "races": 2084,
+        "trifectaHits": 418,
+        "exactaHits": 764,
+        "returnRate": 74.4,
+        "simPnl": -526400,
+        "totalRaces": 2084
       },
       "trend": [
         81.1,
@@ -68,7 +68,8 @@
         80.3,
         61.0,
         64.5,
-        62.4
+        62.4,
+        62.5
       ]
     }
   }
