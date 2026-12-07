@@ -75,6 +75,13 @@ table{font-size:13px}
 .cards{grid-template-columns:1fr 1fr;gap:9px}
 .card{padding:11px 12px}
 }
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.link-card{display:block;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:18px;text-decoration:none;color:var(--text);transition:border-color .15s,transform .15s}
+.link-card:hover{border-color:var(--cyan);transform:translateY(-2px)}
+.link-card .t{font-weight:700;font-size:1.05rem}
+.link-card .d{color:var(--muted);font-size:.88rem;margin-top:6px}
+.link-card .arrow{color:var(--cyan);font-weight:700}
+@media(max-width:640px){.links{grid-template-columns:1fr}}
 </style>
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#0b0f1a">
@@ -232,6 +239,24 @@ table{font-size:13px}
 <li>これは検証データの公開であり、<strong>買い推奨ではありません</strong>。「当たる」「勝てる」といった約束はしません。</li>
 </ul></div>
 </section>
+<section id="next">
+<h2>次はこれ</h2>
+<div class="links">
+<a class="link-card" href="keirin.html" style="border-left:4px solid #f472b6">
+<div class="t">競輪トップ（予想検証） <span class="arrow">›</span></div>
+<div class="d">競輪の全レース予想と検証を毎日公開しています。</div>
+</a>
+<a class="link-card" href="boat.html" style="border-left:4px solid #38bdf8">
+<div class="t">競艇トップ（予想検証） <span class="arrow">›</span></div>
+<div class="d">競艇の全レース予想と検証を毎日公開しています。</div>
+</a>
+<a class="link-card" href="/portal/" style="border-left:4px solid #22d3ee">
+<div class="t">AI研究部ポータル <span class="arrow">›</span></div>
+<div class="d">4つの競技の検証ページと、実験サイト「白黒ラボ」「AI物価観測所」への入口です。</div>
+</a>
+</div>
+</section>
+
 <footer>
 AI研究部｜AI予想の全レース検証データを毎日公開しています<br>
 運営：AI研究部（AIを使用して運営しています）<br>
