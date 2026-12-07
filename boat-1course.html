@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>競艇・場別1コース勝率｜全24場56,137レース集計｜AI研究部 予想検証ラボ</title>
+<meta name="description" content="ボートレース公式成績1年分・全24場56,137レースを集計した場別1コース勝率。全体55.4%、最も高い下関61.9%と最も低い戸田41.6%で20.3ポイントの差がありました。">
+<meta property="og:title" content="競艇・場別1コース勝率｜AI研究部 予想検証ラボ">
+<meta property="og:description" content="全24場・56,137レースの1コース勝率を場別に集計。全体55.4%、下関61.9%〜戸田41.6%。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-kenkyubu.github.io/boat-1course.html">
+<meta property="og:image" content="https://ai-kenkyubu.github.io/banner.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --bg:#070b1a; --panel:#0e1530; --panel2:#111a3d;
+    --cyan:#22d3ee; --violet:#a78bfa; --green:#34d399;
+    --text:#e8ecf8; --muted:#9aa7c7; --line:#23305e;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;line-height:1.7}
+  a{color:var(--cyan)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 16px 64px}
+  header.hero{padding:28px 0 8px;text-align:center}
+  h1{font-size:1.8rem;letter-spacing:.05em}
+  h1 .grad{background:linear-gradient(90deg,var(--cyan),var(--violet),var(--green));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tagline{color:var(--muted);margin-top:6px}
+  section{margin-top:40px}
+  h2{font-size:1.25rem;border-left:4px solid var(--cyan);padding-left:10px;margin-bottom:14px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+  table{width:100%;border-collapse:collapse;font-size:.95rem}
+  th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  th{color:var(--muted);font-weight:600;white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  td.num,th.num{text-align:right;white-space:nowrap}
+  .note-small{color:var(--muted);font-size:.85rem}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center}
+  .back{margin-top:20px;display:inline-block}
+  .ic{width:1.05em;height:1.05em;vertical-align:-.17em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  img{max-width:100%}
+  html,body{overflow-x:clip}
+  @media(max-width:640px){ h1{font-size:1.4rem} h2{font-size:1.15rem} table{font-size:13px} }
+  .big-nums{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px}
+  .big-num{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 18px;flex:1;min-width:180px}
+  .big-num .label{color:var(--muted);font-size:.85rem}
+  .big-num .value{font-size:1.9rem;font-weight:800;line-height:1.3}
+  .faq-item{margin-top:16px}
+  .faq-item:first-of-type{margin-top:0}
+  .faq-q{font-weight:700}
+  .faq-q::before{content:"Q. ";color:var(--cyan)}
+  .faq-a{margin-top:4px}
+  .faq-a::before{content:"A. ";color:var(--green);font-weight:700}
+</style>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b0f1a">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "競艇で1コースが一番強い場はどこですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2025年12月1日〜2026年11月30日の全24場・56,137レースの集計では、下関の1コース勝率が61.9%（2,288レース）で最も高くなりました。次いで大村61.3%、芦屋61.1%、徳山60.8%と、60%を超える場が4つありました。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "競艇で1コースが一番弱い場はどこですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "同じ集計では、戸田の1コース勝率が41.6%（2,294レース）で最も低くなりました。次いで平和島44.5%、江戸川46.4%で、最も高い下関（61.9%）とは20.3ポイントの差がありました。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "競艇の1コース勝率の平均はどのくらいですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "全24場・56,137レース全体の1コース勝率は55.4%でした（1コースの1着は31,107レース）。場によって41.6%〜61.9%まで差があり、「インが強い」という傾向の度合いは場ごとに異なります。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a href="/portal/" style="display:block;text-align:center;padding:12px 10px;background:linear-gradient(92deg,#0e4d7a,#3b2a7a);color:#fff;font-weight:900;font-size:16px;text-decoration:none;letter-spacing:.05em;position:relative;z-index:99"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg> AI研究部ポータル TOPへ →</a>
+<div class="wrap">
+
+  <header class="hero">
+    <h1>競艇・場別 <span class="grad">1コース勝率</span></h1>
+    <p class="tagline">ボートレース公式成績1年分・全24場を全部数えて、場ごとの「インの強さ」を集計したページです。</p>
+    <a class="back" href="boat.html">← 競艇トップに戻る</a>
+  </header>
+
+  <section>
+    <h2>結論：インの強さは場によって大きく違う</h2>
+    <div class="panel">
+      <p>2025年12月1日〜2026年11月30日の1年間、全24場・56,137レースについて、進入コース1コースの艇が1着になった割合（1コース勝率）を場別に集計しました。</p>
+      <div class="big-nums">
+        <div class="big-num"><div class="label">全体の1コース勝率</div><div class="value">55.4%</div><div class="note-small">56,137レース中31,107勝</div></div>
+        <div class="big-num"><div class="label">最も高い場：下関</div><div class="value">61.9%</div><div class="note-small">2,288レース</div></div>
+        <div class="big-num"><div class="label">最も低い場：戸田</div><div class="value">41.6%</div><div class="note-small">2,294レース／下関との差は20.3ポイント</div></div>
+      </div>
+      <p style="margin-top:14px">「インが強い」という大枠は全場共通でしたが、その度合いは場によってかなり違います。上位には下関・大村・芦屋・徳山と60%を超える場が4つ並び、下位の戸田・平和島・江戸川は45%前後かそれ以下で、全体平均（55.4%）を10ポイント以上下回りました。各場とも2,000レース以上の母数があるため、数レースの偶然で順位が入れ替わる規模の差ではありません。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>場別ランキング（全24場）</h2>
+    <div class="panel">
+      <table>
+        <thead>
+          <tr><th class="num">順位</th><th>場</th><th class="num">レース数</th><th class="num">1コース勝率</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="num">1</td><td>下関</td><td class="num">2,288</td><td class="num">61.9%</td></tr>
+          <tr><td class="num">2</td><td>大村</td><td class="num">2,421</td><td class="num">61.3%</td></tr>
+          <tr><td class="num">3</td><td>芦屋</td><td class="num">2,244</td><td class="num">61.1%</td></tr>
+          <tr><td class="num">4</td><td>徳山</td><td class="num">2,574</td><td class="num">60.8%</td></tr>
+          <tr><td class="num">5</td><td>尼崎</td><td class="num">2,726</td><td class="num">60.0%</td></tr>
+          <tr><td class="num">6</td><td>福岡</td><td class="num">2,303</td><td class="num">59.5%</td></tr>
+          <tr><td class="num">7</td><td>若松</td><td class="num">2,244</td><td class="num">58.8%</td></tr>
+          <tr><td class="num">8</td><td>常滑</td><td class="num">2,526</td><td class="num">58.5%</td></tr>
+          <tr><td class="num">9</td><td>住之江</td><td class="num">2,183</td><td class="num">58.0%</td></tr>
+          <tr><td class="num">10</td><td>宮島</td><td class="num">2,345</td><td class="num">57.9%</td></tr>
+          <tr><td class="num">11</td><td>唐津</td><td class="num">2,358</td><td class="num">57.5%</td></tr>
+          <tr><td class="num">12</td><td>津</td><td class="num">2,270</td><td class="num">57.4%</td></tr>
+          <tr><td class="num">13</td><td>蒲郡</td><td class="num">2,435</td><td class="num">57.1%</td></tr>
+          <tr><td class="num">14</td><td>丸亀</td><td class="num">2,278</td><td class="num">55.3%</td></tr>
+          <tr><td class="num">15</td><td>びわこ</td><td class="num">2,349</td><td class="num">54.9%</td></tr>
+          <tr><td class="num">16</td><td>浜名湖</td><td class="num">2,396</td><td class="num">54.5%</td></tr>
+          <tr><td class="num">17</td><td>多摩川</td><td class="num">2,263</td><td class="num">54.4%</td></tr>
+          <tr><td class="num">18</td><td>児島</td><td class="num">2,484</td><td class="num">53.9%</td></tr>
+          <tr><td class="num">19</td><td>三国</td><td class="num">2,284</td><td class="num">51.7%</td></tr>
+          <tr><td class="num">20</td><td>桐生</td><td class="num">2,397</td><td class="num">50.6%</td></tr>
+          <tr><td class="num">21</td><td>鳴門</td><td class="num">2,155</td><td class="num">49.1%</td></tr>
+          <tr><td class="num">22</td><td>江戸川</td><td class="num">2,085</td><td class="num">46.4%</td></tr>
+          <tr><td class="num">23</td><td>平和島</td><td class="num">2,235</td><td class="num">44.5%</td></tr>
+          <tr><td class="num">24</td><td>戸田</td><td class="num">2,294</td><td class="num">41.6%</td></tr>
+        </tbody>
+      </table>
+      <p class="note-small" style="margin-top:12px">下関では10レース中6レース以上インが勝ち、戸田では10レース中4レースほどしか勝たない計算です。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>参考：コース全体で見ると</h2>
+    <div class="panel">
+      <p>コース別の1着率は、1コース55.4%、2コース13.4%、3コース12.9%、4コース10.3%、5コース6.1%、6コース1.9%でした。1コースだけが突出していて、2コース以下はなだらかに下がっていきます。場別ランキングの差は、この「突出の度合い」が場ごとに違う、と言い換えることもできます。</p>
+      <p style="margin-top:10px">また、1コースが勝った31,107レースの決まり手は、95.5%が「逃げ」でした。インの勝ち方のほとんどは、先行してそのまま逃げ切る形です。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>よくある質問</h2>
+    <div class="panel">
+      <div class="faq-item">
+        <p class="faq-q">1コースが一番強い場はどこですか？</p>
+        <p class="faq-a">下関で、1コース勝率は61.9%（2,288レース）でした。次いで大村61.3%、芦屋61.1%、徳山60.8%と、60%を超える場が4つありました。</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">1コースが一番弱い場はどこですか？</p>
+        <p class="faq-a">戸田で、1コース勝率は41.6%（2,294レース）でした。次いで平和島44.5%、江戸川46.4%で、最も高い下関とは20.3ポイントの差がありました。</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">全体の平均はどのくらいですか？</p>
+        <p class="faq-a">全24場・56,137レース全体の1コース勝率は55.4%（1コースの1着は31,107レース）でした。場によって41.6%〜61.9%まで開きがあります。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>出典・集計方法</h2>
+    <div class="panel">
+      <p class="note-small">出典：ボートレース公式「競走成績ダウンロード（Kファイル）」の成績データを集計しました。対象期間は2025年12月1日〜2026年11月30日の1年間、母数は全24場・56,137レース（1着が確定したレース。全艇フライングなどで1着が存在しない9レースは除きました）。「イン」は進入コースで判定しています。参考値として枠番1号艇そのものの勝率も数えると全体で55.0%で、1号艇が1コースに入る割合は場により97.4〜99.7%でした。場ごとの水面の特性や、開催されるレースのグレード構成、季節の偏りなどは調整していません。あくまで1年分の全レースをそのまま数えた結果です。</p>
+      <p class="note-small" style="margin-top:8px">※このページは公式成績データの集計結果の公開です。特定の場や買い方をすすめるものではありません。また、集計対象期間の傾向が将来も続くことを示すものではありません。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>関連ページ</h2>
+    <div class="panel">
+      <p><a href="boat.html">競艇トップ（毎日の予想と検証）</a></p>
+      <p style="margin-top:6px"><a href="venues-boat.html">競艇場データ（全国24場の水質と特徴）</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>AI研究部 予想検証ラボ｜AIを使用して予想と検証のデータを公開しています</p>
+    <a class="back" href="boat.html">← 競艇トップに戻る</a>
+  </footer>
+</div>
+</body>
+</html>

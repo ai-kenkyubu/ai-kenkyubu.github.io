@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>競輪・場別「荒れ度」ランキング｜全40場27,822レース集計｜AI研究部 予想検証ラボ</title>
+<meta name="description" content="KEIRIN.JP公式結果1年分・全40場27,822レースを集計した場別「荒れ度」ランキング。万車券率32.8%の大宮が1位、全場平均の万車券率は26.8%でした。">
+<meta property="og:title" content="競輪・場別「荒れ度」ランキング｜AI研究部 予想検証ラボ">
+<meta property="og:description" content="全40場・27,822レースの万車券率・平均配当・本命決着率から場別の荒れ度を集計。1位は大宮（万車券率32.8%）。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-kenkyubu.github.io/keirin-venue-rough.html">
+<meta property="og:image" content="https://ai-kenkyubu.github.io/banner.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --bg:#070b1a; --panel:#0e1530; --panel2:#111a3d;
+    --cyan:#22d3ee; --violet:#a78bfa; --green:#34d399;
+    --text:#e8ecf8; --muted:#9aa7c7; --line:#23305e;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;line-height:1.7}
+  a{color:var(--cyan)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 16px 64px}
+  header.hero{padding:28px 0 8px;text-align:center}
+  h1{font-size:1.8rem;letter-spacing:.05em}
+  h1 .grad{background:linear-gradient(90deg,var(--cyan),var(--violet),var(--green));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tagline{color:var(--muted);margin-top:6px}
+  section{margin-top:40px}
+  h2{font-size:1.25rem;border-left:4px solid var(--cyan);padding-left:10px;margin-bottom:14px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .table-scroll{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;font-size:.95rem}
+  th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  th{color:var(--muted);font-weight:600;white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  td.num,th.num{text-align:right;white-space:nowrap}
+  .note-small{color:var(--muted);font-size:.85rem}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center}
+  .back{margin-top:20px;display:inline-block}
+  .ic{width:1.05em;height:1.05em;vertical-align:-.17em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  img{max-width:100%}
+  html,body{overflow-x:clip}
+  @media(max-width:640px){ h1{font-size:1.4rem} h2{font-size:1.15rem} table{font-size:13px} }
+  .big-nums{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px}
+  .big-num{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 18px;flex:1;min-width:180px}
+  .big-num .label{color:var(--muted);font-size:.85rem}
+  .big-num .value{font-size:1.9rem;font-weight:800;line-height:1.3}
+  .faq-item{margin-top:16px}
+  .faq-item:first-of-type{margin-top:0}
+  .faq-q{font-weight:700}
+  .faq-q::before{content:"Q. ";color:var(--cyan)}
+  .faq-a{margin-top:4px}
+  .faq-a::before{content:"A. ";color:var(--green);font-weight:700}
+</style>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b0f1a">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "競輪で一番荒れる競輪場はどこですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2025年11月28日〜2026年12月3日の全40場・27,822レースの集計では、大宮が荒れ度ランキング1位でした。万車券率32.8%は全40場で最も高く、三連単が1番人気の組み合わせで決まった割合（本命決着率）は9.6%で最も低くなりました。次いで立川、松山、和歌山、松阪が上位です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "競輪で一番堅い（荒れにくい）競輪場はどこですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "同じ集計の荒れ度ランキングで最下位（最も荒れなかった）のは広島でした。万車券率は23.0%、荒れ度スコアは11.1です。次いで松戸、大垣、伊東、小田原が荒れにくい側に並びました。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "競輪の万車券率の平均はどのくらいですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "全40場・27,822レース全体の万車券率（三連単の払戻が1万円以上になったレースの割合）は26.8%でした。およそ4レースに1回が万車券で、三連単の平均配当は13,514円、本命決着率は13.4%でした。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a href="/portal/" style="display:block;text-align:center;padding:12px 10px;background:linear-gradient(92deg,#0e4d7a,#3b2a7a);color:#fff;font-weight:900;font-size:16px;text-decoration:none;letter-spacing:.05em;position:relative;z-index:99"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg> AI研究部ポータル TOPへ →</a>
+<div class="wrap">
+
+  <header class="hero">
+    <h1>競輪・場別 <span class="grad">「荒れ度」ランキング</span></h1>
+    <p class="tagline">「あの競輪場は荒れる」「ここは堅い」という感覚を、1年分・全40場の公式結果データ全部で数えて場別ランキングにしたページです。</p>
+    <a class="back" href="keirin.html">← 競輪トップに戻る</a>
+  </header>
+
+  <section>
+    <h2>結論：いちばん荒れるのは大宮だった</h2>
+    <div class="panel">
+      <p>2025年11月28日〜2026年12月3日に開催された全40場・27,822レース（三連単の払戻が確認できたレース）を集計すると、大宮の万車券率は32.8%で全場平均の26.8%を大きく上回り、三連単が1番人気の組み合わせで決まった割合（本命決着率）は9.6%と、全40場でいちばん低くなりました。</p>
+      <div class="big-nums">
+        <div class="big-num"><div class="label">荒れ度1位：大宮</div><div class="value">万車券率 32.8%</div><div class="note-small">本命決着率9.6%（全40場で最低）／533レース</div></div>
+        <div class="big-num"><div class="label">全40場の平均</div><div class="value">万車券率 26.8%</div><div class="note-small">三連単平均配当13,514円／本命決着率13.4%</div></div>
+        <div class="big-num"><div class="label">最も荒れなかった場：広島</div><div class="value">万車券率 23.0%</div><div class="note-small">荒れ度スコア11.1／783レース</div></div>
+      </div>
+      <p style="margin-top:14px">全国平均では、およそ4レースに1回が万車券、1番人気の組み合わせで決まるのは約7〜8レースに1回です。大宮は約3レースに1回が万車券になる計算で、最下位・広島の23.0%（約4.3レースに1回）と比べると、万車券の出る頻度にはっきり差があります。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>「荒れ度」の定義</h2>
+    <div class="panel">
+      <p>使った指標は3つです。</p>
+      <p style="margin-top:8px"><strong>万車券率</strong>：三連単の払戻が1万円以上になったレースの割合</p>
+      <p style="margin-top:4px"><strong>三連単平均配当</strong>：その場の全レースの払戻金の平均</p>
+      <p style="margin-top:4px"><strong>本命決着率</strong>：三連単の的中組み合わせが1番人気だった割合（競輪に単勝式はないため、「1番人気の組み合わせで決まったか」を本命決着の目安にしました）</p>
+      <p style="margin-top:4px"><strong>荒れ度スコア</strong>：3指標を場ごとに順位へ換算（0〜100）し、その平均を取った合成指標です。万車券率と平均配当は高いほど、本命決着率は低いほどスコアが上がります。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>全40場ランキング</h2>
+    <div class="panel">
+      <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th class="num">順位</th><th>場</th><th class="num">荒れ度スコア</th><th class="num">レース数</th><th class="num">三連単平均配当</th><th class="num">中央値</th><th class="num">万車券率</th><th class="num">本命決着率</th><th class="num">最高配当</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="num">1</td><td>大宮</td><td class="num">96.6</td><td class="num">533</td><td class="num">16,002円</td><td class="num">4,450円</td><td class="num">32.8%</td><td class="num">9.6%</td><td class="num">778,840円</td></tr>
+          <tr><td class="num">2</td><td>立川</td><td class="num">94.9</td><td class="num">573</td><td class="num">16,788円</td><td class="num">4,670円</td><td class="num">31.9%</td><td class="num">11.7%</td><td class="num">1,643,810円</td></tr>
+          <tr><td class="num">3</td><td>松山</td><td class="num">86.3</td><td class="num">649</td><td class="num">15,680円</td><td class="num">4,060円</td><td class="num">28.2%</td><td class="num">11.9%</td><td class="num">789,120円</td></tr>
+          <tr><td class="num">4</td><td>和歌山</td><td class="num">84.6</td><td class="num">638</td><td class="num">16,413円</td><td class="num">4,270円</td><td class="num">31.7%</td><td class="num">12.9%</td><td class="num">460,550円</td></tr>
+          <tr><td class="num">5</td><td>松阪</td><td class="num">82.1</td><td class="num">739</td><td class="num">14,575円</td><td class="num">4,460円</td><td class="num">31.1%</td><td class="num">12.4%</td><td class="num">396,790円</td></tr>
+          <tr><td class="num">6</td><td>小倉</td><td class="num">70.1</td><td class="num">876</td><td class="num">13,997円</td><td class="num">3,750円</td><td class="num">28.0%</td><td class="num">12.7%</td><td class="num">628,180円</td></tr>
+          <tr><td class="num">7</td><td>京王閣</td><td class="num">68.4</td><td class="num">836</td><td class="num">13,793円</td><td class="num">3,925円</td><td class="num">27.4%</td><td class="num">12.3%</td><td class="num">379,000円</td></tr>
+          <tr><td class="num">8</td><td>平塚</td><td class="num">67.5</td><td class="num">644</td><td class="num">13,330円</td><td class="num">4,560円</td><td class="num">30.6%</td><td class="num">12.9%</td><td class="num">340,070円</td></tr>
+          <tr><td class="num">9</td><td>弥彦</td><td class="num">67.5</td><td class="num">626</td><td class="num">14,383円</td><td class="num">3,425円</td><td class="num">26.7%</td><td class="num">12.3%</td><td class="num">493,910円</td></tr>
+          <tr><td class="num">10</td><td>四日市</td><td class="num">66.7</td><td class="num">539</td><td class="num">14,188円</td><td class="num">4,040円</td><td class="num">30.2%</td><td class="num">13.5%</td><td class="num">375,500円</td></tr>
+          <tr><td class="num">11</td><td>豊橋</td><td class="num">65.8</td><td class="num">731</td><td class="num">14,425円</td><td class="num">3,910円</td><td class="num">26.3%</td><td class="num">12.0%</td><td class="num">1,117,620円</td></tr>
+          <tr><td class="num">12</td><td>小松島</td><td class="num">63.2</td><td class="num">742</td><td class="num">12,805円</td><td class="num">4,100円</td><td class="num">27.1%</td><td class="num">11.2%</td><td class="num">330,870円</td></tr>
+          <tr><td class="num">13</td><td>玉野</td><td class="num">61.5</td><td class="num">1,045</td><td class="num">12,188円</td><td class="num">3,920円</td><td class="num">27.9%</td><td class="num">11.6%</td><td class="num">610,270円</td></tr>
+          <tr><td class="num">14</td><td>岸和田</td><td class="num">59.0</td><td class="num">714</td><td class="num">14,840円</td><td class="num">3,730円</td><td class="num">27.2%</td><td class="num">14.1%</td><td class="num">631,280円</td></tr>
+          <tr><td class="num">15</td><td>いわき平</td><td class="num">58.1</td><td class="num">659</td><td class="num">14,473円</td><td class="num">3,770円</td><td class="num">26.7%</td><td class="num">13.5%</td><td class="num">704,460円</td></tr>
+          <tr><td class="num">16</td><td>防府</td><td class="num">57.3</td><td class="num">609</td><td class="num">14,298円</td><td class="num">3,800円</td><td class="num">25.9%</td><td class="num">12.6%</td><td class="num">698,390円</td></tr>
+          <tr><td class="num">17</td><td>青森</td><td class="num">53.0</td><td class="num">666</td><td class="num">15,365円</td><td class="num">3,605円</td><td class="num">27.0%</td><td class="num">15.0%</td><td class="num">1,793,250円</td></tr>
+          <tr><td class="num">18</td><td>前橋</td><td class="num">53.0</td><td class="num">810</td><td class="num">14,433円</td><td class="num">3,440円</td><td class="num">26.8%</td><td class="num">14.1%</td><td class="num">1,296,460円</td></tr>
+          <tr><td class="num">19</td><td>宇都宮</td><td class="num">49.6</td><td class="num">654</td><td class="num">11,991円</td><td class="num">4,035円</td><td class="num">27.5%</td><td class="num">12.8%</td><td class="num">468,380円</td></tr>
+          <tr><td class="num">20</td><td>別府</td><td class="num">48.7</td><td class="num">783</td><td class="num">13,821円</td><td class="num">3,430円</td><td class="num">28.2%</td><td class="num">15.7%</td><td class="num">582,650円</td></tr>
+          <tr><td class="num">21</td><td>名古屋</td><td class="num">47.0</td><td class="num">595</td><td class="num">12,239円</td><td class="num">3,710円</td><td class="num">27.4%</td><td class="num">13.4%</td><td class="num">403,890円</td></tr>
+          <tr><td class="num">22</td><td>静岡</td><td class="num">46.2</td><td class="num">702</td><td class="num">12,602円</td><td class="num">3,455円</td><td class="num">24.4%</td><td class="num">10.5%</td><td class="num">555,710円</td></tr>
+          <tr><td class="num">23</td><td>佐世保</td><td class="num">46.2</td><td class="num">405</td><td class="num">12,917円</td><td class="num">3,890円</td><td class="num">24.4%</td><td class="num">12.3%</td><td class="num">339,670円</td></tr>
+          <tr><td class="num">24</td><td>川崎</td><td class="num">44.4</td><td class="num">367</td><td class="num">12,864円</td><td class="num">3,400円</td><td class="num">27.5%</td><td class="num">14.7%</td><td class="num">299,320円</td></tr>
+          <tr><td class="num">25</td><td>高知</td><td class="num">37.6</td><td class="num">782</td><td class="num">12,400円</td><td class="num">3,630円</td><td class="num">26.6%</td><td class="num">13.6%</td><td class="num">651,030円</td></tr>
+          <tr><td class="num">26</td><td>久留米</td><td class="num">35.9</td><td class="num">711</td><td class="num">12,915円</td><td class="num">3,780円</td><td class="num">25.7%</td><td class="num">13.8%</td><td class="num">280,020円</td></tr>
+          <tr><td class="num">27</td><td>岐阜</td><td class="num">35.0</td><td class="num">978</td><td class="num">12,531円</td><td class="num">3,555円</td><td class="num">25.5%</td><td class="num">13.2%</td><td class="num">319,080円</td></tr>
+          <tr><td class="num">28</td><td>福井</td><td class="num">35.0</td><td class="num">112</td><td class="num">16,226円</td><td class="num">3,190円</td><td class="num">21.4%</td><td class="num">15.2%</td><td class="num">643,430円</td></tr>
+          <tr><td class="num">29</td><td>函館</td><td class="num">34.2</td><td class="num">502</td><td class="num">12,837円</td><td class="num">3,545円</td><td class="num">26.1%</td><td class="num">14.1%</td><td class="num">398,150円</td></tr>
+          <tr><td class="num">30</td><td>武雄</td><td class="num">34.2</td><td class="num">776</td><td class="num">12,010円</td><td class="num">3,705円</td><td class="num">25.8%</td><td class="num">12.9%</td><td class="num">454,020円</td></tr>
+          <tr><td class="num">31</td><td>西武園</td><td class="num">34.2</td><td class="num">674</td><td class="num">17,063円</td><td class="num">3,135円</td><td class="num">22.4%</td><td class="num">16.2%</td><td class="num">1,240,140円</td></tr>
+          <tr><td class="num">32</td><td>富山</td><td class="num">33.3</td><td class="num">515</td><td class="num">13,545円</td><td class="num">3,810円</td><td class="num">24.3%</td><td class="num">13.8%</td><td class="num">714,200円</td></tr>
+          <tr><td class="num">33</td><td>取手</td><td class="num">29.9</td><td class="num">706</td><td class="num">12,822円</td><td class="num">4,050円</td><td class="num">26.5%</td><td class="num">15.4%</td><td class="num">431,390円</td></tr>
+          <tr><td class="num">34</td><td>奈良</td><td class="num">29.1</td><td class="num">1,092</td><td class="num">13,281円</td><td class="num">3,430円</td><td class="num">26.1%</td><td class="num">16.2%</td><td class="num">714,260円</td></tr>
+          <tr><td class="num">35</td><td>熊本</td><td class="num">28.2</td><td class="num">661</td><td class="num">11,816円</td><td class="num">3,850円</td><td class="num">26.5%</td><td class="num">13.9%</td><td class="num">327,530円</td></tr>
+          <tr><td class="num">36</td><td>小田原</td><td class="num">24.8</td><td class="num">774</td><td class="num">12,482円</td><td class="num">3,710円</td><td class="num">25.8%</td><td class="num">14.3%</td><td class="num">506,950円</td></tr>
+          <tr><td class="num">37</td><td>伊東</td><td class="num">23.1</td><td class="num">1,014</td><td class="num">11,754円</td><td class="num">3,540円</td><td class="num">24.8%</td><td class="num">13.4%</td><td class="num">488,560円</td></tr>
+          <tr><td class="num">38</td><td>大垣</td><td class="num">21.4</td><td class="num">858</td><td class="num">11,785円</td><td class="num">3,490円</td><td class="num">25.5%</td><td class="num">13.6%</td><td class="num">332,490円</td></tr>
+          <tr><td class="num">39</td><td>松戸</td><td class="num">15.4</td><td class="num">749</td><td class="num">12,759円</td><td class="num">3,330円</td><td class="num">23.9%</td><td class="num">15.5%</td><td class="num">481,420円</td></tr>
+          <tr><td class="num">40</td><td>広島</td><td class="num">11.1</td><td class="num">783</td><td class="num">11,868円</td><td class="num">3,260円</td><td class="num">23.0%</td><td class="num">14.3%</td><td class="num">445,590円</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="note-small" style="margin-top:12px">福井は期間中の開催が少なく112レースのみのため、数字は参考値として見てください。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>「平均配当1位」は、いちばん荒れる場ではなかった</h2>
+    <div class="panel">
+      <p>指標を1つずつ見ると、食い違いが出ます。三連単の平均配当だけで並べると、1位は西武園の17,063円です。ところが西武園の万車券率は22.4%と下から2番目、本命決着率は16.2%で全40場の最高タイ、配当の中央値は3,135円で最低でした。総合の荒れ度では40場中31位です。</p>
+      <p style="margin-top:10px">つまり西武園は「普段は本命寄りに決まるけれど、たまに出る特大配当（期間中の最高は1,240,140円）が平均を押し上げている」タイプで、平均配当だけを見ると実態を取り違える典型例でした。</p>
+      <p style="margin-top:10px">もう1つ、本命決着率が2番目に低いのは静岡（10.5%）です。ただし静岡は万車券率24.4%・平均配当12,602円と他の指標は平凡で、総合は22位でした。「本命が飛びやすい」と「高配当が出やすい」は、場によっては一致しないことも分かります。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>よくある質問</h2>
+    <div class="panel">
+      <div class="faq-item">
+        <p class="faq-q">一番荒れる場はどこですか？</p>
+        <p class="faq-a">大宮です。万車券率32.8%は全40場で最も高く、本命決着率9.6%は最も低くなりました。次いで立川、松山、和歌山、松阪が上位です。</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">一番堅い場はどこですか？</p>
+        <p class="faq-a">荒れ度ランキングで最下位（最も荒れなかった）のは広島です。万車券率は23.0%、荒れ度スコアは11.1でした。次いで松戸、大垣、伊東、小田原が荒れにくい側に並びます。</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">万車券率の平均はどのくらいですか？</p>
+        <p class="faq-a">全40場・27,822レース全体の万車券率は26.8%でした。およそ4レースに1回が万車券で、三連単の平均配当は13,514円、本命決着率は13.4%でした。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>出典・集計方法と注意点</h2>
+    <div class="panel">
+      <p class="note-small">出典：KEIRIN.JP公式の結果データ（AI研究部が毎日蓄積している公式結果リスト）を集計しました。対象期間は2025年11月28日〜2026年12月3日、母数は全40場・27,822レース（三連単の払戻が確認できたレース）です。</p>
+      <p class="note-small" style="margin-top:8px">注意点：場ごとに開催グレードや車立て（7車立て／9車立て）の構成比が違うため、配当水準の差にはバンク特性以外の要因も含まれます。このランキングはあくまで「結果として出た配当の傾向」を並べたもので、原因を断定するものではありません。</p>
+      <p class="note-small" style="margin-top:8px">※このページは公式結果データの集計結果の公開です。特定の場や買い方をすすめるものではありません。また、集計対象期間の傾向が将来も続くことを示すものではありません。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>関連ページ</h2>
+    <div class="panel">
+      <p><a href="keirin.html">競輪トップ（毎日の予想と検証）</a></p>
+      <p style="margin-top:6px"><a href="venues-keirin.html">競輪場データ（全国の競輪場一覧）</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>AI研究部 予想検証ラボ｜AIを使用して予想と検証のデータを公開しています</p>
+    <a class="back" href="keirin.html">← 競輪トップに戻る</a>
+  </footer>
+</div>
+</body>
+</html>

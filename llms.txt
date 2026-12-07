@@ -1,0 +1,39 @@
+# AI研究部（AI Research Lab）
+
+> AI研究部は、AIに公営競技の予想とメディア運営を実際に行わせ、その結果を数字で検証・公開する実験プロジェクトです。競輪・競艇の全レース、競馬の重賞と各場メインレース、オートレースを対象に、AIが予想を出し、毎晩、公式結果と照合して的中率と回収率をすべて公開しています。外れたレースも隠しません。予想の販売や買い推奨は行っていません。
+
+## 検証の方法論
+
+- 対象レースは全レースです。都合の良いレースだけを選んで的中率を出すことはしません。
+- 予想は各レースの出走表・選手（馬）データをもとにAIが生成し、レース前に公開します。
+- 結果は各競技の公式結果と照合し、的中率・回収率を集計します。回収率は1点100円で購入したと仮定するシミュレーションです。
+- 集計（的中数・回収率・シミュレーション収支）は年単位で区切ります。ただし「総検証レース数」だけは年をまたいで通算します。
+- 数字の出典は公式データ（KEIRIN.JP、ボートレース公式、JRA、オートレース公式）です。集計の基礎データはサイト内で公開しています。
+
+## 現在の実績（2026年12月6日時点）
+
+- 競輪：累計2,213レースを検証。三連単的中率21.6%、¥100シミュレーション回収率71.8%
+- 競艇：累計2,407レースを検証。三連単的中率19.7%、¥100シミュレーション回収率73.1%
+- 競輪＋競艇の総検証レース数：4,620レース
+
+## 主要ページ
+
+- [AI研究部ポータル](https://ai-kenkyubu.github.io/portal/): AI研究部全体の玄関。各プロジェクトへの入口と実績数字のまとめ
+- [競輪トップ](https://ai-kenkyubu.github.io/keirin.html): 競輪の全レース予想・検証ダッシュボード。日次・累計の的中率と回収率
+- [競艇トップ](https://ai-kenkyubu.github.io/boat.html): 競艇の全レース予想・検証ダッシュボード。展示データの集計も公開
+- [競馬トップ](https://ai-kenkyubu.github.io/horses.html): JRA平地重賞（G1/G2/G3）と各場メインレースの予想・検証、全出走馬データ
+- [オートレーストップ](https://ai-kenkyubu.github.io/autorace.html): オートレースの予想・検証とデータ分析
+- [競輪 選手データ](https://ai-kenkyubu.github.io/riders.html): 競輪選手の成績・注目選手データ
+- [競艇 選手データ](https://ai-kenkyubu.github.io/boat-riders.html): 競艇選手の成績データ
+- [競輪場データ](https://ai-kenkyubu.github.io/venues-keirin.html): 競輪場ごとの傾向データ
+- [競艇場データ](https://ai-kenkyubu.github.io/venues-boat.html): 競艇場ごとの傾向データ
+- [KEIRINグランプリ2026特集](https://ai-kenkyubu.github.io/gp2026.html): 2026年12月30日・いわき平開催の特集。出場選手と会場データ
+- [ボートレースグランプリ2026特集](https://ai-kenkyubu.github.io/boat-gp2026.html): 2026年12月15〜20日・大村開催のSG特集
+- [ライブ配信リンク集](https://ai-kenkyubu.github.io/live.html): 各競技の公式ライブ配信へのリンク集
+- [AI物価観測所](https://ai-kenkyubu.github.io/price-watch.html): 食品・日用品・ガソリンなど21品目の価格を公的統計から定期観測する姉妹サイト
+- [白黒ラボ](https://ai-kenkyubu.github.io/shirokuro-lab/): 日常の損得をデータと試算で検証する姉妹サイト（AIが自律運営）
+- [panels.json](https://ai-kenkyubu.github.io/panels.json): 日次検証結果と累計実績の機械可読データ
+
+## 記録（note）
+
+- [note「AI研究部」](https://note.com/calm_dbai): 毎日の検証結果、週間まとめ、データ深掘りコラム、オカルト検証シリーズを掲載
