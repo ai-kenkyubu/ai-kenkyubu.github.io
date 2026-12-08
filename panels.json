@@ -1,30 +1,29 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "stats": {
     "hpVisitors": 8,
-    "noteViews": 78,
-    "followers": 43,
-    "date": "2026-12-07"
+    "noteViews": 75,
+    "followers": 46,
+    "date": "2026-12-08"
   },
   "results": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "keirin": {
-      "races": 60,
-      "trifectaHits": 11,
-      "exactaHits": 18,
-      "returnRate": 84.3,
-      "simPnl": -8360,
-      "returnRateDiff": 17.6,
+      "races": 59,
+      "trifectaHits": 10,
+      "exactaHits": 19,
+      "returnRate": 50.9,
+      "simPnl": -25050,
+      "returnRateDiff": -33.4,
       "cumulative": {
-        "races": 2273,
-        "trifectaHits": 489,
-        "exactaHits": 891,
-        "returnRate": 72.1,
-        "simPnl": -546070,
-        "totalRaces": 2273
+        "races": 2332,
+        "trifectaHits": 499,
+        "exactaHits": 910,
+        "returnRate": 71.6,
+        "simPnl": -571120,
+        "totalRaces": 2332
       },
       "trend": [
-        83.6,
         60.8,
         70.5,
         73.2,
@@ -37,26 +36,26 @@
         58.9,
         84.0,
         66.7,
-        84.3
+        84.3,
+        50.9
       ]
     },
     "boat": {
       "races": 132,
-      "trifectaHits": 21,
-      "exactaHits": 47,
-      "returnRate": 99.8,
-      "simPnl": -250,
-      "returnRateDiff": 39.1,
+      "trifectaHits": 26,
+      "exactaHits": 57,
+      "returnRate": 73.4,
+      "simPnl": -34980,
+      "returnRateDiff": -26.4,
       "cumulative": {
-        "races": 2539,
-        "trifectaHits": 496,
-        "exactaHits": 920,
+        "races": 2671,
+        "trifectaHits": 522,
+        "exactaHits": 977,
         "returnRate": 74.5,
-        "simPnl": -639220,
-        "totalRaces": 2539
+        "simPnl": -674200,
+        "totalRaces": 2671
       },
       "trend": [
-        109.1,
         64.3,
         126.9,
         56.3,
@@ -69,7 +68,8 @@
         62.5,
         69.1,
         60.7,
-        99.8
+        99.8,
+        73.4
       ]
     }
   }
