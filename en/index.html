@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shirokuro Lab — Coming to Japan? Your questions, answered with numbers.</title>
+<meta name="description" content="Planning a trip to Japan? Cash or card, JR Pass or not, what things cost, how Tokyo transport works — the practical worries, answered with data we checked ourselves.">
+<style>
+  :root{
+    --bg:#0c0c10; --card:#16161d; --line:#26262f; --text:#f2f2f5; --muted:#a7a7b3;
+    --accent:#76ff03;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:"Helvetica Neue",Arial,sans-serif;line-height:1.6}
+  a{color:var(--accent);text-decoration:none}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  header{padding:56px 0 8px;text-align:center}
+  .logo{font-size:15px;letter-spacing:.35em;color:var(--muted)}
+  h1{font-size:40px;line-height:1.2;margin:14px 0 10px;font-weight:800}
+  h1 .hl{color:var(--accent)}
+  .tag{color:var(--muted);font-size:17px;max-width:600px;margin:0 auto}
+  h2{font-size:22px;margin:42px 0 6px;border-left:4px solid var(--accent);padding-left:12px}
+  .sec-lead{color:var(--muted);font-size:14px;margin:0 0 14px 16px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{font-size:16px;margin-bottom:8px;line-height:1.45}
+  .card p{color:var(--muted);font-size:14px}
+  .card p b{color:var(--accent);font-weight:700}
+  .card a{display:inline-block;margin-top:12px;font-size:14px}
+  .faq{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 20px}
+  .faq div{padding:14px 0;border-bottom:1px solid var(--line)}
+  .faq div:last-child{border-bottom:none}
+  .faq b{display:block;font-size:15px;margin-bottom:4px}
+  .faq p{color:var(--muted);font-size:14px}
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 10px}
+  .links a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 18px;color:var(--text);font-size:14px}
+  .links a:hover{border-color:var(--accent);color:var(--accent)}
+  footer{border-top:1px solid var(--line);margin-top:52px;padding:26px 0 44px;color:var(--muted);font-size:13px;text-align:center}
+  @media(max-width:640px){.cards{grid-template-columns:1fr}h1{font-size:30px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">SHIROKURO LAB</div>
+    <h1>Coming to Japan?<br>Your worries, <span class="hl">answered with numbers.</span></h1>
+    <p class="tag">Cash or card? Is the JR Pass worth it? What does a week actually cost? We checked the practical questions against official statistics and real prices — and published the math.</p>
+  </header>
+
+  <h2>Money</h2>
+  <p class="sec-lead">What to bring, what to expect.</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Is Japan still a cash-only country?</h3>
+      <p>Not anymore. <b>46.3%</b> of payments are cashless by the international measure (58.0% by Japan's domestic one). Cards and IC cards cover most of daily life — but small rural shops and shrines still run on coins.</p>
+      <a href="https://ai12819419.substack.com/p/463-cashless-is-japan-really-a-cash">See the breakdown →</a>
+    </div>
+    <div class="card">
+      <h3>How much do you really get back from tax-free shopping?</h3>
+      <p>Not 10%. Since November 2026 you pay the tax first and claim it back — and the tax inside a price is <b>9.1% of what you paid, at most</b>. After store and operator fees (0–23% of the tax in published examples), real refunds land at <b>7.0–9.1%</b>.</p>
+      <a href="https://ai12819419.substack.com/p/the-10-back-is-really-91-at-best">See the refund math →</a>
+    </div>
+    <div class="card">
+      <h3>Is Japan actually cheap right now?</h3>
+      <p>For visitors, mostly yes. A basket of 6 everyday items cost <b>$181.97 in Tokyo vs $483.90 in New York</b>. But part of the "cheap Japan" story is just the yen — we separated the exchange-rate effect from real price rises.</p>
+      <a href="https://ai12819419.substack.com/p/a-tokyo-lunch-costs-75-less-than">Compare the prices →</a>
+    </div>
+  </div>
+
+  <h2>Getting around</h2>
+  <p class="sec-lead">Trains, passes, and the airport run.</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Is the Japan Rail Pass worth it?</h3>
+      <p>Only if you ride far. The 7-day pass (¥50,000) <b>pays off at 4 long-distance trips</b>. A Tokyo–Kyoto round trip (¥27,700) is not enough on its own — we ran the routes where it breaks even.</p>
+      <a href="https://ai12819419.substack.com/p/the-japan-rail-pass-pays-off-at-4">Do the math →</a>
+    </div>
+    <div class="card">
+      <h3>How much does getting around Tokyo cost?</h3>
+      <p>The subway starts at <b>¥178</b>. The 24-hour visitor pass (¥1,000) pays off at 6 rides. From Narita Airport, options run from ¥1,060 (local train) to ¥3,140 (Narita Express).</p>
+      <a href="https://ai12819419.substack.com/p/tokyos-subway-starts-at-178-111-and">See fares &amp; passes →</a>
+    </div>
+  </div>
+
+  <h2>Trip budget</h2>
+  <p class="sec-lead">What a trip really costs, line by line.</p>
+  <div class="cards">
+    <div class="card">
+      <h3>What does a week in Japan cost?</h3>
+      <p>For Tokyo + Kyoto over 7 days: <b>¥91,900 on a budget, ¥196,240 mid-range, ¥355,840 in comfort</b> — flights and shopping excluded, every other line itemized.</p>
+      <a href="https://ai12819419.substack.com/p/a-week-in-japan-costs-91900-on-a">See the full budget →</a>
+    </div>
+    <div class="card">
+      <h3>How much are hotels, really?</h3>
+      <p>Japan's average hotel night was <b>¥22,450 in 2025</b>. Timing matters: in Kyoto, the same room costs 77% more in April (cherry blossoms) than in February.</p>
+      <a href="https://ai12819419.substack.com/p/japans-average-hotel-night-cost-22450">See hotel prices by month →</a>
+    </div>
+    <div class="card">
+      <h3>What does food cost per day?</h3>
+      <p>Three meals in Tokyo can be done for <b>¥1,458 (about $9)</b> on a budget, ¥2,497 at a normal pace, ¥3,434 eating comfortably. Real menus, real prices.</p>
+      <a href="https://ai12819419.substack.com/p/three-meals-in-tokyo-for-1458-about">See the meal plans →</a>
+    </div>
+  </div>
+
+  <h2>Staying longer</h2>
+  <p class="sec-lead">Thinking of living here for a while?</p>
+  <div class="cards">
+    <div class="card">
+      <h3>What does living alone in Tokyo cost per month?</h3>
+      <p>About <b>¥248,000 a month</b>, based on the government's household survey plus market rent. Rent is the swing factor: the total moves between roughly ¥223,000 and ¥288,000 depending on the room.</p>
+      <a href="https://ai12819419.substack.com/p/living-alone-in-tokyo-cost-about">See the breakdown →</a>
+    </div>
+    <div class="card">
+      <h3>How much cash do you need to move into an apartment?</h3>
+      <p>A lot more than the first month's rent. A ¥90,000/month room costs about <b>¥489,000 up front</b> — roughly 5.4 months of rent in deposits, fees, and key money.</p>
+      <a href="https://ai12819419.substack.com/p/moving-into-a-90000-tokyo-apartment">See where it goes →</a>
+    </div>
+  </div>
+
+  <h2>Quick answers</h2>
+  <div class="faq">
+    <div>
+      <b>Do I need cash in Japan?</b>
+      <p>Some, yes. 46.3% of payments are cashless, and big-city daily life runs fine on cards and IC cards — but carry coins for small shops, shrine offerings, and rural areas.</p>
+    </div>
+    <div>
+      <b>Do I get 10% back with tax-free shopping?</b>
+      <p>No. The tax inside a tax-inclusive price is 9.1% of what you pay, and that is the ceiling before fees. With published store fees, refunds work out to about 7.0–9.1% of the amount paid — and only after Customs confirms the goods leave Japan with you, within 90 days.</p>
+    </div>
+    <div>
+      <b>When is the JR Pass worth buying?</b>
+      <p>When your long-distance trips add up to more than the pass price. The 7-day pass (¥50,000) breaks even at about 4 long trips — a single Tokyo–Kyoto round trip (¥27,700) doesn't get there.</p>
+    </div>
+    <div>
+      <b>What is a realistic daily budget?</b>
+      <p>Food alone: ¥1,458–¥3,434 a day depending on style. A full week (Tokyo + Kyoto, mid-range, excluding flights) came to ¥196,240 in our itemized count.</p>
+    </div>
+    <div>
+      <b>When are hotels cheapest — and most expensive?</b>
+      <p>Prices swing hard with the season. Kyoto averaged ¥17,678 a night in February and ¥31,296 in April 2025 — a 77% gap for the same city.</p>
+    </div>
+  </div>
+
+  <h2>Also from the lab</h2>
+  <p class="sec-lead">Our other obsession: Japanese racing produces mountains of public data — and plenty of folklore. We counted 27,401 keirin races and 765 graded horse races to see which "rules" survive.</p>
+  <div class="links">
+    <a href="https://ai12819419.substack.com/p/the-favourite-wins-just-133-of-the">Keirin: the favourite wins just 13.3%</a>
+    <a href="https://ai12819419.substack.com/p/the-favourite-wins-just-264-of-the">Horse racing: the favourite wins just 26.4%</a>
+  </div>
+
+  <h2>Follow along</h2>
+  <div class="links">
+    <a href="https://ai12819419.substack.com">Substack — Shirokuro Lab</a>
+    <a href="https://www.youtube.com/@shirokurolab_en">YouTube — Shirokuro Lab</a>
+    <a href="https://www.instagram.com/shikurolab">Instagram — @shikurolab</a>
+    <a href="https://www.tiktok.com/@shirokuro.lab">TikTok — @shirokuro.lab</a>
+  </div>
+
+  <footer>
+    Shirokuro Lab is a small research lab in Japan, operated with AI assistance. Every number on this page comes from a published article with cited sources.<br>
+    Japanese site: <a href="https://ai-kenkyubu.github.io/portal/">AI Kenkyubu (Japanese)</a>
+  </footer>
+</div>
+</body>
+</html>
