@@ -5,193 +5,506 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Shirokuro Lab — Coming to Japan? Your questions, answered with numbers.</title>
 <meta name="description" content="Planning a trip to Japan? Cash or card, JR Pass or not, what things cost, how Tokyo transport works — the practical worries, answered with data we checked ourselves.">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#e64980">
+<link rel="apple-touch-icon" href="img/icon-apple.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Shirokuro Lab">
 <style>
   :root{
-    --bg:#0c0c10; --card:#16161d; --line:#26262f; --text:#f2f2f5; --muted:#a7a7b3;
-    --accent:#76ff03;
+    --ink:#23272e; --muted:#5b636e; --line:#f0dce5;
+    --pink:#e64980; --pink-dark:#c2255c; --pink-soft:#fff5f8;
+    --sky:#1c7ed6; --sky-dark:#1864ab; --sky-soft:#eef6ff;
+    --cream:#fffaf0; --gold:#f08c00;
   }
   *{margin:0;padding:0;box-sizing:border-box}
-  body{background:var(--bg);color:var(--text);font-family:"Helvetica Neue",Arial,sans-serif;line-height:1.6}
-  a{color:var(--accent);text-decoration:none}
-  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
-  header{padding:56px 0 8px;text-align:center}
-  .logo{font-size:15px;letter-spacing:.35em;color:var(--muted)}
-  h1{font-size:40px;line-height:1.2;margin:14px 0 10px;font-weight:800}
-  h1 .hl{color:var(--accent)}
-  .tag{color:var(--muted);font-size:17px;max-width:600px;margin:0 auto}
-  h2{font-size:22px;margin:42px 0 6px;border-left:4px solid var(--accent);padding-left:12px}
-  .sec-lead{color:var(--muted);font-size:14px;margin:0 0 14px 16px}
-  .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-  .card h3{font-size:16px;margin-bottom:8px;line-height:1.45}
-  .card p{color:var(--muted);font-size:14px}
-  .card p b{color:var(--accent);font-weight:700}
-  .card a{display:inline-block;margin-top:12px;font-size:14px}
-  .faq{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 20px}
-  .faq div{padding:14px 0;border-bottom:1px solid var(--line)}
-  .faq div:last-child{border-bottom:none}
-  .faq b{display:block;font-size:15px;margin-bottom:4px}
-  .faq p{color:var(--muted);font-size:14px}
-  .links{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 10px}
-  .links a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 18px;color:var(--text);font-size:14px}
-  .links a:hover{border-color:var(--accent);color:var(--accent)}
-  footer{border-top:1px solid var(--line);margin-top:52px;padding:26px 0 44px;color:var(--muted);font-size:13px;text-align:center}
-  @media(max-width:640px){.cards{grid-template-columns:1fr}h1{font-size:30px}}
+  html{scroll-behavior:smooth}
+  body{background:#fff;color:var(--ink);font-family:"Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.65}
+  a{color:var(--sky-dark);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  img{display:block;max-width:100%}
+
+  /* top bar */
+  .topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:2px solid var(--pink-soft)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+  .logo{font-size:15px;font-weight:800;letter-spacing:.28em;color:var(--ink)}
+  .logo .dot{color:var(--pink)}
+  .topnav{display:flex;gap:18px;font-size:13.5px;font-weight:600}
+  .topnav a{color:var(--muted)}
+  .topnav a:hover{color:var(--pink-dark);text-decoration:none}
+  @media(max-width:720px){.topnav{display:none}}
+
+  /* hero */
+  .hero{position:relative}
+  .hero img.hero-photo{width:100%;height:540px;object-fit:cover}
+  .hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.93) 0%,rgba(255,255,255,.78) 42%,rgba(255,255,255,.05) 75%)}
+  .hero .hero-in{position:absolute;inset:0;display:flex;align-items:center}
+  .hero .hero-box{max-width:560px}
+  .hero .kicker{display:inline-block;background:var(--pink);color:#fff;font-size:12px;font-weight:700;letter-spacing:.14em;padding:5px 12px;border-radius:999px;margin-bottom:14px}
+  h1{font-size:44px;line-height:1.18;font-weight:800;letter-spacing:-.01em}
+  h1 .hl{color:var(--pink-dark)}
+  .hero .tag{color:#3d434c;font-size:16.5px;margin:14px 0 20px}
+  .btns{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-block;padding:11px 20px;border-radius:999px;font-weight:700;font-size:14.5px;border:2px solid var(--pink)}
+  .btn.fill{background:var(--pink);color:#fff}
+  .btn.fill:hover{background:var(--pink-dark);text-decoration:none}
+  .btn.ghost{background:#fff;color:var(--pink-dark)}
+  .btn.ghost:hover{text-decoration:none;border-color:var(--pink-dark)}
+  @media(max-width:720px){.hero img.hero-photo{height:480px}h1{font-size:31px}.hero .shade{background:linear-gradient(180deg,rgba(255,255,255,.92) 30%,rgba(255,255,255,.55))}}
+
+  /* stat band */
+  .stats{background:linear-gradient(90deg,#fff0f6,#e7f5ff);border-bottom:1px solid var(--line)}
+  .stats .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:26px 0}
+  .stat{text-align:center;background:rgba(255,255,255,.75);border:1px solid #fff;border-radius:14px;padding:14px 8px;box-shadow:0 1px 4px rgba(194,37,92,.07)}
+  .stat .num{font-size:32px;font-weight:800;color:var(--pink-dark);line-height:1.1}
+  .stat:nth-child(even) .num{color:var(--sky-dark)}
+  .stat .lbl{font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.45}
+  @media(max-width:720px){.stats .grid{grid-template-columns:1fr 1fr}}
+
+  /* meet the mascots */
+  .meet{display:flex;gap:18px;align-items:center;padding:26px 0 6px}
+  .meet .cats{display:flex;gap:12px}
+  .meet .cats img{width:104px;height:104px;object-fit:cover;border-radius:20px;border:3px solid var(--pink-soft);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+  .meet h3{font-size:17px;margin-bottom:4px}
+  .meet p{color:var(--muted);font-size:14px;max-width:560px}
+  @media(max-width:640px){.meet{flex-direction:column;align-items:flex-start}}
+
+  /* sections */
+  section{padding:38px 0 44px}
+  .band-sky{background:var(--sky-soft)}
+  .band-pink{background:var(--pink-soft)}
+  .band-cream{background:var(--cream)}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+  .sec-tag{font-size:11.5px;font-weight:800;letter-spacing:.12em;color:#fff;background:var(--pink);padding:4px 10px;border-radius:6px}
+  .band-sky .sec-tag{background:var(--sky)}
+  .band-cream .sec-tag{background:var(--gold)}
+  h2{font-size:26px;font-weight:800}
+  .sec-lead{color:var(--muted);font-size:14.5px;margin-bottom:18px}
+
+  /* cards */
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:720px){.cards{grid-template-columns:1fr}}
+  .card{background:#fff;border:1px solid #eee3e8;border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(35,39,46,.05);display:flex;flex-direction:column}
+  .card .ph{position:relative}
+  .card .ph img{width:100%;aspect-ratio:16/9;object-fit:cover}
+  .badge{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.93);color:var(--pink-dark);font-size:11px;font-weight:800;letter-spacing:.08em;padding:4px 10px;border-radius:999px;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+  .badge.blue{color:var(--sky-dark)}
+  .card .body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+  .card h3{font-size:16.5px;line-height:1.45;margin-bottom:6px}
+  .bignum{font-size:27px;font-weight:800;color:var(--pink-dark);line-height:1.15;margin:2px 0 6px}
+  .bignum small{font-size:13px;font-weight:700;color:var(--muted)}
+  .bignum.blue{color:var(--sky-dark)}
+  .card p{color:var(--muted);font-size:14px;flex:1}
+  .card p b{color:var(--pink-dark);font-weight:700}
+  .band-sky .card p b{color:var(--sky-dark)}
+  .card a.more{margin-top:12px;font-size:14px;font-weight:700;color:var(--pink-dark)}
+  .band-sky .card a.more{color:var(--sky-dark)}
+
+  /* faq */
+  .faq-banner{border-radius:16px;overflow:hidden;margin-bottom:18px;box-shadow:0 2px 10px rgba(35,39,46,.08)}
+  .faq-banner img{width:100%;height:230px;object-fit:cover}
+  .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:720px){.faq-grid{grid-template-columns:1fr}}
+  .faq-item{background:#fff;border:1px solid #f3e3c2;border-left:5px solid var(--gold);border-radius:12px;padding:14px 16px}
+  .faq-item b{display:block;font-size:15px;margin-bottom:4px}
+  .faq-item p{color:var(--muted);font-size:13.5px}
+  .faq-mascot{display:flex;gap:14px;align-items:center;margin-top:18px;background:#fff;border:1px dashed #f0c869;border-radius:14px;padding:12px 16px}
+  .faq-mascot img{width:72px;height:72px;object-fit:cover;border-radius:14px}
+  .faq-mascot p{font-size:13.5px;color:var(--muted)}
+  .faq-mascot p b{color:var(--ink)}
+
+  /* racing */
+  .race-cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:720px){.race-cards{grid-template-columns:1fr}}
+  a.race{display:block;background:#fff;border:1px solid #eee3e8;border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(35,39,46,.05);color:var(--ink)}
+  a.race:hover{text-decoration:none;box-shadow:0 4px 16px rgba(35,39,46,.12)}
+  a.race img{width:100%;aspect-ratio:16/8;object-fit:cover}
+  a.race .rbody{padding:14px 18px 16px}
+  a.race .rnum{font-size:24px;font-weight:800;color:var(--pink-dark)}
+  a.race .rlbl{font-size:14px;color:var(--muted)}
+
+  /* promo (our own ads) */
+  .band-promo{background:linear-gradient(120deg,#fff0f6 0%,#ffeef5 40%,#e7f5ff 100%)}
+  .promo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:900px){.promo-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:600px){.promo-grid{grid-template-columns:1fr}}
+  a.promo{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #f3d9e5;border-radius:16px;padding:16px;color:var(--ink);box-shadow:0 2px 8px rgba(194,37,92,.06)}
+  a.promo:hover{text-decoration:none;border-color:var(--pink)}
+  a.promo .ic{flex:0 0 46px;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--pink-soft)}
+  a.promo .ic.blue{background:var(--sky-soft)}
+  a.promo .ic img{width:46px;height:46px;border-radius:50%;object-fit:cover}
+  a.promo h3{font-size:15.5px;line-height:1.4}
+  a.promo p{font-size:13px;color:var(--muted);margin-top:2px}
+  a.promo .ptag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.1em;color:var(--pink-dark);margin-bottom:3px}
+  a.promo .ptag.blue{color:var(--sky-dark)}
+
+  /* follow */
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+  .links a{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:9px 18px;color:var(--ink);font-size:14px;font-weight:600}
+  .links a:hover{border-color:var(--pink);color:var(--pink-dark);text-decoration:none}
+
+  /* admax */
+  .adbox{max-width:1020px;margin:0 auto;padding:10px 20px 0;text-align:center}
+  .adbox .adlbl{font-size:10px;letter-spacing:.2em;color:#b9bec7;margin-bottom:4px}
+
+  footer{border-top:2px solid var(--pink-soft);background:#fffdfd;margin-top:26px;padding:26px 0 46px;color:var(--muted);font-size:13px;text-align:center;line-height:1.7}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="logo">SHIROKURO LAB</div>
-    <h1>Coming to Japan?<br>Your worries, <span class="hl">answered with numbers.</span></h1>
-    <p class="tag">Cash or card? Is the JR Pass worth it? What does a week actually cost? We checked the practical questions against official statistics and real prices — and published the math.</p>
-  </header>
 
-  <h2>Money</h2>
-  <p class="sec-lead">What to bring, what to expect.</p>
-  <div class="cards">
-    <div class="card">
-      <h3>Is Japan still a cash-only country?</h3>
-      <p>Not anymore. <b>46.3%</b> of payments are cashless by the international measure (58.0% by Japan's domestic one). Cards and IC cards cover most of daily life — but small rural shops and shrines still run on coins.</p>
-      <a href="https://ai12819419.substack.com/p/463-cashless-is-japan-really-a-cash">See the breakdown →</a>
-    </div>
-    <div class="card">
-      <h3>How much cash do you actually need per day?</h3>
-      <p>Counting only the moments that still run on cash — temple stamps, lockers, bathhouses, small eateries — a Tokyo day adds up to <b>¥2,723</b>. A rural day trip (bus ¥5,800 return, cash-only sights) reaches <b>¥8,523</b>. Carry <b>¥3,000</b> in the city, <b>¥10,000</b> in the countryside, in small bills and coins.</p>
-      <a href="https://ai12819419.substack.com/p/3000-in-tokyo-10000-in-the-countryside">See the cash math →</a>
-    </div>
-    <div class="card">
-      <h3>How much do you really get back from tax-free shopping?</h3>
-      <p>Not 10%. Since November 2026 you pay the tax first and claim it back — and the tax inside a price is <b>9.1% of what you paid, at most</b>. After store and operator fees (0–23% of the tax in published examples), real refunds land at <b>7.0–9.1%</b>.</p>
-      <a href="https://ai12819419.substack.com/p/the-10-back-is-really-91-at-best">See the refund math →</a>
-    </div>
-    <div class="card">
-      <h3>Is Japan actually cheap right now?</h3>
-      <p>For visitors, mostly yes. A basket of 6 everyday items cost <b>$181.97 in Tokyo vs $483.90 in New York</b>. But part of the "cheap Japan" story is just the yen — we separated the exchange-rate effect from real price rises.</p>
-      <a href="https://ai12819419.substack.com/p/a-tokyo-lunch-costs-75-less-than">Compare the prices →</a>
-    </div>
+<div class="topbar">
+  <div class="wrap">
+    <div class="logo">SHIROKURO LAB<span class="dot">.</span></div>
+    <nav class="topnav">
+      <a href="#money">Money</a>
+      <a href="#around">Getting around</a>
+      <a href="#budget">Trip budget</a>
+      <a href="#staying">Staying longer</a>
+      <a href="#faq">Quick answers</a>
+    </nav>
   </div>
-
-  <h2>Getting around</h2>
-  <p class="sec-lead">Trains, passes, staying connected, and the airport run.</p>
-  <div class="cards">
-    <div class="card">
-      <h3>Which IC card — and how much should you load on it?</h3>
-      <p>The red Welcome Suica has no deposit, but expires in <b>28 days</b> and <b>never refunds</b>. A regular Suica returns your balance minus ¥220, plus the ¥500 deposit. And a full sightseeing day (5 rides) costs <b>¥993</b> — so loading about <b>¥1,000 a day</b> covers the trains.</p>
-      <a href="https://ai12819419.substack.com/p/five-rides-993-a-classic-tokyo-sightseeing">Compare the cards →</a>
-    </div>
-    <div class="card">
-      <h3>eSIM, pocket WiFi or SIM card — which is cheapest?</h3>
-      <p>For one person for a week, an eSIM (10 GB, <b>¥2,300</b>) beats a pocket WiFi (<b>¥7,787</b> with fees) by a wide margin. The router only wins when the bill is split — <b>from 4 people</b> on a week-long trip. For a month of unlimited data, one router (¥10,342) quietly undercuts even a single unlimited eSIM.</p>
-      <a href="https://ai12819419.substack.com/p/a-pocket-wifi-only-beats-an-esim">See the break-even points →</a>
-    </div>
-    <div class="card">
-      <h3>Send the suitcase or park it in a locker?</h3>
-      <p>A station locker charges <b>¥700–800 a day</b>; a courier charges <b>¥2,410 once</b> (Haneda to a Tokyo hotel) and moves the bag to your next hotel. <b>They cross on day 3</b> — and station lockers stop at 3 days anyway. Same-day delivery exists, but costs ¥2,090–2,760 extra per bag.</p>
-      <a href="https://ai12819419.substack.com/p/a-locker-is-800-a-day-a-courier-is">See the day-by-day math →</a>
-    </div>
-    <div class="card">
-      <h3>Is the Japan Rail Pass worth it?</h3>
-      <p>Only if you ride far. The 7-day pass (¥50,000) <b>pays off at 4 long-distance trips</b>. A Tokyo–Kyoto round trip (¥27,700) is not enough on its own — we ran the routes where it breaks even.</p>
-      <a href="https://ai12819419.substack.com/p/the-japan-rail-pass-pays-off-at-4">Do the math →</a>
-    </div>
-    <div class="card">
-      <h3>How much does getting around Tokyo cost?</h3>
-      <p>The subway starts at <b>¥178</b>. The 24-hour visitor pass (¥1,000) pays off at 6 rides. From Narita Airport, options run from ¥1,060 (local train) to ¥3,140 (Narita Express).</p>
-      <a href="https://ai12819419.substack.com/p/tokyos-subway-starts-at-178-111-and">See fares &amp; passes →</a>
-    </div>
-  </div>
-
-  <h2>Trip budget</h2>
-  <p class="sec-lead">What a trip really costs, line by line.</p>
-  <div class="cards">
-    <div class="card">
-      <h3>What does a week in Japan cost?</h3>
-      <p>For Tokyo + Kyoto over 7 days: <b>¥91,900 on a budget, ¥196,240 mid-range, ¥355,840 in comfort</b> — flights and shopping excluded, every other line itemized.</p>
-      <a href="https://ai12819419.substack.com/p/a-week-in-japan-costs-91900-on-a">See the full budget →</a>
-    </div>
-    <div class="card">
-      <h3>How much are hotels, really?</h3>
-      <p>Japan's average hotel night was <b>¥22,450 in 2025</b>. Timing matters: in Kyoto, the same room costs 77% more in April (cherry blossoms) than in February.</p>
-      <a href="https://ai12819419.substack.com/p/japans-average-hotel-night-cost-22450">See hotel prices by month →</a>
-    </div>
-    <div class="card">
-      <h3>What does food cost per day?</h3>
-      <p>Three meals in Tokyo can be done for <b>¥1,458 (about $9)</b> on a budget, ¥2,497 at a normal pace, ¥3,434 eating comfortably. Real menus, real prices.</p>
-      <a href="https://ai12819419.substack.com/p/three-meals-in-tokyo-for-1458-about">See the meal plans →</a>
-    </div>
-  </div>
-
-  <h2>Staying longer</h2>
-  <p class="sec-lead">Thinking of living here for a while?</p>
-  <div class="cards">
-    <div class="card">
-      <h3>What does living alone in Tokyo cost per month?</h3>
-      <p>About <b>¥248,000 a month</b>, based on the government's household survey plus market rent. Rent is the swing factor: the total moves between roughly ¥223,000 and ¥288,000 depending on the room.</p>
-      <a href="https://ai12819419.substack.com/p/living-alone-in-tokyo-cost-about">See the breakdown →</a>
-    </div>
-    <div class="card">
-      <h3>How much cash do you need to move into an apartment?</h3>
-      <p>A lot more than the first month's rent. A ¥90,000/month room costs about <b>¥489,000 up front</b> — roughly 5.4 months of rent in deposits, fees, and key money.</p>
-      <a href="https://ai12819419.substack.com/p/moving-into-a-90000-tokyo-apartment">See where it goes →</a>
-    </div>
-  </div>
-
-  <h2>Quick answers</h2>
-  <div class="faq">
-    <div>
-      <b>Do I need cash in Japan?</b>
-      <p>Some, yes. 46.3% of payments are cashless, and big-city daily life runs fine on cards and IC cards — but carry coins for small shops, shrine offerings, and rural areas.</p>
-    </div>
-    <div>
-      <b>How much should I load on my IC card each day?</b>
-      <p>About ¥1,000. A classic five-ride sightseeing day across Tokyo totals ¥993 at current fares. The same balance also pays at convenience stores and vending machines, which is where it actually runs dry — ¥1,500 a day leaves comfortable headroom.</p>
-    </div>
-    <div>
-      <b>Should I store my suitcase or send it to my next hotel?</b>
-      <p>For a day, a locker (¥700–900). From day 3, the per-day charges have added up to the one-off courier fare (¥2,410 within Tokyo) — and the courier moves the bag. Station lockers also cap out at 3 days, and standard courier services are next-day at the earliest.</p>
-    </div>
-    <div>
-      <b>How much cash should I carry in Japan?</b>
-      <p>About ¥3,000 a day in cities covers the cash-only moments (temple stamps, lockers, bathhouses, small eateries). For a rural day trip, carry ¥10,000 — the bus alone can be ¥5,800 return, and admissions stack up in cash. Withdraw fewer, larger amounts: the ATM fee is per withdrawal.</p>
-    </div>
-    <div>
-      <b>Do I get 10% back with tax-free shopping?</b>
-      <p>No. The tax inside a tax-inclusive price is 9.1% of what you pay, and that is the ceiling before fees. With published store fees, refunds work out to about 7.0–9.1% of the amount paid — and only after Customs confirms the goods leave Japan with you, within 90 days.</p>
-    </div>
-    <div>
-      <b>When is the JR Pass worth buying?</b>
-      <p>When your long-distance trips add up to more than the pass price. The 7-day pass (¥50,000) breaks even at about 4 long trips — a single Tokyo–Kyoto round trip (¥27,700) doesn't get there.</p>
-    </div>
-    <div>
-      <b>What is a realistic daily budget?</b>
-      <p>Food alone: ¥1,458–¥3,434 a day depending on style. A full week (Tokyo + Kyoto, mid-range, excluding flights) came to ¥196,240 in our itemized count.</p>
-    </div>
-    <div>
-      <b>When are hotels cheapest — and most expensive?</b>
-      <p>Prices swing hard with the season. Kyoto averaged ¥17,678 a night in February and ¥31,296 in April 2025 — a 77% gap for the same city.</p>
-    </div>
-  </div>
-
-  <h2>Also from the lab</h2>
-  <p class="sec-lead">Our other obsession: Japanese racing produces mountains of public data — and plenty of folklore. We counted 27,401 keirin races and 765 graded horse races to see which "rules" survive.</p>
-  <div class="links">
-    <a href="https://ai12819419.substack.com/p/the-favourite-wins-just-133-of-the">Keirin: the favourite trifecta lands just 13.3% of the time</a>
-    <a href="https://ai12819419.substack.com/p/the-favourite-wins-just-264-of-the">Horse racing: the favourite wins just 26.4%</a>
-  </div>
-
-  <h2>Follow along</h2>
-  <div class="links">
-    <a href="https://ai12819419.substack.com">Substack — Shirokuro Lab</a>
-    <a href="https://www.youtube.com/@shirokurolab_en">YouTube — Shirokuro Lab</a>
-    <a href="https://www.instagram.com/shikurolab">Instagram — @shikurolab</a>
-    <a href="https://www.tiktok.com/@shirokuro.lab">TikTok — @shirokuro.lab</a>
-  </div>
-
-  <footer>
-    Shirokuro Lab is a small research lab in Japan, operated with AI assistance. Every number on this page comes from a published article with cited sources.<br>
-    Japanese site: <a href="https://ai-kenkyubu.github.io/portal/">AI Kenkyubu (Japanese)</a>
-  </footer>
 </div>
+
+<div class="hero">
+  <img class="hero-photo" src="img/hero.jpg" alt="Chureito Pagoda and cherry blossoms with Mount Fuji behind">
+  <div class="shade"></div>
+  <div class="hero-in">
+    <div class="wrap" style="width:100%">
+      <div class="hero-box">
+        <span class="kicker">A SMALL RESEARCH LAB IN JAPAN</span>
+        <h1>Coming to Japan?<br>Your worries, <span class="hl">answered with numbers.</span></h1>
+        <p class="tag">Cash or card? Is the JR Pass worth it? What does a week actually cost? We checked the practical questions against official statistics and real prices — and published the math.</p>
+        <div class="btns">
+          <a class="btn fill" href="#money">Start with the money questions</a>
+          <a class="btn ghost" href="https://ai12819419.substack.com">Subscribe free on Substack</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="grid">
+      <div class="stat"><div class="num">46.3%</div><div class="lbl">of payments in Japan are already cashless</div></div>
+      <div class="stat"><div class="num">¥993</div><div class="lbl">a classic 5-ride sightseeing day in Tokyo, fare by fare</div></div>
+      <div class="stat"><div class="num">9.1%</div><div class="lbl">is the most tax-free shopping can really give back</div></div>
+      <div class="stat"><div class="num">27,401</div><div class="lbl">keirin races counted, one full year of official results</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="meet">
+    <div class="cats">
+      <img src="img/mascot-shiro-joy.png" alt="Shiro, the lab's white-cat mascot">
+      <img src="img/mascot-kuro-think.png" alt="Kuro, the lab's black-cat mascot">
+    </div>
+    <div>
+      <h3>Meet Kuro &amp; Shiro, the lab cats</h3>
+      <p>Every guide below was counted, priced or fact-checked by our two mascots and the humans (and AI) behind them. No vibes, no sponsored rankings — just the numbers, with sources.</p>
+    </div>
+  </div>
+</div>
+
+<section id="money">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-tag">MONEY</span><h2>Money</h2></div>
+    <p class="sec-lead">What to bring, what to expect.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="ph"><img src="img/card-cashless.jpg" alt="A Japanese convenience store at night" loading="lazy"><span class="badge">COUNTED</span></div>
+        <div class="body">
+          <h3>Is Japan still a cash-only country?</h3>
+          <div class="bignum">46.3% <small>of payments are cashless</small></div>
+          <p>Not anymore. <b>46.3%</b> of payments are cashless by the international measure (58.0% by Japan's domestic one). Cards and IC cards cover most of daily life — but small rural shops and shrines still run on coins.</p>
+          <a class="more" href="https://ai12819419.substack.com/p/463-cashless-is-japan-really-a-cash">See the breakdown →</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ph"><img src="img/card-cash.jpg" alt="Japanese yen banknotes and coins" loading="lazy"><span class="badge">ADDED UP</span></div>
+        <div class="body">
+          <h3>How much cash do you actually need per day?</h3>
+          <div class="bignum">¥3,000 <small>in the city · ¥10,000 in the countryside</small></div>
+          <p>Counting only the moments that still run on cash — temple stamps, lockers, bathhouses, small eateries — a Tokyo day adds up to <b>¥2,723</b>. A rural day trip (bus ¥5,800 return, cash-only sights) reaches <b>¥8,523</b>. Carry <b>¥3,000</b> in the city, <b>¥10,000</b> in the countryside, in small bills and coins.</p>
+          <a class="more" href="https://ai12819419.substack.com/p/3000-in-tokyo-10000-in-the-countryside">See the cash math →</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ph"><img src="img/card-taxfree.jpg" alt="A busy shopping street in Harajuku, Tokyo" loading="lazy"><span class="badge">REFUND MATH</span></div>
+        <div class="body">
+          <h3>How much do you really get back from tax-free shopping?</h3>
+          <div class="bignum">9.1% <small>at most — not 10%</small></div>
+          <p>Not 10%. Since November 2026 you pay the tax first and claim it back — and the tax inside a price is <b>9.1% of what you paid, at most</b>. After store and operator fees (0–23% of the tax in published examples), real refunds land at <b>7.0–9.1%</b>.</p>
+          <a class="more" href="https://ai12819419.substack.com/p/the-10-back-is-really-91-at-best">See the refund math →</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ph"><img src="img/card-cheap.jpg" alt="Shibuya Crossing in Tokyo seen from above" loading="lazy"><span class="badge">PRICE-CHECKED</span></div>
+        <div class="body">
+          <h3>Is Japan actually cheap right now?</h3>
+          <div class="bignum">$181.97 <small>vs $483.90 for the same basket, Tokyo vs New York</small></div>
+          <p>For visitors, mostly yes. A basket of 6 everyday items cost <b>$181.97 in Tokyo vs $483.90 in New York</b>. But part of the "cheap Japan" story is just the yen — we separated the exchange-rate effect from real price rises.</p>
+          <a class="more" href="https://ai12819419.substack.com/p/a-tokyo-lunch-costs-75-less-than">Compare the prices →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="around" class="band-sky">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-tag">GETTING AROUND</span><h2>Getting around</h2></div>
+    <p class="sec-lead">Trains, passes, staying connected, and the airport run.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="ph"><img src="img/card-iccard.jpg" alt="Ticket gates at a Tokyo Metro station" loading="lazy"><span class="badge blue">COUNTED</span></div>
+        <div class="body">
+          <h3>Which IC card — and how much should you load on it?</h3>
+          <div class="bignum blue">¥993 <small>a full 5-ride sightseeing day</small></div>
+          <p>The red Welcome Suica has no deposit, but expires in <b>28 days</b> and <b>never refunds</b>. A regular Suica returns your balance minus ¥220, plus the ¥500 deposit. And a full sightseeing day (5 rides) costs <b>¥993</b> — so loading about <b>¥1,000 a day</b> covers the trains.</p>
+          <a class="more" href="https://ai12819419.substack.com/p/five-rides-993-a-classic-tokyo-sightseeing">Compare the cards →</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ph"><img src="img/card-esim.jpg" alt="Hands holding a smartphone showing a map" loading="lazy"><span class="badge blue">PRICE-CHECKED</span></div>
+        <div class="body">
+          <h3>eSIM, pocket WiFi or SIM card — which is cheapest?</h3>
+          <div class="bignum blue">4 people <small>before a pocket WiFi pays off</small></div>
+          <p>For one person for a week, an eSIM (10 GB, <b>¥2,300</b>) beats a pocket WiFi (<b>¥7,787</b> with fees) by a wide margin. The router only wins when the bill is split — <b>from 4 people</b> on a week-long trip. For a month of unlimited data, one router (¥10,342) quietly undercuts even a single unlimited eSIM.</p>
+          <a class="more" href="https://ai12819419.substack.com/p/a-pocket-wifi-only-beats-an-esim">See the break-even points →</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ph"><img src="img/card-luggage.jpg" alt="Coin lockers at Osaka Station" loading="lazy"><span class="badge blue">COUNTED</span></div>
+        <div class="body">
+          <h3>Send the suitcase or park it in a locker?</h3>
+          <div class="bignum blue">Day 3 <small>is where the courier starts winning</small></div>
+          <p>A station locker charges <b>¥700–800 a day</b>; a courier charges <b>¥2,410 once</b> (Haneda to a Tokyo hotel) and moves the bag to your next hotel. <b>They cross on day 3</b> — and station lockers stop at 3 days anyway. Same-day delivery exists, but costs ¥2,090–2,760 extra per bag.</p>
+          <a class="more" href="https://ai12819419.substack.com/p/a-locker-is-800-a-day-a-courier-is">See the day-by-day math →</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ph"><img src="img/card-jrpass.jpg" alt="Shinkansen trains lined up at a depot" loading="lazy"><span class="badge blue">BREAK-EVEN MATH</span></div>
+        <div class="body">
+          <h3>Is the Japan Rail Pass worth it?</h3>
+          <div class="bignum blue">4 trips <small>to pay off the 7-day pass</small></div>
+          <p>Only if you ride far. The 7-day pass (¥50,000) <b>pays off at 4 long-distance trips</b>. A Tokyo–Kyoto round trip (¥27,700) is not enough on its own — we ran the routes where it breaks even.</p>
+          <a class="more" href="https://ai12819419.substack.com/p/the-japan-rail-pass-pays-off-at-4">Do the math →</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ph"><img src="img/card-tokyo.jpg" alt="Shibuya Scramble Crossing in daytime" loading="lazy"><span class="badge blue">FARES CHECKED</span></div>
+        <div class="body">
+          <h3>How much does getting around Tokyo cost?</h3>
+          <div class="bignum blue">¥178 <small>where subway fares start</small></div>
+          <p>The subway starts at <b>¥178</b>. The 24-hour visitor pass (¥1,000) pays off at 6 rides. From Narita Airport, options run from ¥1,060 (local train) to ¥3,140 (Narita Express).</p>
+          <a class="more" href="https://ai12819419.substack.com/p/tokyos-subway-starts-at-178-111-and">See fares &amp; passes →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="budget">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-tag">TRIP BUDGET</span><h2>Trip budget</h2></div>
+    <p class="sec-lead">What a trip really costs, line by line.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="ph"><img src="img/card-week.jpg" alt="A traditional street in Gion, Kyoto, in the evening" loading="lazy"><span class="badge">ITEMIZED</span></div>
+        <div class="body">
+          <h3>What does a week in Japan cost?</h3>
+          <div class="bignum">¥196,240 <small>a mid-range week, Tokyo + Kyoto</small></div>
+          <p>For Tokyo + Kyoto over 7 days: <b>¥91,900 on a budget, ¥196,240 mid-range, ¥355,840 in comfort</b> — flights and shopping excluded, every other line itemized.</p>
+          <a class="more" href="https://ai12819419.substack.com/p/a-week-in-japan-costs-91900-on-a">See the full budget →</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ph"><img src="img/card-hotel.jpg" alt="A tatami room at a Japanese ryokan inn" loading="lazy"><span class="badge">COUNTED</span></div>
+        <div class="body">
+          <h3>How much are hotels, really?</h3>
+          <div class="bignum">¥22,450 <small>the average hotel night in 2025</small></div>
+          <p>Japan's average hotel night was <b>¥22,450 in 2025</b>. Timing matters: in Kyoto, the same room costs 77% more in April (cherry blossoms) than in February.</p>
+          <a class="more" href="https://ai12819419.substack.com/p/japans-average-hotel-night-cost-22450">See hotel prices by month →</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ph"><img src="img/card-food.jpg" alt="A bowl of tsukemen ramen at a Tokyo restaurant" loading="lazy"><span class="badge">REAL MENUS</span></div>
+        <div class="body">
+          <h3>What does food cost per day?</h3>
+          <div class="bignum">¥1,458 <small>three Tokyo meals, budget style (about $9)</small></div>
+          <p>Three meals in Tokyo can be done for <b>¥1,458 (about $9)</b> on a budget, ¥2,497 at a normal pace, ¥3,434 eating comfortably. Real menus, real prices.</p>
+          <a class="more" href="https://ai12819419.substack.com/p/three-meals-in-tokyo-for-1458-about">See the meal plans →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="staying" class="band-pink">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-tag">STAYING LONGER</span><h2>Staying longer</h2></div>
+    <p class="sec-lead">Thinking of living here for a while?</p>
+    <div class="cards">
+      <div class="card">
+        <div class="ph"><img src="img/card-living.jpg" alt="Houses in a quiet Tokyo residential neighbourhood" loading="lazy"><span class="badge">SURVEY-BASED</span></div>
+        <div class="body">
+          <h3>What does living alone in Tokyo cost per month?</h3>
+          <div class="bignum">¥248,000 <small>a month, all-in estimate</small></div>
+          <p>About <b>¥248,000 a month</b>, based on the government's household survey plus market rent. Rent is the swing factor: the total moves between roughly ¥223,000 and ¥288,000 depending on the room.</p>
+          <a class="more" href="https://ai12819419.substack.com/p/living-alone-in-tokyo-cost-about">See the breakdown →</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ph"><img src="img/card-moving.jpg" alt="A residential street along a small river in Tokyo" loading="lazy"><span class="badge">ADDED UP</span></div>
+        <div class="body">
+          <h3>How much cash do you need to move into an apartment?</h3>
+          <div class="bignum">¥489,000 <small>up front for a ¥90,000/month room</small></div>
+          <p>A lot more than the first month's rent. A ¥90,000/month room costs about <b>¥489,000 up front</b> — roughly 5.4 months of rent in deposits, fees, and key money.</p>
+          <a class="more" href="https://ai12819419.substack.com/p/moving-into-a-90000-tokyo-apartment">See where it goes →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="band-cream">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-tag">QUICK ANSWERS</span><h2>Quick answers</h2></div>
+    <p class="sec-lead">The short versions — each one links back to a fully counted article above.</p>
+    <div class="faq-banner"><img src="img/banner-faq.jpg" alt="Senso-ji temple in Asakusa, Tokyo" loading="lazy"></div>
+    <div class="faq-grid">
+      <div class="faq-item">
+        <b>Do I need cash in Japan?</b>
+        <p>Some, yes. 46.3% of payments are cashless, and big-city daily life runs fine on cards and IC cards — but carry coins for small shops, shrine offerings, and rural areas.</p>
+      </div>
+      <div class="faq-item">
+        <b>How much should I load on my IC card each day?</b>
+        <p>About ¥1,000. A classic five-ride sightseeing day across Tokyo totals ¥993 at current fares. The same balance also pays at convenience stores and vending machines, which is where it actually runs dry — ¥1,500 a day leaves comfortable headroom.</p>
+      </div>
+      <div class="faq-item">
+        <b>Should I store my suitcase or send it to my next hotel?</b>
+        <p>For a day, a locker (¥700–900). From day 3, the per-day charges have added up to the one-off courier fare (¥2,410 within Tokyo) — and the courier moves the bag. Station lockers also cap out at 3 days, and standard courier services are next-day at the earliest.</p>
+      </div>
+      <div class="faq-item">
+        <b>How much cash should I carry in Japan?</b>
+        <p>About ¥3,000 a day in cities covers the cash-only moments (temple stamps, lockers, bathhouses, small eateries). For a rural day trip, carry ¥10,000 — the bus alone can be ¥5,800 return, and admissions stack up in cash. Withdraw fewer, larger amounts: the ATM fee is per withdrawal.</p>
+      </div>
+      <div class="faq-item">
+        <b>Do I get 10% back with tax-free shopping?</b>
+        <p>No. The tax inside a tax-inclusive price is 9.1% of what you pay, and that is the ceiling before fees. With published store fees, refunds work out to about 7.0–9.1% of the amount paid — and only after Customs confirms the goods leave Japan with you, within 90 days.</p>
+      </div>
+      <div class="faq-item">
+        <b>When is the JR Pass worth buying?</b>
+        <p>When your long-distance trips add up to more than the pass price. The 7-day pass (¥50,000) breaks even at about 4 long trips — a single Tokyo–Kyoto round trip (¥27,700) doesn't get there.</p>
+      </div>
+      <div class="faq-item">
+        <b>What is a realistic daily budget?</b>
+        <p>Food alone: ¥1,458–¥3,434 a day depending on style. A full week (Tokyo + Kyoto, mid-range, excluding flights) came to ¥196,240 in our itemized count.</p>
+      </div>
+      <div class="faq-item">
+        <b>When are hotels cheapest — and most expensive?</b>
+        <p>Prices swing hard with the season. Kyoto averaged ¥17,678 a night in February and ¥31,296 in April 2025 — a 77% gap for the same city.</p>
+      </div>
+    </div>
+    <div class="faq-mascot">
+      <img src="img/mascot-shiro.png" alt="Shiro, the lab's white-cat mascot">
+      <p><b>Still curious?</b> Shiro reads every question. The full articles on Substack show the sources and the arithmetic behind each answer — ask us there if your trip raises a new one.</p>
+    </div>
+  </div>
+</section>
+
+<section id="racing">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-tag">ALSO FROM THE LAB</span><h2>Also from the lab</h2></div>
+    <p class="sec-lead">Our other obsession: Japanese racing produces mountains of public data — and plenty of folklore. We counted 27,401 keirin races and 765 graded horse races to see which "rules" survive.</p>
+    <div class="race-cards">
+      <a class="race" href="https://ai12819419.substack.com/p/the-favourite-wins-just-133-of-the">
+        <img src="img/race-keirin.jpg" alt="Keirin riders sprinting to the finish at Omiya velodrome" loading="lazy">
+        <div class="rbody">
+          <div class="rnum">13.3%</div>
+          <div class="rlbl">Keirin: the favourite trifecta lands just 13.3% of the time</div>
+        </div>
+      </a>
+      <a class="race" href="https://ai12819419.substack.com/p/the-favourite-wins-just-264-of-the">
+        <img src="img/race-horse.jpg" alt="Horses racing in the Japan Cup at Tokyo Racecourse" loading="lazy">
+        <div class="rbody">
+          <div class="rnum">26.4%</div>
+          <div class="rlbl">Horse racing: the favourite wins just 26.4%</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="band-promo">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-tag">FROM THE LAB</span><h2>Take the lab with you</h2></div>
+    <p class="sec-lead">Our own shelves: the newsletter, the cats' stickers, and the shop. (This section is us, not an ad network.)</p>
+    <div class="promo-grid">
+      <a class="promo" href="https://ai12819419.substack.com">
+        <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c2255c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3 7l9 6 9-6"/></svg></span>
+        <span><span class="ptag">FREE NEWSLETTER</span><h3>Shirokuro Lab on Substack</h3><p>Every new counted guide, delivered by email. Free, always.</p></span>
+      </a>
+      <a class="promo" href="https://store.line.me/stickershop/product/38629244/ja">
+        <span class="ic"><img src="img/mascot-kuro-surprise.png" alt="Kuro, the lab's black-cat mascot"></span>
+        <span><span class="ptag">ON SALE · LINE</span><h3>Kuro &amp; Shiro stickers, set 1</h3><p>The lab cats as LINE stickers — ¥190 on the LINE Store.</p></span>
+      </a>
+      <a class="promo" href="https://ai-kenkyubu.booth.pm">
+        <span class="ic blue"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1864ab" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg></span>
+        <span><span class="ptag blue">SHOP · BOOTH</span><h3>Templates &amp; goods on BOOTH</h3><p>Accounting templates, streamer frames and planners from the lab.</p></span>
+      </a>
+      <a class="promo" href="https://www.youtube.com/@shirokurolab_en">
+        <span class="ic blue"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1864ab" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12.5" rx="3.5"/><path d="M10.2 9.6l4.8 2.65-4.8 2.65z" fill="#1864ab" stroke="none"/></svg></span>
+        <span><span class="ptag blue">WATCH · YOUTUBE</span><h3>Shirokuro Lab on YouTube</h3><p>The counted answers, in short video form.</p></span>
+      </a>
+      <a class="promo" href="https://ai-kenkyubu.github.io/portal/">
+        <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c2255c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></span>
+        <span><span class="ptag">JAPANESE SITE</span><h3>AI Kenkyubu （日本語ポータル）</h3><p>Our Japanese home base: racing verification, the lab, and the price watch.</p></span>
+      </a>
+      <a class="promo" href="https://www.instagram.com/shikurolab">
+        <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c2255c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="#c2255c" stroke="none"/></svg></span>
+        <span><span class="ptag">FOLLOW · INSTAGRAM</span><h3>@shikurolab on Instagram</h3><p>Shorts and snapshots from the lab, in English.</p></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:30px">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-tag" style="background:var(--sky)">FOLLOW</span><h2>Follow along</h2></div>
+    <div class="links">
+      <a href="https://ai12819419.substack.com">Substack — Shirokuro Lab</a>
+      <a href="https://www.youtube.com/@shirokurolab_en">YouTube — Shirokuro Lab</a>
+      <a href="https://www.instagram.com/shikurolab">Instagram — @shikurolab</a>
+      <a href="https://www.tiktok.com/@shirokuro.lab">TikTok — @shirokuro.lab</a>
+    </div>
+  </div>
+</section>
+
+<div class="adbox">
+  <div class="adlbl">ADVERTISEMENT</div>
+  <!-- admax --><script src="https://adm.shinobi.jp/s/0fa86914b2fe80d8d6af60b2792f37d8"></script><!-- admax -->
+</div>
+
+<footer>
+  <div class="wrap">
+    Shirokuro Lab is a small research lab in Japan, operated with AI assistance. Every number on this page comes from a published article with cited sources.<br>
+    Photos: Pexels and Wikimedia Commons contributors — full credits in <a href="img/CREDITS.md">img/CREDITS.md</a>.<br>
+    Japanese site: <a href="https://ai-kenkyubu.github.io/portal/">AI Kenkyubu (Japanese)</a>
+  </div>
+</footer>
+
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/en/sw.js', { scope: '/en/' }).catch(function () {});
+  });
+}
+</script>
 </body>
 </html>
