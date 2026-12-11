@@ -48,12 +48,12 @@
       "simPnl": -36570,
       "returnRateDiff": 2.2,
       "cumulative": {
-        "races": 2881,
-        "trifectaHits": 568,
-        "exactaHits": 1063,
-        "returnRate": 73.3,
-        "simPnl": -762190,
-        "totalRaces": 2881
+        "races": 2934,
+        "trifectaHits": 573,
+        "exactaHits": 1081,
+        "returnRate": 72.5,
+        "simPnl": -797780,
+        "totalRaces": 2934
       },
       "trend": [
         56.3,
