@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://ai-kenkyubu.github.io/sitemap.xml
+Sitemap: https://ai-kenkyubu.github.io/portal/sitemap.xml
+Sitemap: https://ai-kenkyubu.github.io/shirokuro-lab/sitemap.xml
