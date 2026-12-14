@@ -1,30 +1,29 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "stats": {
     "hpVisitors": 11,
-    "noteViews": 99,
-    "followers": 67,
-    "date": "2026-12-13"
+    "noteViews": 123,
+    "followers": 68,
+    "date": "2026-12-14"
   },
   "results": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "keirin": {
-      "races": 72,
-      "trifectaHits": 10,
-      "exactaHits": 28,
-      "returnRate": 75.1,
-      "simPnl": -16010,
-      "returnRateDiff": -5.0,
+      "races": 71,
+      "trifectaHits": 7,
+      "exactaHits": 14,
+      "returnRate": 32.6,
+      "simPnl": -39960,
+      "returnRateDiff": -42.5,
       "cumulative": {
-        "races": 2717,
-        "trifectaHits": 575,
-        "exactaHits": 1052,
-        "returnRate": 72.9,
-        "simPnl": -635580,
-        "totalRaces": 2717
+        "races": 2788,
+        "trifectaHits": 582,
+        "exactaHits": 1066,
+        "returnRate": 71.9,
+        "simPnl": -675540,
+        "totalRaces": 2788
       },
       "trend": [
-        57.6,
         116.5,
         60.9,
         137.8,
@@ -37,7 +36,8 @@
         75.5,
         73.2,
         80.1,
-        75.1
+        75.1,
+        32.6
       ]
     }
   }
