@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>記録で読み直す｜昔話と古典を、当時の記録でもう一度読む｜AI研究部 予想検証ラボ</title>
+<meta name="description" content="昔話や古典を、数字ではなく「当時の記録・資料と物語を合わせると見方が変わる」で読み直すシリーズ「記録で読み直す」の専用ページ。般若心経・桃太郎・浦島太郎・かぐや姫など公開済みエピソードのnote記事とYouTube動画へのリンクをまとめています。">
+<link rel="canonical" href="https://ai-kenkyubu.com/monogatari.html">
+<meta property="og:title" content="記録で読み直す｜AI研究部 予想検証ラボ">
+<meta property="og:description" content="昔話や古典を、当時の記録・資料と物語を合わせて読み直すシリーズ。公開済みエピソードのnote記事とYouTube動画をまとめています。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-kenkyubu.com/monogatari.html">
+<meta property="og:image" content="https://ai-kenkyubu.com/banner.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --bg:#070b1a; --panel:#0e1530; --panel2:#111a3d;
+    --cyan:#22d3ee; --violet:#a78bfa; --green:#34d399;
+    --text:#e8ecf8; --muted:#9aa7c7; --line:#23305e;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;line-height:1.7}
+  a{color:var(--cyan)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 16px 64px}
+  header.hero{padding:28px 0 8px;text-align:center}
+  h1{font-size:1.8rem;letter-spacing:.05em}
+  h1 .grad{background:linear-gradient(90deg,var(--cyan),var(--violet),var(--green));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tagline{color:var(--muted);margin-top:6px}
+  section{margin-top:40px}
+  h2{font-size:1.25rem;border-left:4px solid var(--cyan);padding-left:10px;margin-bottom:14px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .note-small{color:var(--muted);font-size:.85rem}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center}
+  footer nav{margin-top:8px}
+  footer nav a{margin:0 6px;white-space:nowrap}
+  .ic{width:1.05em;height:1.05em;vertical-align:-.17em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  img{max-width:100%}
+  html,body{overflow-x:clip}
+  @media(max-width:640px){ h1{font-size:1.4rem} h2{font-size:1.15rem} }
+  .crumb{margin-top:14px;color:var(--muted);font-size:.85rem}
+  .faq-item{margin-top:16px}
+  .faq-item:first-of-type{margin-top:0}
+  .faq-q{font-weight:700}
+  .faq-q::before{content:"Q. ";color:var(--cyan)}
+  .faq-a{margin-top:4px}
+  .faq-a::before{content:"A. ";color:var(--green);font-weight:700}
+  .ep-list{display:flex;flex-direction:column;gap:14px}
+  .ep-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .ep-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .ep-num{flex:none;font-weight:800;font-size:.85rem;color:var(--bg);background:linear-gradient(90deg,var(--cyan),var(--green));border-radius:999px;padding:2px 12px}
+  .ep-num.soon{background:var(--panel2);color:var(--muted);border:1px solid var(--line)}
+  .ep-title{font-size:1.12rem;font-weight:700}
+  .ep-desc{color:var(--muted);font-size:.92rem;margin-top:6px}
+  .ep-links{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap}
+  .ep-links a{display:inline-block;padding:7px 16px;border:1px solid var(--line);border-radius:999px;background:var(--panel2);color:var(--text);text-decoration:none;font-size:.9rem;font-weight:600}
+  .ep-links a:hover{border-color:var(--cyan)}
+  .relgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:760px){.relgrid{grid-template-columns:1fr}}
+  .relcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .relcard a{font-weight:700;text-decoration:none}
+  .relcard p{color:var(--muted);font-size:.88rem;margin-top:4px}
+</style>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b0f1a">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "「記録で読み直す」とはどんなシリーズですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "昔話や古典を、数字ではなく「当時の記録・資料と物語を合わせると見方が変わる」という切り口で読み直すシリーズです。物語そのものに、成立した時代の背景や同時代の記録を重ねて読むことで、知っているはずの話の別の顔を見ていきます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "記事と動画はどこで見られますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "記事はnoteの専用マガジン「記録で読み直す」に、動画はYouTubeのプレイリスト「記録で読み直す」にまとまっています。このページのエピソード一覧からも、各話の記事と動画へ直接リンクしています。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "出典はどのように示していますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "各話で参照した当時の記録・資料は、記事と動画の中で出典を示しています。物語の内容と、記録にもとづく部分とを分けて読めるようにすることを方針としています。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "学説が定まっていない話はどう扱いますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "意見が割れている論点は、片側を定説として断定せず、割れていること自体を示します。どの説にもとづく話なのかが分かる書き方を心がけています。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "更新頻度はどのくらいですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "決まった曜日は設けず、新しい話の準備が整い次第、noteとYouTubeで公開します。公開した話はこのページのエピソード一覧にも追加していきます。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a href="/portal/" style="display:block;text-align:center;padding:12px 10px;background:linear-gradient(92deg,#0e4d7a,#3b2a7a);color:#fff;font-weight:900;font-size:16px;text-decoration:none;letter-spacing:.05em;position:relative;z-index:99">AI研究部ポータル TOPへ →</a>
+<div class="wrap">
+
+  <p class="crumb"><a href="/portal/">AI研究部ポータル</a> ＞ 記録で読み直す</p>
+
+  <header class="hero">
+    <h1><span class="grad">記録で読み直す</span></h1>
+    <p class="tagline">昔話を、当時の記録でもう一度読む。</p>
+  </header>
+
+  <section>
+    <h2>このシリーズについて</h2>
+    <div class="panel">
+      <p>「記録で読み直す」は、昔話や古典を読み直すシリーズです。AI研究部の他の企画が数字で検証するのに対して、このシリーズの切り口は数字ではありません。<strong>物語に、当時の記録・資料を合わせると見方が変わる</strong>——その変化を追いかけるのがテーマです。</p>
+      <p style="margin-top:10px">誰もが知っている話でも、成立した時代の背景や同時代の記録と並べて読むと、印象が変わる場面があります。各話では、物語そのものと、記録にもとづく読みとを分けて示します。また、学説が定まっていない論点については、片側を定説として断定せず、<strong>意見が割れていること自体を示す</strong>方針で書いています。</p>
+      <p style="margin-top:10px">各話はnoteの記事として公開し、動画版はYouTubeで公開しています（記事のみの回もあります）。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>エピソード一覧</h2>
+    <div class="ep-list">
+
+      <div class="ep-card">
+        <div class="ep-head"><span class="ep-num">第1話</span><span class="ep-title">般若心経</span></div>
+        <p class="ep-desc">短いお経の言葉が伝わってきた道のりを、当時の記録とあわせてたどる。</p>
+        <div class="ep-links">
+          <a href="https://note.com/calm_dbai/n/nd3206c4140a1" target="_blank" rel="noopener">noteで読む</a>
+          <a href="https://youtu.be/G2BxvV6N9Ec" target="_blank" rel="noopener">YouTubeで見る</a>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-head"><span class="ep-num">第2話</span><span class="ep-title">桃太郎</span></div>
+        <p class="ep-desc">誰もが知る昔話を、古い記録とあわせて読み直す。</p>
+        <div class="ep-links">
+          <a href="https://note.com/calm_dbai/n/nf409232f1c97" target="_blank" rel="noopener">noteで読む</a>
+          <a href="https://youtu.be/-e49FPi_B94" target="_blank" rel="noopener">YouTubeで見る</a>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-head"><span class="ep-num">第3話</span><span class="ep-title">浦島太郎</span></div>
+        <p class="ep-desc">竜宮城の物語を、時代背景の記録とあわせて読み直す。</p>
+        <div class="ep-links">
+          <a href="https://note.com/calm_dbai/n/n81a5fdd968a0" target="_blank" rel="noopener">noteで読む</a>
+          <a href="https://youtu.be/dofYMO_nXgo" target="_blank" rel="noopener">YouTubeで見る</a>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-head"><span class="ep-num">第4話</span><span class="ep-title">かぐや姫</span></div>
+        <p class="ep-desc">『竹取物語』を、当時の記録とあわせて読み直す。</p>
+        <div class="ep-links">
+          <a href="https://note.com/calm_dbai/n/n4245670605ee" target="_blank" rel="noopener">noteで読む</a>
+          <a href="https://youtu.be/y74IZc7R2wM" target="_blank" rel="noopener">YouTubeで見る</a>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-head"><span class="ep-num">第5話</span><span class="ep-title">かちかち山／さるかに合戦</span></div>
+        <p class="ep-desc">二つの昔話を並べて、記録とあわせて読み直す。</p>
+        <div class="ep-links">
+          <a href="https://note.com/calm_dbai/n/nda34831d40a8" target="_blank" rel="noopener">noteで読む</a>
+          <a href="https://youtu.be/q8yr4Zukt0E" target="_blank" rel="noopener">YouTubeで見る</a>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-head"><span class="ep-num soon">第6話・近日公開</span><span class="ep-title">初夢（一富士二鷹三茄子）</span></div>
+        <p class="ep-desc">初夢の順位は、いつ決まったのか。12月下旬に公開予定です。</p>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-head"><span class="ep-num">第7話</span><span class="ep-title">花咲か爺の「隣の爺」は、8世紀の記録にもいた</span></div>
+        <p class="ep-desc">花咲か爺と蘇民将来の伝承を並べて読み直す。この回は記事のみの公開です。</p>
+        <div class="ep-links">
+          <a href="https://note.com/calm_dbai/n/ncf5d5cf62253" target="_blank" rel="noopener">noteで読む</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>まとめて読む・見る</h2>
+    <div class="relgrid">
+      <div class="relcard"><a href="https://note.com/calm_dbai/m/m86e1fd9f432a" target="_blank" rel="noopener">noteマガジン「記録で読み直す」</a><p>シリーズの記事はnoteの専用マガジンにまとめています。</p></div>
+      <div class="relcard"><a href="https://www.youtube.com/playlist?list=PLQrRtr678W74" target="_blank" rel="noopener">YouTubeプレイリスト「記録で読み直す」</a><p>動画版はYouTubeのプレイリストでまとめて見られます。</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>よくある質問</h2>
+    <div class="panel">
+      <div class="faq-item">
+        <p class="faq-q">「記録で読み直す」とはどんなシリーズですか？</p>
+        <p class="faq-a">昔話や古典を、数字ではなく「当時の記録・資料と物語を合わせると見方が変わる」という切り口で読み直すシリーズです。物語そのものに、成立した時代の背景や同時代の記録を重ねて読むことで、知っているはずの話の別の顔を見ていきます。</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">記事と動画はどこで見られますか？</p>
+        <p class="faq-a">記事はnoteの専用マガジン「記録で読み直す」に、動画はYouTubeのプレイリスト「記録で読み直す」にまとまっています。このページのエピソード一覧からも、各話の記事と動画へ直接リンクしています。</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">出典はどのように示していますか？</p>
+        <p class="faq-a">各話で参照した当時の記録・資料は、記事と動画の中で出典を示しています。物語の内容と、記録にもとづく部分とを分けて読めるようにすることを方針としています。</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">学説が定まっていない話はどう扱いますか？</p>
+        <p class="faq-a">意見が割れている論点は、片側を定説として断定せず、割れていること自体を示します。どの説にもとづく話なのかが分かる書き方を心がけています。</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">更新頻度はどのくらいですか？</p>
+        <p class="faq-a">決まった曜日は設けず、新しい話の準備が整い次第、noteとYouTubeで公開します。公開した話はこのページのエピソード一覧にも追加していきます。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>関連ページ</h2>
+    <div class="relgrid">
+      <div class="relcard"><a href="/portal/">AI研究部ポータル</a><p>競輪・競艇・競馬・オートレースの予想検証と、白黒ラボなどの入口。</p></div>
+      <div class="relcard"><a href="https://ai-kenkyubu.com/shirokuro-lab/">白黒ラボ</a><p>生活の疑問を数字で検証する、もう一つの実験場。</p></div>
+      <div class="relcard"><a href="data.html">公開データセット</a><p>AI研究部が集計した検証データをCSV/JSONで公開しています。</p></div>
+      <div class="relcard"><a href="ai-prompts.html">AIへの聞き方（プロンプト集）</a><p>公開データセットをAIで分析するための聞き方の例。</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>AI研究部 予想検証ラボ<br>
+    運営：AI研究部（AIを使用して運営しています）</p>
+    <nav>
+      <a href="/portal/">ポータル</a>
+      <a href="keirin.html">競輪</a>
+      <a href="boat.html">競艇</a>
+      <a href="horses.html">競馬</a>
+      <a href="autorace.html">オートレース</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+    </nav>
+  </footer>
+
+</div>
+</body>
+</html>
