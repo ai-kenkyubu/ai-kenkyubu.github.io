@@ -1,135 +1,135 @@
 {
-  "updated": "2026-12-15",
-  "stats": {
-    "hpVisitors": 11,
-    "noteViews": 123,
-    "followers": 68,
-    "date": "2026-12-14"
+ "updated": "2026-12-16",
+ "stats": {
+  "hpVisitors": 13,
+  "noteViews": 56,
+  "followers": 71,
+  "date": "2026-12-15"
+ },
+ "results": {
+  "date": "2026-12-15",
+  "keirin": {
+   "races": 79,
+   "trifectaHits": 20,
+   "exactaHits": 36,
+   "returnRate": 72.9,
+   "simPnl": -17860,
+   "returnRateDiff": 40.3,
+   "cumulative": {
+    "races": 2867,
+    "trifectaHits": 602,
+    "exactaHits": 1102,
+    "returnRate": 72.0,
+    "simPnl": -693400,
+    "totalRaces": 2867
+   },
+   "trend": [
+    60.9,
+    137.8,
+    58.9,
+    84.0,
+    66.7,
+    84.3,
+    50.9,
+    106.3,
+    75.5,
+    73.2,
+    80.1,
+    75.1,
+    32.6,
+    72.9
+   ]
   },
-  "results": {
-    "date": "2026-12-14",
-    "keirin": {
-      "races": 71,
-      "trifectaHits": 7,
-      "exactaHits": 14,
-      "returnRate": 32.6,
-      "simPnl": -39960,
-      "returnRateDiff": -42.5,
-      "cumulative": {
-        "races": 2788,
-        "trifectaHits": 582,
-        "exactaHits": 1066,
-        "returnRate": 71.9,
-        "simPnl": -675540,
-        "totalRaces": 2788
-      },
-      "trend": [
-        116.5,
-        60.9,
-        137.8,
-        58.9,
-        84.0,
-        66.7,
-        84.3,
-        50.9,
-        106.3,
-        75.5,
-        73.2,
-        80.1,
-        75.1,
-        32.6
-      ]
-    },
-    "boat": {
-      "date": "2026-12-14",
-      "races": 168,
-      "trifectaHits": 43,
-      "exactaHits": 71,
-      "returnRate": 69.6,
-      "simPnl": -50760,
-      "returnRateDiff": 4.6,
-      "cumulative": {
-        "races": 3630,
-        "trifectaHits": 745,
-        "exactaHits": 1385,
-        "returnRate": 72.5,
-        "simPnl": -987830,
-        "totalRaces": 3630
-      },
-      "trend": [
-        61.0,
-        64.5,
-        62.4,
-        62.5,
-        69.1,
-        60.7,
-        99.8,
-        73.4,
-        57.0,
-        49.4,
-        95.2,
-        63.6,
-        65.0,
-        69.6
-      ]
-    },
-    "autorace": {
-      "date": "2026-12-15",
-      "races": 20,
-      "trifectaHits": 0,
-      "exactaHits": 0,
-      "returnRate": 0.0,
-      "simPnl": -18000,
-      "returnRateDiff": -188.1,
-      "cumulative": {
-        "races": 243,
-        "trifectaHits": 6,
-        "exactaHits": 14,
-        "returnRate": 46.2,
-        "simPnl": -118240,
-        "totalRaces": 243
-      },
-      "trend": [
-        7.2,
-        74.4,
-        49.8,
-        102.3,
-        22.4,
-        0.0,
-        14.8,
-        0.0,
-        89.5,
-        6.3,
-        188.1,
-        0.0
-      ]
-    },
-    "horses": {
-      "date": "2026-12-13",
-      "races": 3,
-      "trifectaHits": 0,
-      "quinellaHits": 0,
-      "returnRate": 0.0,
-      "simPnl": -2400,
-      "returnRateDiff": -27.9,
-      "cumulative": {
-        "races": 20,
-        "trifectaHits": 0,
-        "quinellaHits": 3,
-        "returnRate": 15.8,
-        "simPnl": -13640,
-        "totalRaces": 20
-      },
-      "trend": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        78.8,
-        27.9,
-        0.0
-      ]
-    }
+  "boat": {
+   "date": "2026-12-14",
+   "races": 168,
+   "trifectaHits": 43,
+   "exactaHits": 71,
+   "returnRate": 69.6,
+   "simPnl": -50760,
+   "returnRateDiff": 4.6,
+   "cumulative": {
+    "races": 3630,
+    "trifectaHits": 745,
+    "exactaHits": 1385,
+    "returnRate": 72.5,
+    "simPnl": -987830,
+    "totalRaces": 3630
+   },
+   "trend": [
+    61.0,
+    64.5,
+    62.4,
+    62.5,
+    69.1,
+    60.7,
+    99.8,
+    73.4,
+    57.0,
+    49.4,
+    95.2,
+    63.6,
+    65.0,
+    69.6
+   ]
+  },
+  "autorace": {
+   "date": "2026-12-15",
+   "races": 20,
+   "trifectaHits": 0,
+   "exactaHits": 0,
+   "returnRate": 0.0,
+   "simPnl": -18000,
+   "returnRateDiff": -188.1,
+   "cumulative": {
+    "races": 243,
+    "trifectaHits": 6,
+    "exactaHits": 14,
+    "returnRate": 46.2,
+    "simPnl": -118240,
+    "totalRaces": 243
+   },
+   "trend": [
+    7.2,
+    74.4,
+    49.8,
+    102.3,
+    22.4,
+    0.0,
+    14.8,
+    0.0,
+    89.5,
+    6.3,
+    188.1,
+    0.0
+   ]
+  },
+  "horses": {
+   "date": "2026-12-13",
+   "races": 3,
+   "trifectaHits": 0,
+   "quinellaHits": 0,
+   "returnRate": 0.0,
+   "simPnl": -2400,
+   "returnRateDiff": -27.9,
+   "cumulative": {
+    "races": 20,
+    "trifectaHits": 0,
+    "quinellaHits": 3,
+    "returnRate": 15.8,
+    "simPnl": -13640,
+    "totalRaces": 20
+   },
+   "trend": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    78.8,
+    27.9,
+    0.0
+   ]
   }
+ }
 }

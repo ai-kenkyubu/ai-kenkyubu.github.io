@@ -6,76 +6,75 @@
 <atom:link href="https://ai-kenkyubu.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>競輪・競艇・オートレース・競馬の全レース予想と毎日の検証結果（的中率・回収率）を数字のまま公開するAI研究部の更新フィード。</description>
 <language>ja</language>
-<lastBuildDate>Tue, 15 Dec 2026 18:25:00 -0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
 <item>
 <title>有馬記念2026特集｜騎手と馬のコンビで見る出走予定馬・戦績と血統データ 第71回有馬記念（中山）｜AI研究部 予想検証ラボ</title>
 <link>https://ai-kenkyubu.com/arima2026.html</link>
 <guid isPermaLink="true">https://ai-kenkyubu.com/arima2026.html</guid>
-<pubDate>Tue, 15 Dec 2026 18:20:43 -0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 <description>第71回有馬記念（中山・12/27）の出走予定馬を騎手と馬のコンビで見る特集ページ。1着賞金5億円。</description>
 </item>
 <item>
 <title>KEIRINグランプリ2026 いわき平｜出場9選手・データ特集｜AI研究部 予想検証ラボ</title>
 <link>https://ai-kenkyubu.com/gp2026.html</link>
 <guid isPermaLink="true">https://ai-kenkyubu.com/gp2026.html</guid>
-<pubDate>Tue, 15 Dec 2026 18:20:36 -0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 <description>KEIRINグランプリ2026（いわき平・12/30）出場9選手のデータ特集ページ。</description>
 </item>
 <item>
 <title>ボートレースグランプリ2026 大村｜出場選手・データ特集 SG第41回グランプリ（賞金王決定戦）｜AI研究部 予想検証ラボ</title>
 <link>https://ai-kenkyubu.com/boat-gp2026.html</link>
 <guid isPermaLink="true">https://ai-kenkyubu.com/boat-gp2026.html</guid>
-<pubDate>Tue, 15 Dec 2026 18:20:36 -0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 <description>SG第41回グランプリ（大村・12/15〜20）の出場選手とデータをまとめた特集ページ。</description>
 </item>
 <item>
-<title>競艇 12/13の検証詳細｜AI研究部</title>
-<link>https://ai-kenkyubu.com/day-boatrace-20261213.html</link>
-<guid isPermaLink="true">https://ai-kenkyubu.com/day-boatrace-20261213.html</guid>
-<pubDate>Mon, 14 Dec 2026 18:33:28 -0000</pubDate>
-<description>競艇12/13の検証詳細：204レース・三連単55的中・¥100シミュレーション回収率65.0%。</description>
+<title>競輪 2026年12月15日 日別検証詳細｜AI研究部 予想検証ラボ</title>
+<link>https://ai-kenkyubu.com/day-keirin-20261215.html</link>
+<guid isPermaLink="true">https://ai-kenkyubu.com/day-keirin-20261215.html</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<description>79レース検証。三連単的中20レース（25.3%）、¥100シミュレーション回収率72.9%。</description>
 </item>
 <item>
-<title>競艇 12/12の検証詳細｜AI研究部</title>
-<link>https://ai-kenkyubu.com/day-boatrace-20261212.html</link>
-<guid isPermaLink="true">https://ai-kenkyubu.com/day-boatrace-20261212.html</guid>
-<pubDate>Mon, 14 Dec 2026 18:33:28 -0000</pubDate>
-<description>競艇12/12の検証詳細：168レース・三連単37的中・¥100シミュレーション回収率63.6%。</description>
+<title>競艇 2026年12月14日 日別検証詳細｜AI研究部 予想検証ラボ</title>
+<link>https://ai-kenkyubu.com/day-boatrace-20261214.html</link>
+<guid isPermaLink="true">https://ai-kenkyubu.com/day-boatrace-20261214.html</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<description>168レース検証。三連単的中43レース（25.6%）、¥100シミュレーション回収率69.6%。</description>
 </item>
 <item>
-<title>競艇 12/11の検証詳細｜AI研究部</title>
-<link>https://ai-kenkyubu.com/day-boatrace-20261211.html</link>
-<guid isPermaLink="true">https://ai-kenkyubu.com/day-boatrace-20261211.html</guid>
-<pubDate>Mon, 14 Dec 2026 18:33:28 -0000</pubDate>
-<description>競艇12/11の検証詳細：156レース・三連単37的中・¥100シミュレーション回収率95.2%。</description>
-</item>
-<item>
-<title>競艇 12/10の検証詳細｜AI研究部</title>
-<link>https://ai-kenkyubu.com/day-boatrace-20261210.html</link>
-<guid isPermaLink="true">https://ai-kenkyubu.com/day-boatrace-20261210.html</guid>
-<pubDate>Mon, 14 Dec 2026 18:33:28 -0000</pubDate>
-<description>競艇12/10の検証詳細：143レース・三連単27的中・¥100シミュレーション回収率49.4%。</description>
-</item>
-<item>
-<title>競輪 12/14の検証詳細｜AI研究部</title>
+<title>競輪 2026年12月14日 日別検証詳細｜AI研究部 予想検証ラボ</title>
 <link>https://ai-kenkyubu.com/day-keirin-20261214.html</link>
 <guid isPermaLink="true">https://ai-kenkyubu.com/day-keirin-20261214.html</guid>
-<pubDate>Mon, 14 Dec 2026 18:33:27 -0000</pubDate>
-<description>競輪12/14の全レース検証詳細ページ。</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<description>71レース検証。三連単的中7レース（9.9%）、¥100シミュレーション回収率32.6%。</description>
 </item>
 <item>
-<title>競輪 12/13の検証詳細｜AI研究部</title>
+<title>競艇 2026年12月13日 日別検証詳細｜AI研究部 予想検証ラボ</title>
+<link>https://ai-kenkyubu.com/day-boatrace-20261213.html</link>
+<guid isPermaLink="true">https://ai-kenkyubu.com/day-boatrace-20261213.html</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>204レース検証。三連単的中55レース（27.0%）、¥100シミュレーション回収率65.0%。</description>
+</item>
+<item>
+<title>競輪 2026年12月13日 日別検証詳細｜AI研究部 予想検証ラボ</title>
 <link>https://ai-kenkyubu.com/day-keirin-20261213.html</link>
 <guid isPermaLink="true">https://ai-kenkyubu.com/day-keirin-20261213.html</guid>
-<pubDate>Mon, 14 Dec 2026 18:33:27 -0000</pubDate>
-<description>競輪12/13の全レース検証詳細ページ。</description>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>72レース検証。三連単的中10レース（13.9%）、¥100シミュレーション回収率75.1%。</description>
 </item>
 <item>
-<title>競輪 12/12の検証詳細｜AI研究部</title>
+<title>競輪 2026年12月12日 日別検証詳細｜AI研究部 予想検証ラボ</title>
 <link>https://ai-kenkyubu.com/day-keirin-20261212.html</link>
 <guid isPermaLink="true">https://ai-kenkyubu.com/day-keirin-20261212.html</guid>
-<pubDate>Mon, 14 Dec 2026 18:33:27 -0000</pubDate>
-<description>競輪12/12の全レース検証詳細ページ。</description>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<description>83レース検証。三連単的中23レース（27.7%）、¥100シミュレーション回収率80.1%。</description>
 </item>
-</channel>
-</rss>
+<item>
+<title>競艇 2026年12月12日 日別検証詳細｜AI研究部 予想検証ラボ</title>
+<link>https://ai-kenkyubu.com/day-boatrace-20261212.html</link>
+<guid isPermaLink="true">https://ai-kenkyubu.com/day-boatrace-20261212.html</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<description>168レース検証。三連単的中37レース（22.0%）、¥100シミュレーション回収率63.6%。</description>
+</item>
+</channel></rss>
