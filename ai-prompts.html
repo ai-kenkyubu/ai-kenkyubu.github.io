@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AIへの聞き方（プロンプト集）｜公開データを自分のAIで分析するために｜AI研究部 予想検証ラボ</title>
+<meta name="description" content="AI研究部が公開している検証データ・場別データを、ChatGPTやClaude、Geminiなどの自分のAIで分析するためのプロンプト例10本。「数字は与えたデータの範囲で答えさせ、推測で埋めさせない」ための指示の書き方をまとめています。">
+<link rel="canonical" href="https://ai-kenkyubu.com/ai-prompts.html">
+<meta property="og:title" content="AIへの聞き方（プロンプト集）｜AI研究部 予想検証ラボ">
+<meta property="og:description" content="公開している検証データ・場別データを自分のAIで分析するためのプロンプト例10本。数字を推測で埋めさせないための指示の書き方をまとめています。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-kenkyubu.com/ai-prompts.html">
+<meta property="og:image" content="https://ai-kenkyubu.com/banner.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+--bg:#070b1a; --panel:#0e1530; --panel2:#111a3d;
+--cyan:#22d3ee; --violet:#a78bfa; --green:#34d399;
+--text:#e8ecf8; --muted:#9aa7c7; --line:#23305e;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;line-height:1.7}
+a{color:var(--cyan)}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px 64px}
+header.hero{padding:28px 0 8px;text-align:center}
+h1{font-size:1.8rem;letter-spacing:.05em}
+h1.grad{background:linear-gradient(90deg,var(--cyan),var(--violet),var(--green));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tagline{color:var(--muted);margin-top:6px}
+section{margin-top:40px}
+h2{font-size:1.25rem;border-left:4px solid var(--cyan);padding-left:10px;margin-bottom:14px}
+h3{font-size:1.05rem;margin-bottom:8px}
+h3.no{color:var(--cyan);margin-right:.4em}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+.panel +.panel{margin-top:16px}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+.note-small{color:var(--muted);font-size:.85rem}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center}
+.back{margin-top:20px;display:inline-block}
+.ic{width:1.05em;height:1.05em;vertical-align:-.17em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+img{max-width:100%}
+html,body{overflow-x:clip}
+@media(max-width:640px){ h1{font-size:1.4rem} h2{font-size:1.15rem} table{font-size:13px}}
+.prompt-box{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-top:10px}
+.prompt-box pre{white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:.93rem;line-height:1.75}
+.copy-btn{margin-top:10px;background:transparent;border:1px solid var(--cyan);color:var(--cyan);border-radius:8px;padding:5px 14px;font-size:.85rem;cursor:pointer}
+.copy-btn:hover{background:rgba(34,211,238,.12)}
+.why{margin-top:10px;color:var(--muted);font-size:.9rem}
+.why b{color:var(--text)}
+.relgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.relgrid{grid-template-columns:1fr}}
+.relcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.relcard a{font-weight:700;text-decoration:none}
+.relcard p{color:var(--muted);font-size:.88rem;margin-top:4px}
+.rule-list{margin:0;padding-left:1.3em}
+.rule-list li{margin-top:6px}
+</style>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b0f1a">
+<link rel="apple-touch-icon" href="/icon-192.png">
+</head>
+<body>
+<a href="/portal/" style="display:block;text-align:center;padding:12px 10px;background:linear-gradient(92deg,#0e4d7a,#3b2a7a);color:#fff;font-weight:900;font-size:16px;text-decoration:none;letter-spacing:.05em;position:relative;z-index:99">AI研究部ポータル TOPへ →</a>
+<div class="wrap">
+
+<header class="hero">
+<h1>AIへの聞き方 <span class="grad">プロンプト集</span></h1>
+<p class="tagline">AI研究部が公開している検証データや場別データを、自分のAI（ChatGPT / Claude / Gemini など）で分析するための「聞き方」の例をまとめました。</p>
+</header>
+
+<section>
+<h2>このページの目的</h2>
+<div class="panel">
+<p>当サイトでは、公営競技の予想と検証結果、場ごとの統計データを公開しています。このページは、そのデータを自分のAIに読み込ませて分析したい人向けに、AIへの指示例（プロンプト）を用途別に用意したものです。各プロンプトはコピーして、そのままAIの入力欄に貼って使えます（データ部分は手元のものに差し替えてください）。</p>
+<p style="margin-top:10px">当サイトの検証で一貫させているルールは、<b>「数字は実測の範囲だけで語り、無い数字は推測で埋めない」</b>ことです。AIに分析させるときも同じで、プロンプト側にその指示を明記しておかないと、AIはデータに無い数字をそれらしく作ってしまうことがあります。このページのプロンプトには、すべてその歯止めの文言を含めています。</p>
+</div>
+</section>
+
+<section>
+<h2>先に決めておく共通ルール（全プロンプトに共通）</h2>
+<div class="panel">
+<ul class="rule-list">
+<li><b>範囲の指定</b>：「与えたデータの範囲だけで答えてください」と必ず書く。</li>
+<li><b>欠けた数字の扱い</b>：「データに無い項目は推測で作らず、『データにない』と書いてください」と書く。</li>
+<li><b>期間と母数の明記</b>：集計結果には「対象期間」と「件数（母数）」を必ず併記させる。母数が小さい数字は鵜呑みにしない。</li>
+<li><b>出典の確認</b>：AIの答えに引用元の数字が混ざっていないか、最後に自分で照合する（末尾の免責もご覧ください）。</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>プロンプト例</h2>
+
+<div class="panel">
+<h3><span class="no">01</span>場別データから「傾向の強い条件」を抽出する</h3>
+<div class="prompt-box">
+<pre>以下は、ボートレース場別の統計データです。このデータの範囲だけで答えてください。
+
+・全国平均と比べて差が大きい項目を、差の大きい順に最大5つ挙げてください。
+・各項目には、対象の値・全国平均・差を数字で示してください。
+・データに無い条件や要因（天候、選手の調子など）は推測で補わず、「データからは判断できない」と書いてください。
+
+</pre>
+<button class="copy-btn" type="button">コピーする</button>
+</div>
+<p class="why"><b>使いどころ：</b>場別ページの表を貼って、その場の特徴をAIに要約させたいとき。「最大5つ」「差の大きい順」と上限と並びを指定すると、網羅しすぎない答えになります。</p>
+</div>
+
+<div class="panel">
+<h3><span class="no">02</span>検証結果から的中率と回収率を集計させる</h3>
+<div class="prompt-box">
+<pre>以下は、予想と結果の検証記録です。次の条件で集計してください。
+
+・三連単の的中率（的中件数 ÷ 全件数）と、二連単の的中率をそれぞれ計算してください。
+・回収率は「配当の合計 ÷（全件数 × 100円）× 100」で計算してください。
+・計算の途中経過（的中件数、配当の合計）も示してください。
+・記録に配当が書かれていないレースは、配当0円として扱わず、件数から除外し、その件数を明記してください。
+・データに無い期間やレースの数字は作らないでください。
+
+</pre>
+<button class="copy-btn" type="button">コピーする</button>
+</div>
+<p class="why"><b>使いどころ：</b>自分の予想記録や当サイトの検証データを集計させたいとき。計算式と「欠けたデータの扱い」を先に指定しておくのが要点です。指定しないと、AIが欠損を0円扱いにして回収率が実際より低く出ることがあります。</p>
+</div>
+
+<div class="panel">
+<h3><span class="no">03</span>2つの数字の矛盾・食い違いをチェックさせる</h3>
+<div class="prompt-box">
+<pre>以下に、同じ対象について書かれた2つの文章（AとB）があります。数字の食い違いだけをチェックしてください。
+
+・両方に登場する数字（割合、件数、金額、日付）をすべて抜き出して、対応するもの同士を並べてください。
+・値が一致しないものがあれば、その数字と、どちらの文章の値かを示してください。
+・どちらが正しいかは判断しないでください。元データが無いので、正誤の断定はできません。
+・片方にしか無い数字は「片方のみ」として分けてください。
+
+
+</pre>
+<button class="copy-btn" type="button">コピーする</button>
+</div>
+<p class="why"><b>使いどころ：</b>記事の下書きと元の集計表、去年の記事と今年の記事など、数字の転記ミスを見つけたいとき。「正誤は断定しない」と縛ることで、AIが勝手に片方を正として直してしまうのを防ぎます。</p>
+</div>
+
+<div class="panel">
+<h3><span class="no">04</span>データの期間と母数を必ず確認させる</h3>
+<div class="prompt-box">
+<pre>以下のデータについて、内容の分析に入る前に、まず次の点だけを報告してください。
+
+・このデータの対象期間（開始日と終了日）
+・総件数（母数）
+・項目ごとの欠け（空欄や「データなし」）の有無と件数
+・期間の途中で形式が変わっている箇所があれば、その箇所
+
+報告は箇条書きで、数字はデータに書かれているものだけを使ってください。読み取れない項目は「読み取れない」と書いてください。分析や感想はまだ書かないでください。
+
+</pre>
+<button class="copy-btn" type="button">コピーする</button>
+</div>
+<p class="why"><b>使いどころ：</b>どんな分析の前にも使える下準備用のプロンプトです。「的中率25%」という数字も、母数が79件なのか7,900件なのかで意味が変わります。期間と母数を先に確定させてから分析に入ると、後の答えの信頼度が変わります。</p>
+</div>
+
+<div class="panel">
+<h3><span class="no">05</span>コース別勝率を全国平均と比較させる</h3>
+<div class="prompt-box">
+<pre>以下は、あるボートレース場のコース別勝率と、全国平均のデータです。
+
+・コースごとに、対象場の勝率 − 全国平均の勝率（ポイント差）を計算して表にしてください。
+・ポイント差がプラスのコースとマイナスのコースを分けて、それぞれ一文で特徴を書いてください。
+・特徴の文章では、データにある数字だけを根拠にしてください。「風の影響」など、データに無い要因は書かないでください。
+・対象レース数（母数）も表の末尾に明記してください。
+
+</pre>
+<button class="copy-btn" type="button">コピーする</button>
+</div>
+<p class="why"><b>使いどころ：</b>場別ページのコース別成績表を貼って使う想定です。場の特徴は「全国と比べてどうか」で見ると輪郭が出ます。要因の推測を禁止しておくのが、このプロンプトの肝です。</p>
+</div>
+
+<div class="panel">
+<h3><span class="no">06</span>自信度ごとに成績を分けて集計させる</h3>
+<div class="prompt-box">
+<pre>以下は、自信度（高・中・低）のラベル付きの予想と結果の記録です。
+
+・自信度ごとに、件数、三連単の的中率、本命（軸）の1着率を集計して表にしてください。
+・全体の集計も併記してください。
+・自信度「高」の件数が全体の何%かも示してください。
+・的中率の計算方法は「的中件数 ÷ その区分の全件数」です。記録に結果が無いものは件数から除外し、除外した件数を書いてください。
+・区分同士の優劣について、件数が少ない区分は「件数が少なく断定できない」と注記してください。
+
+</pre>
+<button class="copy-btn" type="button">コピーする</button>
+</div>
+<p class="why"><b>使いどころ：</b>「自信度『高』は本当に当たっているのか」を検証したいとき。ラベルと実際の成績のズレを見るのは、当サイトでも毎日の検証でやっている確認です。</p>
+</div>
+
+<div class="panel">
+<h3><span class="no">07</span>配当の分布から「荒れ具合」を判定させる</h3>
+<div class="prompt-box">
+<pre>以下は、三連単の配当データです。次の指標を計算してください。
+
+・平均配当と中央値
+・配当1万円以上の割合（%）
+・1番人気の組み合わせで決まったレースの割合（データに人気の記録がある場合のみ。無ければ「データにない」と書いてください）
+
+そのうえで、平均と中央値の差が大きいかどうかを述べ、その理由として考えられる配当の偏りを、数字を根拠に説明してください。特定のレースの内容や選手については、データに無い限り触れないでください。
+
+</pre>
+<button class="copy-btn" type="button">コピーする</button>
+</div>
+<p class="why"><b>使いどころ：</b>場や時期ごとの「荒れ度」を数字で比べたいとき。平均配当は少数の高額配当に引っ張られるため、中央値とセットで見させる指定にしています。</p>
+</div>
+
+<div class="panel">
+<h3><span class="no">08</span>外したレースの「外し方」を分類させる</h3>
+<div class="prompt-box">
+<pre>以下は、予想が外れたレースの記録（予想の組み合わせと実際の着順）です。
+
+・外れた原因を次の3分類で数えてください。
+　1着外し：予想の軸（本命）が1着でなかった
+　2着外し：1着は合っていたが2着が予想に入っていなかった
+　3着外し：1着・2着は合っていたが3着が予想に入っていなかった
+・分類できないものは「その他」として件数だけ示してください。
+・各分類の件数と割合を表にし、最も多い分類について、記録にある範囲で傾向を一文で書いてください。
+・記録に無い情報（展開や選手の状態など）から原因を推測しないでください。
+
+</pre>
+<button class="copy-btn" type="button">コピーする</button>
+</div>
+<p class="why"><b>使いどころ：</b>負け方の内訳を見ると、次に直す場所が見えてきます。「1着外しが多い」なら軸の選び方、「3着外しが多い」なら紐の広げ方が論点、という具合です。</p>
+</div>
+
+<div class="panel">
+<h3><span class="no">09</span>記事の下書きの数字を元データと照合させる</h3>
+<div class="prompt-box">
+<pre>以下に、元データと、それをもとに書いた記事の下書きがあります。下書きに出てくる数字を、元データと1つずつ照合してください。
+
+・下書き中の数字をすべて抜き出し、元データの対応する値と並べてください。
+・元データと一致しない数字、元データに存在しない数字があれば、箇条書きで指摘してください。
+・下書きの文章そのものの良し悪しや、表現の修正案は書かないでください。数字の照合だけを行ってください。
+・元データの範囲外の話題（他サイトの数字など）については「照合できない」と書いてください。
+
+
+</pre>
+<button class="copy-btn" type="button">コピーする</button>
+</div>
+<p class="why"><b>使いどころ：</b>数字を扱う記事を公開する前の最終チェックです。当サイトでも、公開前に数字の照合を通すようにしています。「数字の照合だけ」と範囲を区切ると、余計な書き換え案が混ざりません。</p>
+</div>
+
+<div class="panel">
+<h3><span class="no">10</span>集計結果を「表＋一文要約」に整形させる</h3>
+<div class="prompt-box">
+<pre>以下の集計結果を、読み手向けに整形してください。
+
+・主な指標を表にまとめてください（項目名、値、対象期間、件数）。
+・表の下に、最も大きな特徴を一文で書いてください。その一文には、根拠となる数字を必ず1つ以上含めてください。
+・元の集計結果に無い数字や評価（「優秀」「驚異的」など）は追加しないでください。
+・割合の数字は、元の値が小数第1位までなら、その桁に揃えてください（勝手に四捨五入して桁を変えないでください）。
+
+</pre>
+<button class="copy-btn" type="button">コピーする</button>
+</div>
+<p class="why"><b>使いどころ：</b>分析の最後、結果を記事やメモに残す段階で使います。AIは要約のときに形容詞で話を盛りがちなので、「評価語を足さない」「桁を変えない」と明記しています。</p>
+</div>
+</section>
+
+<section>
+<h2>公開データへのリンク</h2>
+<div class="relgrid">
+<div class="relcard"><a href="venues-boat.html">競艇場データ（全24場一覧）</a><p>場ごとのコース別勝率・決まり手・配当の統計。プロンプト01・05・07の素材に。</p></div>
+<div class="relcard"><a href="boat-venue-omura.html">ボートレース大村の特徴とデータ</a><p>1コース勝率61.3%・三連単平均配当6,700円。場別ページの例。</p></div>
+<div class="relcard"><a href="boat.html">競艇トップ（予想・検証）</a><p>毎日の予想と検証結果。プロンプト02・06・08の素材に。</p></div>
+<div class="relcard"><a href="keirin.html">競輪トップ（予想・検証）</a><p>競輪の毎日の予想と検証結果はこちら。</p></div>
+<div class="relcard"><a href="llms.txt">公開データの案内（llms.txt）</a><p>公開しているページ・データの一覧と、検証方法の説明（機械可読形式）。</p></div>
+<div class="relcard"><a href="/portal/">AI研究部ポータル</a><p>全コンテンツの入口。最新の特集や更新情報はこちらから。</p></div>
+</div>
+</section>
+
+<section>
+<h2>免責・ご利用にあたって</h2>
+<div class="panel">
+<p class="note-small">AIの回答は、与えたデータの読み取りや計算を間違えることがあります。特に割合の計算や件数の数え上げは誤りが出やすい部分です。大事な数字は、必ず元のデータと自分で照合してから使ってください。このページのプロンプトは、公開データの分析方法の一例を示すもので、分析結果の正確性や、特定の効果を保証するものではありません。また、当サイトは予想の販売や買い推奨を行っておらず、このページも購入を勧めるものではありません。データの集計条件や出典は各ページに記載しています。</p>
+</div>
+</section>
+
+<section>
+<h2>もっと詳しく：有料noteマガジン</h2>
+<div class="panel">
+<p>AI同士に役割分担させて検証・制作を回す方法や、AIの出力の照合手順など、実務寄りのノウハウは有料noteマガジン「AI連携ノウハウ実践集」にまとめています。興味のある方はこちらをご覧ください。</p>
+<p style="margin-top:10px"><a href="https://note.com/calm_dbai/m/m4b509daf4246" target="_blank" rel="noopener">AI連携ノウハウ実践集（note）→</a></p>
+</div>
+</section>
+
+<footer>
+<p>AI研究部 予想検証ラボ</p>
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('.prompt-box').forEach(function(box){
+var btn = box.querySelector('.copy-btn');
+var pre = box.querySelector('pre');
+if(!btn ||!pre) return;
+btn.addEventListener('click', function(){
+var text = pre.textContent;
+function done(){
+btn.textContent = 'コピーしました';
+setTimeout(function(){ btn.textContent = 'コピーする';}, 2000);
+}
+if(navigator.clipboard && navigator.clipboard.writeText){
+navigator.clipboard.writeText(text).then(done).catch(function(){ fallback();});
+} else { fallback();}
+function fallback(){
+var ta = document.createElement('textarea');
+ta.value = text;
+document.body.appendChild(ta);
+ta.select();
+try { document.execCommand('copy'); done();} catch(e){}
+document.body.removeChild(ta);
+}
+});
+});
+</script>
+</body>
+</html>

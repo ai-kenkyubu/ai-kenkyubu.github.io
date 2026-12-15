@@ -1,71 +1,97 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://ai-kenkyubu.github.io/</loc><priority>1.0</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/riders.html</loc><priority>0.8</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/boat-riders.html</loc><priority>0.8</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/live.html</loc><priority>0.8</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/horses.html</loc><priority>0.8</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/venues.html</loc><priority>0.8</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/keirin.html</loc><priority>0.8</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/boat.html</loc><priority>0.8</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/gp2026.html</loc><priority>0.8</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/venues-keirin.html</loc><priority>0.8</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/venues-boat.html</loc><priority>0.8</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261121.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261122.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261123.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261124.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261125.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261126.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261127.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261128.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261129.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261130.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261201.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261202.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261203.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261204.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261205.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261206.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261207.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261208.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261209.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261210.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-boatrace-20261211.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261107.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261108.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261109.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261110.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261111.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261112.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261113.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261114.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261115.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261116.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261117.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261118.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261119.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261120.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261121.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261122.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261123.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261124.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261125.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261126.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261127.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261128.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261129.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261130.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261201.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261202.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261203.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261204.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261205.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261206.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261207.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261208.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261209.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261210.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261211.html</loc><priority>0.5</priority></url>
-<url><loc>https://ai-kenkyubu.github.io/day-keirin-20261212.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/</loc><priority>1.0</priority></url>
+<url><loc>https://ai-kenkyubu.com/riders.html</loc><priority>0.8</priority></url>
+<url><loc>https://ai-kenkyubu.com/boat-riders.html</loc><priority>0.8</priority></url>
+<url><loc>https://ai-kenkyubu.com/live.html</loc><priority>0.8</priority></url>
+<url><loc>https://ai-kenkyubu.com/horses.html</loc><priority>0.8</priority></url>
+<url><loc>https://ai-kenkyubu.com/venues.html</loc><priority>0.8</priority></url>
+<url><loc>https://ai-kenkyubu.com/keirin.html</loc><priority>0.8</priority></url>
+<url><loc>https://ai-kenkyubu.com/boat.html</loc><priority>0.8</priority></url>
+<url><loc>https://ai-kenkyubu.com/gp2026.html</loc><priority>0.8</priority></url>
+<url><loc>https://ai-kenkyubu.com/boat-gp2026.html</loc><priority>0.8</priority></url>
+<url><loc>https://ai-kenkyubu.com/arima2026.html</loc><priority>0.8</priority></url>
+<url><loc>https://ai-kenkyubu.com/venues-keirin.html</loc><priority>0.8</priority></url>
+<url><loc>https://ai-kenkyubu.com/venues-boat.html</loc><priority>0.8</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261121.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261122.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261123.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261124.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261125.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261126.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261127.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261128.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261129.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261130.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261201.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261202.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261203.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261204.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261205.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261206.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261207.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261208.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261209.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261210.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261211.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261212.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-boatrace-20261213.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261107.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261108.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261109.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261110.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261111.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261112.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261113.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261114.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261115.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261116.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261117.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261118.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261119.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261120.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261121.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261122.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261123.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261124.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261125.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261126.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261127.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261128.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261129.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261130.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261201.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261202.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261203.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261204.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261205.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261206.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261207.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261208.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261209.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261210.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261211.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261212.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261213.html</loc><priority>0.5</priority></url>
+<url><loc>https://ai-kenkyubu.com/day-keirin-20261214.html</loc><priority>0.5</priority></url>
+  <url>
+    <loc>https://ai-kenkyubu.com/boat-venue-omura.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ai-kenkyubu.com/boat-venue-toda.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ai-kenkyubu.com/boat-venue-edogawa.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ai-kenkyubu.com/data.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ai-kenkyubu.com/ai-prompts.html</loc>
+    <priority>0.6</priority>
+  </url>
 </urlset>

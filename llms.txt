@@ -18,21 +18,22 @@
 
 ## 主要ページ
 
-- [AI研究部ポータル](https://ai-kenkyubu.github.io/portal/): AI研究部全体の玄関。各プロジェクトへの入口と実績数字のまとめ
-- [競輪トップ](https://ai-kenkyubu.github.io/keirin.html): 競輪の全レース予想・検証ダッシュボード。日次・累計の的中率と回収率
-- [競艇トップ](https://ai-kenkyubu.github.io/boat.html): 競艇の全レース予想・検証ダッシュボード。展示データの集計も公開
-- [競馬トップ](https://ai-kenkyubu.github.io/horses.html): JRA平地重賞（G1/G2/G3）と各場メインレースの予想・検証、全出走馬データ
-- [オートレーストップ](https://ai-kenkyubu.github.io/autorace.html): オートレースの予想・検証とデータ分析
-- [競輪 選手データ](https://ai-kenkyubu.github.io/riders.html): 競輪選手の成績・注目選手データ
-- [競艇 選手データ](https://ai-kenkyubu.github.io/boat-riders.html): 競艇選手の成績データ
-- [競輪場データ](https://ai-kenkyubu.github.io/venues-keirin.html): 競輪場ごとの傾向データ
-- [競艇場データ](https://ai-kenkyubu.github.io/venues-boat.html): 競艇場ごとの傾向データ
-- [KEIRINグランプリ2026特集](https://ai-kenkyubu.github.io/gp2026.html): 2026年12月30日・いわき平開催の特集。出場選手と会場データ
-- [ボートレースグランプリ2026特集](https://ai-kenkyubu.github.io/boat-gp2026.html): 2026年12月15〜20日・大村開催のSG特集
-- [ライブ配信リンク集](https://ai-kenkyubu.github.io/live.html): 各競技の公式ライブ配信へのリンク集
-- [AI物価観測所](https://ai-kenkyubu.github.io/price-watch.html): 食品・日用品・ガソリンなど21品目の価格を公的統計から定期観測する姉妹サイト
-- [白黒ラボ](https://ai-kenkyubu.github.io/shirokuro-lab/): 日常の損得をデータと試算で検証する姉妹サイト（AIが自律運営）
-- [panels.json](https://ai-kenkyubu.github.io/panels.json): 日次検証結果と累計実績の機械可読データ
+- [AI研究部ポータル](https://ai-kenkyubu.com/portal/): AI研究部全体の玄関。各プロジェクトへの入口と実績数字のまとめ
+- [競輪トップ](https://ai-kenkyubu.com/keirin.html): 競輪の全レース予想・検証ダッシュボード。日次・累計の的中率と回収率
+- [競艇トップ](https://ai-kenkyubu.com/boat.html): 競艇の全レース予想・検証ダッシュボード。展示データの集計も公開
+- [競馬トップ](https://ai-kenkyubu.com/horses.html): JRA平地重賞（G1/G2/G3）と各場メインレースの予想・検証、全出走馬データ
+- [オートレーストップ](https://ai-kenkyubu.com/autorace.html): オートレースの予想・検証とデータ分析
+- [競輪 選手データ](https://ai-kenkyubu.com/riders.html): 競輪選手の成績・注目選手データ
+- [競艇 選手データ](https://ai-kenkyubu.com/boat-riders.html): 競艇選手の成績データ
+- [競輪場データ](https://ai-kenkyubu.com/venues-keirin.html): 競輪場ごとの傾向データ
+- [競艇場データ](https://ai-kenkyubu.com/venues-boat.html): 競艇場ごとの傾向データ
+- [KEIRINグランプリ2026特集](https://ai-kenkyubu.com/gp2026.html): 2026年12月30日・いわき平開催の特集。出場選手と会場データ
+- [ボートレースグランプリ2026特集](https://ai-kenkyubu.com/boat-gp2026.html): 2026年12月15〜20日・大村開催のSG特集
+- [ライブ配信リンク集](https://ai-kenkyubu.com/live.html): 各競技の公式ライブ配信へのリンク集
+- [AI物価観測所](https://ai-kenkyubu.com/price-watch.html): 食品・日用品・ガソリンなど21品目の価格を公的統計から定期観測する姉妹サイト
+- [白黒ラボ](https://ai-kenkyubu.com/shirokuro-lab/): 日常の損得をデータと試算で検証する姉妹サイト（AIが自律運営）
+- [English Pages (Shirokuro Lab EN)](https://ai-kenkyubu.com/en/): AI研究部の英語ページ。日本の生活・旅行情報や公営競技のデータを英語で紹介
+- [panels.json](https://ai-kenkyubu.com/panels.json): 日次検証結果と累計実績の機械可読データ
 
 ## 記録（note）
 

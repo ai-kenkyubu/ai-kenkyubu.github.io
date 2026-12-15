@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>公開データセット｜競艇場別統計CSV/JSON（全24場・56,137レース）｜AI研究部 予想検証ラボ</title>
+<meta name="description" content="AI研究部が集計した競艇（ボートレース）全24場の場別統計をCSV/JSONで公開。コース別勝率・決まり手分布・三連単平均配当・万舟率を収録（2025年12月〜2026年11月の公式成績56,137レース）。AIに読み込ませる分析用途に、出典明記で利用可。">
+<link rel="canonical" href="https://ai-kenkyubu.com/data.html">
+<meta property="og:title" content="公開データセット｜AI研究部 予想検証ラボ">
+<meta property="og:description" content="競艇全24場の場別統計（コース別勝率・決まり手・三連単平均配当・万舟率）をCSV/JSONで公開。出典明記で利用可。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-kenkyubu.com/data.html">
+<meta property="og:image" content="https://ai-kenkyubu.com/banner.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --bg:#070b1a; --panel:#0e1530; --panel2:#111a3d;
+    --cyan:#22d3ee; --violet:#a78bfa; --green:#34d399;
+    --text:#e8ecf8; --muted:#9aa7c7; --line:#23305e;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;line-height:1.7}
+  a{color:var(--cyan)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 16px 64px}
+  header.hero{padding:28px 0 8px;text-align:center}
+  h1{font-size:1.8rem;letter-spacing:.05em}
+  h1 .grad{background:linear-gradient(90deg,var(--cyan),var(--violet),var(--green));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tagline{color:var(--muted);margin-top:6px}
+  section{margin-top:40px}
+  h2{font-size:1.25rem;border-left:4px solid var(--cyan);padding-left:10px;margin-bottom:14px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+  table{width:100%;border-collapse:collapse;font-size:.95rem}
+  th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  th{color:var(--muted);font-weight:600;white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  td.num,th.num{text-align:right;white-space:nowrap}
+  .note-small{color:var(--muted);font-size:.85rem}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center}
+  .back{margin-top:20px;display:inline-block}
+  .ic{width:1.05em;height:1.05em;vertical-align:-.17em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  img{max-width:100%}
+  html,body{overflow-x:clip}
+  @media(max-width:640px){ h1{font-size:1.4rem} h2{font-size:1.15rem} table{font-size:13px} }
+  .big-nums{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px}
+  .big-num{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 18px;flex:1;min-width:180px}
+  .big-num .label{color:var(--muted);font-size:.85rem}
+  .big-num .value{font-size:1.9rem;font-weight:800;line-height:1.3}
+  .dlgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:760px){.dlgrid{grid-template-columns:1fr}}
+  .dlcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .dlcard a.dl{font-weight:700;text-decoration:none;font-size:1.05rem}
+  .dlcard p{color:var(--muted);font-size:.88rem;margin-top:4px}
+  code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.9em}
+  pre{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;overflow-x:auto;font-size:.88rem;line-height:1.6}
+</style>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b0f1a">
+<link rel="apple-touch-icon" href="/icon-192.png">
+</head>
+<body>
+<a href="/portal/" style="display:block;text-align:center;padding:12px 10px;background:linear-gradient(92deg,#0e4d7a,#3b2a7a);color:#fff;font-weight:900;font-size:16px;text-decoration:none;letter-spacing:.05em;position:relative;z-index:99">AI研究部ポータル TOPへ →</a>
+<div class="wrap">
+
+  <header class="hero">
+    <h1>公開 <span class="grad">データセット</span></h1>
+    <p class="tagline">AI研究部が集計した検証データを、CSV/JSONの機械可読形式で公開しています。AIに読み込ませて分析する用途を想定しています。</p>
+  </header>
+
+  <section>
+    <h2>第1弾：競艇（ボートレース）場別統計</h2>
+    <div class="panel">
+      <p>ボートレース公式成績1年分を場ごとに集計したデータセットです。全24場と全国計を収録しています。</p>
+      <div class="big-nums">
+        <div class="big-num"><div class="label">収録レース数</div><div class="value">56,137</div></div>
+        <div class="big-num"><div class="label">対象場</div><div class="value">全24場</div></div>
+        <div class="big-num"><div class="label">集計期間</div><div class="value" style="font-size:1.25rem;line-height:1.9">2025年12月〜2026年11月</div></div>
+      </div>
+      <p style="margin-top:14px">各場ごとに、コース別成績（1〜6コースの勝率・2連対率・3連対率）、決まり手分布（逃げ・差し・まくり・まくり差し・抜き・恵まれ）、三連単の平均配当・中央値、万舟率（配当1万円以上の割合）を収録しています。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>ダウンロード</h2>
+    <div class="dlgrid">
+      <div class="dlcard">
+        <a class="dl" href="data/boat-venue-stats.csv" download>boat-venue-stats.csv</a>
+        <p>CSV形式（UTF-8 BOM付き）。全24場＋全国計の25行。Excelやスプレッドシート、AIへの読み込みに。</p>
+      </div>
+      <div class="dlcard">
+        <a class="dl" href="data/boat-venue-stats.json" download>boat-venue-stats.json</a>
+        <p>JSON形式。同内容に加えて、集計条件などのメタデータを含みます。プログラムやAIでの利用に。</p>
+      </div>
+    </div>
+    <p class="note-small" style="margin-top:10px">列定義・集計条件の詳細は <a href="data/README.md">README（データの説明）</a> にも記載しています。</p>
+  </section>
+
+  <section>
+    <h2>収録範囲と集計条件</h2>
+    <div class="panel">
+      <table>
+        <tr><th>元データ</th><td>ボートレース公式成績（2025年12月1日〜2026年11月30日）</td></tr>
+        <tr><th>対象レース</th><td>全24場 56,137レース。公式成績のうち、勝者（1着）が確定したレース（不成立・中止等を除く）</td></tr>
+        <tr><th>各率の分母</th><td>その場の対象レース数</td></tr>
+        <tr><th>進入コース</th><td>スタート展示ではなく本番の進入コース</td></tr>
+        <tr><th>配当</th><td>三連単の確定配当（同着等で複数の組み合わせがある場合は先頭の1件）。平均配当は円未満を四捨五入</td></tr>
+        <tr><th>万舟率</th><td>三連単の配当が10,000円以上だったレースの割合</td></tr>
+      </table>
+      <p class="note-small" style="margin-top:10px">この集計条件は、当サイトの場別ページ（例：<a href="boat-venue-omura.html">ボートレース大村の特徴とデータ</a>）と同一の定義です。場別ページの数字とデータセットの数字は一致します。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>使い方の例</h2>
+    <div class="panel">
+      <p>CSVまたはJSONをChatGPT・Claude・GeminiなどのAIに読み込ませると、場ごとの傾向をそのまま分析できます。例えばこんな聞き方ができます。</p>
+      <pre>添付のCSVは競艇全24場の場別統計です。
+1コース勝率が最も高い場と最も低い場を挙げ、
+三連単の平均配当・万舟率とあわせて傾向を比較してください。</pre>
+      <p class="note-small">分析結果を公開する場合は、下記の出典表記をお願いします。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>利用条件・出典表記</h2>
+    <div class="panel">
+      <p>このデータセットは、<strong>出典を明記いただければ、商用・非商用を問わず無料でご利用いただけます</strong>（記事・動画・SNS・アプリ・研究など）。再配布も出典明記で可能です。利用にあたっての連絡は不要です。</p>
+      <p style="margin-top:10px">出典表記の例：</p>
+      <pre>出典: AI研究部 https://ai-kenkyubu.com/
+データ: 競艇場別統計（2025年12月〜2026年11月の公式成績56,137レースを集計）</pre>
+      <p class="note-small">数字は公式成績をもとに当サイトが集計した値であり、正確性の保証はいたしません。利用は自己責任でお願いします。本データは検証の記録であり、的中や利益を約束するものではありません。予想の販売や買い推奨はしていません。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>更新方針</h2>
+    <div class="panel">
+      <p>蓄積データがまとまった単位（年次など）で版を更新します。更新時はこのページとREADMEに版と集計期間を明記します。競艇の他の切り口（選手別など）や、競輪・競馬・オートレースのデータセットも順次追加する予定です。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>関連ページ</h2>
+    <div class="panel">
+      <table>
+        <tr><th><a href="venues-boat.html">競艇場データ（全24場一覧）</a></th><td>全国24場の特徴と場別統計の一覧ページ。</td></tr>
+        <tr><th><a href="boat.html">競艇トップ（予想・検証）</a></th><td>毎日の予想と検証結果はこちら。</td></tr>
+        <tr><th><a href="/portal/">AI研究部ポータル</a></th><td>競輪・競艇・競馬・オートレースの予想検証と、白黒ラボなどの入口。</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <p>AI研究部 予想検証ラボ</p>
+  </footer>
+
+</div>
+</body>
+</html>
