@@ -274,7 +274,18 @@ nav.quick a{padding:10px 4px;font-size:.84rem}
 </div>
 </section>
 
-<!-- admax --><script src="https://adm.shinobi.jp/s/670eaa3225f85a620ca7d9c744f0ad3e"></script><!-- admax -->
+<div id="admaxSlot" style="text-align:center"><!-- admax --><script src="https://adm.shinobi.jp/s/670eaa3225f85a620ca7d9c744f0ad3e"></script><!-- admax --></div>
+<script>
+// 広告が配信されなかった場合は、300x250の空白枠が残らないよう枠ごと畳む
+window.addEventListener('load', function(){
+  setTimeout(function(){
+    var slot = document.getElementById('admaxSlot');
+    if(!slot) return;
+    var ad = slot.querySelector('[id^="admax-banner"]');
+    if(ad && ad.childElementCount === 0) slot.style.display = 'none';
+  }, 3000);
+});
+</script>
 
 <footer>
 AI研究部｜AI予想の全レース検証データを毎日公開しています<br>

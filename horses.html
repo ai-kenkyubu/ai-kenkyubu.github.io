@@ -83,6 +83,13 @@ table{font-size:13px}
 .link-card .d{color:var(--muted);font-size:.88rem;margin-top:6px}
 .link-card .arrow{color:var(--cyan);font-weight:700}
 @media(max-width:640px){.links{grid-template-columns:1fr}}
+/* 注目馬テーブル（641px以上）: 自動レイアウトだと馬名列が最小幅まで潰れるため列幅を固定する */
+@media (min-width:641px){
+table.stack{table-layout:fixed}
+table.stack td:first-child{width:27%}
+table.stack td:nth-child(2){width:33%}
+table.stack td:nth-child(3){width:40%}
+}
 </style>
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#0b0f1a">
@@ -259,7 +266,18 @@ table{font-size:13px}
 </div>
 </section>
 
-<!-- admax --><script src="https://adm.shinobi.jp/s/670eaa3225f85a620ca7d9c744f0ad3e"></script><!-- admax -->
+<div id="admaxSlot" style="text-align:center"><!-- admax --><script src="https://adm.shinobi.jp/s/670eaa3225f85a620ca7d9c744f0ad3e"></script><!-- admax --></div>
+<script>
+// 広告が配信されなかった場合は、300x250の空白枠が残らないよう枠ごと畳む
+window.addEventListener('load', function(){
+  setTimeout(function(){
+    var slot = document.getElementById('admaxSlot');
+    if(!slot) return;
+    var ad = slot.querySelector('[id^="admax-banner"]');
+    if(ad && ad.childElementCount === 0) slot.style.display = 'none';
+  }, 3000);
+});
+</script>
 
 <footer>
 AI研究部｜AI予想の全レース検証データを毎日公開しています<br>
