@@ -14,21 +14,26 @@
 <meta name="twitter:card" content="summary_large_image">
 <style>
   :root{
-    --bg:#070b1a; --panel:#0e1530; --panel2:#111a3d;
-    --cyan:#22d3ee; --violet:#a78bfa; --green:#34d399;
-    --text:#e8ecf8; --muted:#9aa7c7; --line:#23305e;
+    --bg:#f4edda; --panel:#fffaf0; --panel2:#f7ecd2;
+    --cyan:#b03a2e; --violet:#8c5a2b; --green:#a67c1a;
+    --shu:#c0392b; --ai:#2e4a62;
+    --text:#2b2620; --muted:#6f6455; --line:#d8c9a3;
   }
   *{margin:0;padding:0;box-sizing:border-box}
-  body{background:var(--bg);color:var(--text);font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;line-height:1.7}
-  a{color:var(--cyan)}
+  body{background:radial-gradient(800px 420px at 15% -60px,rgba(192,57,43,.08),transparent 60%),radial-gradient(800px 420px at 85% -60px,rgba(166,124,26,.12),transparent 60%),repeating-linear-gradient(0deg,rgba(120,90,40,.03) 0 2px,transparent 2px 5px),var(--bg);color:var(--text);font-family:"Hiragino Mincho ProN","YuMincho","Yu Mincho","Noto Serif JP",serif;line-height:1.85}
+  a{color:var(--shu)}
   .wrap{max-width:960px;margin:0 auto;padding:0 16px 64px}
-  header.hero{padding:28px 0 8px;text-align:center}
-  h1{font-size:1.8rem;letter-spacing:.05em}
-  h1 .grad{background:linear-gradient(90deg,var(--cyan),var(--violet),var(--green));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .tagline{color:var(--muted);margin-top:6px}
+  header.hero{padding:28px 0 8px;text-align:center;position:relative}
+  h1{font-size:1.9rem;letter-spacing:.14em;font-weight:800}
+  h1 .grad{background:linear-gradient(90deg,#2b2620,#b03a2e,#a67c1a);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tagline{color:var(--muted);margin-top:6px;letter-spacing:.08em}
+  .tate{position:absolute;top:2px;right:0;writing-mode:vertical-rl;-webkit-writing-mode:vertical-rl;font-size:.82rem;letter-spacing:.35em;color:var(--shu);border-right:1px solid var(--line);padding-right:8px}
+  @media(max-width:640px){.tate{display:none}}
+  .marmot-face{margin:18px auto 0;text-align:center}
+  .marmot-face img{width:120px;height:120px;object-fit:cover;border-radius:14px;border:2px solid var(--shu);box-shadow:0 4px 14px rgba(90,50,20,.25)}
   section{margin-top:40px}
-  h2{font-size:1.25rem;border-left:4px solid var(--cyan);padding-left:10px;margin-bottom:14px}
-  .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+  h2{font-size:1.25rem;border-left:4px solid var(--shu);padding-left:10px;margin-bottom:14px;letter-spacing:.06em}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:20px;box-shadow:0 1px 4px rgba(90,60,20,.08)}
   .note-small{color:var(--muted);font-size:.85rem}
   footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center}
   footer nav{margin-top:8px}
@@ -36,32 +41,32 @@
   .ic{width:1.05em;height:1.05em;vertical-align:-.17em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
   img{max-width:100%}
   html,body{overflow-x:clip}
-  @media(max-width:640px){ h1{font-size:1.4rem} h2{font-size:1.15rem} }
+  @media(max-width:640px){ h1{font-size:1.45rem} h2{font-size:1.15rem} }
   .crumb{margin-top:14px;color:var(--muted);font-size:.85rem}
   .faq-item{margin-top:16px}
   .faq-item:first-of-type{margin-top:0}
   .faq-q{font-weight:700}
-  .faq-q::before{content:"Q. ";color:var(--cyan)}
+  .faq-q::before{content:"Q. ";color:var(--shu)}
   .faq-a{margin-top:4px}
   .faq-a::before{content:"A. ";color:var(--green);font-weight:700}
   .ep-list{display:flex;flex-direction:column;gap:14px}
-  .ep-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .ep-card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px 20px;box-shadow:0 1px 4px rgba(90,60,20,.08)}
   .ep-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-  .ep-num{flex:none;font-weight:800;font-size:.85rem;color:var(--bg);background:linear-gradient(90deg,var(--cyan),var(--green));border-radius:999px;padding:2px 12px}
+  .ep-num{flex:none;font-weight:800;font-size:.85rem;color:#fffaf0;background:linear-gradient(90deg,var(--shu),#a67c1a);border-radius:999px;padding:2px 12px}
   .ep-num.soon{background:var(--panel2);color:var(--muted);border:1px solid var(--line)}
   .ep-title{font-size:1.12rem;font-weight:700}
   .ep-desc{color:var(--muted);font-size:.92rem;margin-top:6px}
   .ep-links{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap}
   .ep-links a{display:inline-block;padding:7px 16px;border:1px solid var(--line);border-radius:999px;background:var(--panel2);color:var(--text);text-decoration:none;font-size:.9rem;font-weight:600}
-  .ep-links a:hover{border-color:var(--cyan)}
+  .ep-links a:hover{border-color:var(--shu)}
   .relgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   @media(max-width:760px){.relgrid{grid-template-columns:1fr}}
-  .relcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .relcard{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 18px;box-shadow:0 1px 4px rgba(90,60,20,.08)}
   .relcard a{font-weight:700;text-decoration:none}
   .relcard p{color:var(--muted);font-size:.88rem;margin-top:4px}
 </style>
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#0b0f1a">
+<meta name="theme-color" content="#f4edda">
 <link rel="apple-touch-icon" href="/icon-192.png">
 <script type="application/ld+json">
 {
@@ -113,14 +118,16 @@
 </script>
 </head>
 <body>
-<a href="/portal/" style="display:block;text-align:center;padding:12px 10px;background:linear-gradient(92deg,#0e4d7a,#3b2a7a);color:#fff;font-weight:900;font-size:16px;text-decoration:none;letter-spacing:.05em;position:relative;z-index:99">AI研究部ポータル TOPへ →</a>
+<a href="/portal/" style="display:block;text-align:center;padding:12px 10px;background:linear-gradient(92deg,#8c2f22,#6b4a2a);color:#fff;font-weight:900;font-size:16px;text-decoration:none;letter-spacing:.05em;position:relative;z-index:99">AI研究部ポータル TOPへ →</a>
 <div class="wrap">
 
   <p class="crumb"><a href="/portal/">AI研究部ポータル</a> ＞ 記録で読み直す</p>
 
   <header class="hero">
+    <div class="tate">当時の記録でもう一度読む</div>
     <h1><span class="grad">記録で読み直す</span></h1>
     <p class="tagline">昔話を、当時の記録でもう一度読む。</p>
+    <div class="marmot-face"><img src="placard-marmot.webp" alt="おっさんマーモット"></div>
   </header>
 
   <section>

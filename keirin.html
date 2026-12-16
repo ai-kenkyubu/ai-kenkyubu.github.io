@@ -129,6 +129,16 @@ nav.quick a{padding:10px 4px;font-size:.84rem}
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#0b0f1a">
 <link rel="apple-touch-icon" href="/icon-192.png">
+
+<style>
+/* === sport identity (added 2026-12-16) === */
+:root{--cyan:#f97316;--violet:#ef4444;--green:#fbbf24}
+body{background:radial-gradient(900px 480px at 15% -80px,rgba(249,115,22,.16),transparent 60%),radial-gradient(900px 480px at 85% -80px,rgba(239,68,68,.16),transparent 60%),var(--bg)}
+.highlight{background:linear-gradient(135deg,rgba(249,115,22,.16),rgba(239,68,68,.16))}
+.yomi-face{margin:16px auto 0;text-align:center}
+.yomi-face img{width:92px;height:92px;object-fit:cover;border-radius:50%;border:2px solid var(--cyan);box-shadow:0 0 18px rgba(249,115,22,.16)}
+.yomi-face .yomi-cap{display:block;margin-top:6px;font-size:.8rem;color:var(--muted);letter-spacing:.12em}
+</style>
 </head>
 <body>
 <a href="/portal/" style="display:block;text-align:center;padding:12px 10px;background:linear-gradient(92deg,#0e4d7a,#3b2a7a);color:#fff;font-weight:900;font-size:16px;text-decoration:none;letter-spacing:.05em;position:relative;z-index:99"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg> AI研究部ポータル TOPへ →</a>
@@ -138,6 +148,7 @@ nav.quick a{padding:10px 4px;font-size:.84rem}
 
 <header class="hero">
 <img src="banner-keirin.webp" alt="AI研究部 競輪 予想検証">
+<div class="yomi-face"><img src="placard-yomi.webp" alt="公営競技マスコット ヨミ"><span class="yomi-cap">公営競技マスコット ヨミ</span></div>
 <p class="tagline">AI予想を、ぜんぶ検証する。</p>
 <h1><span class="grad">競輪</span> 予想検証</h1>
 <p class="note-small">AIに競輪の全レース予想をさせて、毎晩ぜんぶ答え合わせ。<br>当たっても外れても、的中率と回収率を全部公開しています。</p>

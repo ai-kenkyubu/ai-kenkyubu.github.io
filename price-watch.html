@@ -7,64 +7,64 @@
 <meta name="description" content="卵・牛乳・洗剤・ガソリンなど、一般家庭で使うモノの価格をAIが毎週記録し、値動きを観測するサイトです。">
 <style>
   :root{
-    --ink:#17304f; --sub:#63788f; --line:#e2edf7; --accent:#1d4ed8; --accent2:#0ea5e9;
+    --ink:#333333; --sub:#6f6f68; --line:#f3e3cd; --accent:#ea580c; --accent2:#f97316;
     --up:#e11d48; --upbg:#fff1f2; --down:#059669; --downbg:#ecfdf5; --flat:#64748b;
   }
   *{box-sizing:border-box; margin:0; padding:0;}
-  body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; background:linear-gradient(180deg,#f8fcff 0%,#eef5fc 480px,#edf3fa 100%); color:var(--ink); line-height:1.75; -webkit-font-smoothing:antialiased;}
-  ::selection{background:#bae6fd;}
-  .portal-bar{background:#10263f; padding:9px 16px;}
-  .portal-bar a{color:#bcd7f5; text-decoration:none; font-size:13px; letter-spacing:.08em;}
+  body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; background:linear-gradient(180deg,#fffaf3 0%,#fdf3e3 480px,#faf3e6 100%); color:var(--ink); line-height:1.75; -webkit-font-smoothing:antialiased;}
+  ::selection{background:#fed7aa;}
+  .portal-bar{background:#431407; padding:9px 16px;}
+  .portal-bar a{color:#fed7aa; text-decoration:none; font-size:13px; letter-spacing:.08em;}
   .portal-bar a:hover{color:#fff;}
-  header.hero{background:radial-gradient(120% 160% at 85% -10%, #7dd3fc 0%, rgba(125,211,252,0) 55%), linear-gradient(118deg,#1e40af,#2563eb 52%,#0ea5e9); color:#fff; padding:44px 20px 40px;}
+  header.hero{background:radial-gradient(120% 160% at 85% -10%, #fdba74 0%, rgba(125,211,252,0) 55%), linear-gradient(118deg,#9a3412,#ea580c 52%,#f97316); color:#fff; padding:44px 20px 40px;}
   .hero-in{max-width:960px; margin:0 auto; display:flex; flex-wrap:wrap; gap:28px; align-items:center;}
   .hero-title{flex:1 1 300px;}
-  .hero-title h1{font-size:36px; font-weight:800; letter-spacing:.05em; text-shadow:0 2px 14px rgba(2,32,71,.25);}
-  .hero-title p{margin-top:10px; font-size:14.5px; color:#e0f2fe; letter-spacing:.02em;}
-  .hero-index{flex:0 1 350px; background:rgba(255,255,255,.13); border:1px solid rgba(255,255,255,.38); border-radius:20px; padding:20px 24px; backdrop-filter:blur(8px); box-shadow:0 16px 36px rgba(2,32,71,.22), inset 0 1px 0 rgba(255,255,255,.35);}
-  .hero-index .lbl{font-size:12px; color:#dbeafe; letter-spacing:.14em; font-weight:700;}
+  .hero-title h1{font-size:36px; font-weight:800; letter-spacing:.05em; text-shadow:0 2px 14px rgba(67,20,7,.25);}
+  .hero-title p{margin-top:10px; font-size:14.5px; color:#ffedd5; letter-spacing:.02em;}
+  .hero-index{flex:0 1 350px; background:rgba(255,255,255,.13); border:1px solid rgba(255,255,255,.38); border-radius:20px; padding:20px 24px; backdrop-filter:blur(8px); box-shadow:0 16px 36px rgba(67,20,7,.22), inset 0 1px 0 rgba(255,255,255,.35);}
+  .hero-index .lbl{font-size:12px; color:#ffedd5; letter-spacing:.14em; font-weight:700;}
   .hero-index .big{font-size:68px; font-weight:800; line-height:1.08; font-variant-numeric:tabular-nums; letter-spacing:.01em;}
-  .hero-index .big small{font-size:15px; font-weight:400; color:#dbeafe;}
-  .hero-index .note{font-size:12px; color:#dbeafe;}
-  .hero-img{display:block; max-width:960px; width:calc(100% - 32px); margin:26px auto 0; border-radius:20px; border:1px solid rgba(255,255,255,.4); box-shadow:0 20px 44px rgba(2,32,71,.28);}
+  .hero-index .big small{font-size:15px; font-weight:400; color:#ffedd5;}
+  .hero-index .note{font-size:12px; color:#ffedd5;}
+  .hero-img{display:block; max-width:960px; width:calc(100% - 32px); margin:26px auto 0; border-radius:20px; border:1px solid rgba(255,255,255,.4); box-shadow:0 20px 44px rgba(67,20,7,.28);}
   .wrap{max-width:960px; margin:0 auto; padding:30px 16px 56px;}
   .tiles{display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:14px; margin-bottom:10px;}
-  .tile{background:#fff; border:1px solid var(--line); border-radius:18px; padding:18px; box-shadow:0 8px 24px rgba(23,58,110,.06), 0 1px 3px rgba(23,58,110,.04);}
+  .tile{background:#fff; border:1px solid var(--line); border-radius:18px; padding:18px; box-shadow:0 8px 24px rgba(124,45,18,.06), 0 1px 3px rgba(124,45,18,.04);}
   .tile .num{font-size:36px; font-weight:800; line-height:1.12; font-variant-numeric:tabular-nums; letter-spacing:.01em;}
   .tile .num small{font-size:14px; font-weight:400; color:var(--sub);}
   .tile .lbl{font-size:12px; color:var(--sub); margin-top:4px; letter-spacing:.05em;}
   .tile.up .num{color:var(--up);} .tile.down .num{color:var(--down);} .tile.accent .num{color:var(--accent);}
-  .panel{background:#fff; border:1px solid var(--line); border-radius:18px; padding:22px; margin-top:18px; box-shadow:0 8px 24px rgba(23,58,110,.06), 0 1px 3px rgba(23,58,110,.04);}
+  .panel{background:#fff; border:1px solid var(--line); border-radius:18px; padding:22px; margin-top:18px; box-shadow:0 8px 24px rgba(124,45,18,.06), 0 1px 3px rgba(124,45,18,.04);}
   .panel h3{font-size:15px; letter-spacing:.04em; margin-bottom:8px;}
   .panel .cap{font-size:12px; color:var(--sub);}
   h2{font-size:20px; font-weight:800; letter-spacing:.04em; border-left:5px solid var(--accent2); border-radius:3px; padding-left:12px; margin:40px 0 16px;}
   h2.has-img{display:flex; align-items:center; gap:12px;}
-  .cat-img{width:56px; height:56px; object-fit:cover; border-radius:14px; border:1px solid var(--line); box-shadow:0 4px 10px rgba(23,58,110,.10); flex:none;}
+  .cat-img{width:56px; height:56px; object-fit:cover; border-radius:14px; border:1px solid var(--line); box-shadow:0 4px 10px rgba(124,45,18,.10); flex:none;}
   .rank-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px;}
-  .rank{background:#fff; border:1px solid var(--line); border-radius:18px; padding:18px; box-shadow:0 8px 24px rgba(23,58,110,.06), 0 1px 3px rgba(23,58,110,.04);}
+  .rank{background:#fff; border:1px solid var(--line); border-radius:18px; padding:18px; box-shadow:0 8px 24px rgba(124,45,18,.06), 0 1px 3px rgba(124,45,18,.04);}
   .rank h3{font-size:15px; letter-spacing:.04em; margin-bottom:8px;}
   .rank ol{margin-left:20px; font-size:14px;}
   .rank .empty{font-size:14px; color:var(--sub);}
   .cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:14px;}
-  .card{background:#fff; border:1px solid var(--line); border-radius:18px; padding:18px; box-shadow:0 8px 24px rgba(23,58,110,.06), 0 1px 3px rgba(23,58,110,.04); transition:transform .25s, box-shadow .25s;}
-  .card:hover{transform:translateY(-3px); box-shadow:0 14px 30px rgba(23,58,110,.10), 0 2px 6px rgba(23,58,110,.05);}
+  .card{background:#fff; border:1px solid var(--line); border-radius:18px; padding:18px; box-shadow:0 8px 24px rgba(124,45,18,.06), 0 1px 3px rgba(124,45,18,.04); transition:transform .25s, box-shadow .25s;}
+  .card:hover{transform:translateY(-3px); box-shadow:0 14px 30px rgba(124,45,18,.10), 0 2px 6px rgba(124,45,18,.05);}
   .card .name{font-size:16px; font-weight:700; letter-spacing:.03em;}
   .card .spec{font-size:12px; color:var(--sub);}
-  .card .price{font-size:32px; font-weight:800; color:#14315c; margin-top:4px; font-variant-numeric:tabular-nums;}
+  .card .price{font-size:32px; font-weight:800; color:#9a3412; margin-top:4px; font-variant-numeric:tabular-nums;}
   .card .price small{font-size:13px; font-weight:400; color:var(--sub);}
   .badge{display:inline-block; font-size:11.5px; font-weight:700; letter-spacing:.03em; border-radius:999px; padding:3px 11px; margin-top:5px;}
   .badge.up{color:var(--up); background:var(--upbg);}
   .badge.down{color:var(--down); background:var(--downbg);}
-  .badge.flat{color:var(--flat); background:#f1f7fd;}
+  .badge.flat{color:var(--flat); background:#fdf3e3;}
   .card .spark{margin-top:10px;}
   .card table{width:100%; border-collapse:collapse; margin-top:8px; font-size:12px;}
-  .card th,.card td{border-top:1px solid #e9f1f9; padding:5px 2px; text-align:left;}
+  .card th,.card td{border-top:1px solid #fbf0dd; padding:5px 2px; text-align:left;}
   .card th{color:var(--sub); font-weight:400;}
   .card .src{font-size:11px; color:var(--sub); margin-top:8px; word-break:break-all;}
   .preparing{font-size:14px; color:var(--sub); margin-top:6px;}
-  .about{background:#fff; border:1px solid var(--line); border-radius:18px; padding:20px; font-size:14px; box-shadow:0 8px 24px rgba(23,58,110,.06), 0 1px 3px rgba(23,58,110,.04);}
+  .about{background:#fff; border:1px solid var(--line); border-radius:18px; padding:20px; font-size:14px; box-shadow:0 8px 24px rgba(124,45,18,.06), 0 1px 3px rgba(124,45,18,.04);}
   .about p + p{margin-top:8px;}
-  footer{background:#10263f; color:#a9c4e2; font-size:12px; padding:26px 16px; text-align:center; line-height:1.9; letter-spacing:.03em;}
+  footer{background:#431407; color:#e7c9a9; font-size:12px; padding:26px 16px; text-align:center; line-height:1.9; letter-spacing:.03em;}
 </style>
 </head>
 <body>
@@ -307,7 +307,7 @@ const PRICE_NEWS = [
     const dots = points.map((p,i) => '<circle cx="' + px(i).toFixed(1) + '" cy="' + py(p.v).toFixed(1) + '" r="3.5" fill="' + color + '"/>').join("");
     const line = points.length > 1
       ? '<polyline fill="none" stroke="' + color + '" stroke-width="2.5" points="' + points.map((p,i) => px(i).toFixed(1) + "," + py(p.v).toFixed(1)).join(" ") + '"/>' : "";
-    const labels = points.map((p,i) => '<text x="' + px(i).toFixed(1) + '" y="' + (h - 0 + 12) + '" font-size="9" fill="#5b6b82" text-anchor="middle">' + p.d + '</text>').join("");
+    const labels = points.map((p,i) => '<text x="' + px(i).toFixed(1) + '" y="' + (h - 0 + 12) + '" font-size="9" fill="#6f6f68" text-anchor="middle">' + p.d + '</text>').join("");
     return '<svg width="100%" height="' + (h + 14) + '" viewBox="0 0 ' + w + ' ' + (h + 14) + '">' + line + dots + labels + '</svg>';
   }
 
@@ -320,7 +320,7 @@ const PRICE_NEWS = [
     });
     return { d: d, v: rs.reduce((a,b) => a+b, 0) / rs.length * 100 };
   });
-  document.getElementById("index-chart").innerHTML = lineChart(indexSeries, 880, 150, "#1d4ed8");
+  document.getElementById("index-chart").innerHTML = lineChart(indexSeries, 880, 150, "#ea580c");
 
   // ランキング
   function rankList(elId, sign){
@@ -365,7 +365,7 @@ const PRICE_NEWS = [
         } else {
           html += '<span class="badge flat">初回観測</span>';
         }
-        html += '<div class="spark">' + lineChart(it.history.map(h => ({ d: h.date, v: h.price })), 250, 54, "#0ea5e9") + '</div>';
+        html += '<div class="spark">' + lineChart(it.history.map(h => ({ d: h.date, v: h.price })), 250, 54, "#f97316") + '</div>';
         const rows = it.history.slice(-5).reverse().map(h =>
           "<tr><td>" + h.date + "</td><td>" + yen(h.price) + "円</td></tr>").join("");
         html += "<table><tr><th>観測日</th><th>価格</th></tr>" + rows + "</table>";
