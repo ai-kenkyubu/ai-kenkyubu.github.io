@@ -64,6 +64,7 @@ body{background:#ffffff}
 a{color:#c2410c}
 .panel,.dlcard,.big-num{box-shadow:0 1px 4px rgba(0,0,0,.06)}
 .copy-btn:hover{background:rgba(249,115,22,.12)}
+.adslot{text-align:center;margin:28px 0}
 </style>
 </head>
 <body>
@@ -157,6 +158,19 @@ a{color:#c2410c}
       </table>
     </div>
   </section>
+
+  <div class="adslot admax-slot"><!-- admax --><script src="https://adm.shinobi.jp/s/0fa86914b2fe80d8d6af60b2792f37d8"></script><!-- admax --></div>
+  <script>
+  // 広告が配信されなかった場合は、空白枠が残らないよう枠ごと畳む
+  window.addEventListener('load', function(){
+    setTimeout(function(){
+      document.querySelectorAll('.admax-slot').forEach(function(slot){
+        var ad = slot.querySelector('[id^="admax-banner"]');
+        if(ad && ad.childElementCount === 0) slot.style.display = 'none';
+      });
+    }, 3000);
+  });
+  </script>
 
   <footer>
     <p>AI研究部 予想検証ラボ</p>
