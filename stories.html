@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Japanese Tales, Re-read Against the Records | AI Kenkyubu</title>
+<meta name="description" content="A series that re-reads Japanese folktales and classics alongside the records of their time. The Heart Sutra, Momotaro, Urashima Taro, Kaguya-hime and more — what changes when a familiar tale is read against contemporary documents. English essays from the series are serialized on Substack (Shirokuro Lab).">
+<link rel="canonical" href="https://ai-kenkyubu.com/stories.html">
+<meta property="og:title" content="Japanese Tales, Re-read Against the Records | AI Kenkyubu">
+<meta property="og:description" content="Japanese folktales and classics, re-read alongside the records of their era. Episodes in Japanese on note and YouTube; English essays on Substack (Shirokuro Lab).">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-kenkyubu.com/stories.html">
+<meta property="og:image" content="https://ai-kenkyubu.com/banner.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --bg:#f4edda; --panel:#fffaf0; --panel2:#f7ecd2;
+    --cyan:#b03a2e; --violet:#8c5a2b; --green:#a67c1a;
+    --shu:#c0392b; --ai:#2e4a62;
+    --text:#2b2620; --muted:#6f6455; --line:#d8c9a3;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:radial-gradient(800px 420px at 15% -60px,rgba(192,57,43,.08),transparent 60%),radial-gradient(800px 420px at 85% -60px,rgba(166,124,26,.12),transparent 60%),repeating-linear-gradient(0deg,rgba(120,90,40,.03) 0 2px,transparent 2px 5px),var(--bg);color:var(--text);font-family:Georgia,"Times New Roman","Hiragino Mincho ProN","YuMincho","Yu Mincho","Noto Serif JP",serif;line-height:1.85}
+  a{color:var(--shu)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 16px 64px}
+  header.hero{padding:28px 0 8px;text-align:center;position:relative}
+  h1{font-size:1.9rem;letter-spacing:.06em;font-weight:800}
+  h1 .grad{background:linear-gradient(90deg,#2b2620,#b03a2e,#a67c1a);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tagline{color:var(--muted);margin-top:6px;letter-spacing:.04em}
+  .tate{position:absolute;top:2px;right:0;writing-mode:vertical-rl;-webkit-writing-mode:vertical-rl;font-size:.82rem;letter-spacing:.35em;color:var(--shu);border-right:1px solid var(--line);padding-right:8px}
+  @media(max-width:640px){.tate{display:none}}
+  .marmot-face{margin:18px auto 0;text-align:center}
+  .marmot-face img{width:120px;height:120px;object-fit:cover;border-radius:14px;border:2px solid var(--shu);box-shadow:0 4px 14px rgba(90,50,20,.25)}
+  section{margin-top:40px}
+  h2{font-size:1.25rem;border-left:4px solid var(--shu);padding-left:10px;margin-bottom:14px;letter-spacing:.04em}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:20px;box-shadow:0 1px 4px rgba(90,60,20,.08)}
+  .note-small{color:var(--muted);font-size:.85rem}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center}
+  footer nav{margin-top:8px}
+  footer nav a{margin:0 6px;white-space:nowrap}
+  .ic{width:1.05em;height:1.05em;vertical-align:-.17em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  img{max-width:100%}
+  html,body{overflow-x:clip}
+  @media(max-width:640px){ h1{font-size:1.45rem} h2{font-size:1.15rem} }
+  .crumb{margin-top:14px;color:var(--muted);font-size:.85rem}
+  .faq-item{margin-top:16px}
+  .faq-item:first-of-type{margin-top:0}
+  .faq-q{font-weight:700}
+  .faq-q::before{content:"Q. ";color:var(--shu)}
+  .faq-a{margin-top:4px}
+  .faq-a::before{content:"A. ";color:var(--green);font-weight:700}
+  .ep-list{display:flex;flex-direction:column;gap:14px}
+  .ep-card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px 20px;box-shadow:0 1px 4px rgba(90,60,20,.08)}
+  .ep-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .ep-num{flex:none;font-weight:800;font-size:.85rem;color:#fffaf0;background:linear-gradient(90deg,var(--shu),#a67c1a);border-radius:999px;padding:2px 12px}
+  .ep-num.soon{background:var(--panel2);color:var(--muted);border:1px solid var(--line)}
+  .ep-title{font-size:1.12rem;font-weight:700}
+  .ep-desc{color:var(--muted);font-size:.92rem;margin-top:6px}
+  .ep-links{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap}
+  .ep-links a{display:inline-block;padding:7px 16px;border:1px solid var(--line);border-radius:999px;background:var(--panel2);color:var(--text);text-decoration:none;font-size:.9rem;font-weight:600}
+  .ep-links a:hover{border-color:var(--shu)}
+  .relgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:760px){.relgrid{grid-template-columns:1fr}}
+  .relcard{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 18px;box-shadow:0 1px 4px rgba(90,60,20,.08)}
+  .relcard a{font-weight:700;text-decoration:none}
+  .relcard p{color:var(--muted);font-size:.88rem;margin-top:4px}
+  .stats{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:10px 18px;text-align:center;box-shadow:0 1px 4px rgba(90,60,20,.08);min-width:130px}
+  .stat .num{display:block;font-size:1.45rem;font-weight:800;color:var(--shu);line-height:1.3}
+  .stat .lbl{font-size:.78rem;color:var(--muted);letter-spacing:.03em}
+  .hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:760px){.hl-grid{grid-template-columns:1fr}}
+  .hl-card{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--shu);border-radius:6px;padding:16px 18px;box-shadow:0 1px 4px rgba(90,60,20,.08)}
+  .hl-card h3{font-size:1.02rem;margin-bottom:6px}
+  .hl-card p{color:var(--muted);font-size:.88rem}
+  .ep-card{display:flex;gap:18px}
+  .ep-thumb{flex:none;width:250px}
+  .ep-thumb img{width:250px;height:156px;object-fit:cover;border-radius:4px;border:1px solid var(--line);display:block}
+  .ep-body{flex:1;min-width:0}
+  @media(max-width:640px){.ep-card{flex-direction:column}.ep-thumb{width:100%}.ep-thumb img{width:100%;height:auto;aspect-ratio:8/5}}
+  .ep-meta{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:.86rem}
+  .ep-meta div{display:flex;gap:8px;margin-top:3px}
+  .ep-meta dt{flex:none;font-weight:700;color:var(--ai);white-space:nowrap}
+  .ep-meta dd{color:var(--muted)}
+  .ep-comment{display:flex;gap:10px;align-items:flex-start;margin-top:12px;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:10px 12px}
+  .ep-comment img{width:44px;height:44px;object-fit:cover;border-radius:50%;border:2px solid var(--shu);flex:none}
+  .ep-comment p{font-size:.86rem;line-height:1.7}
+  .ep-comment .who{display:block;font-size:.72rem;color:var(--shu);font-weight:700;letter-spacing:.06em}
+  .adslot{text-align:center;margin-top:40px}
+  .substack-box{background:linear-gradient(120deg,#fffaf0,#f7ecd2);border:1px solid var(--line);border-left:5px solid var(--shu);border-radius:6px;padding:22px;box-shadow:0 1px 4px rgba(90,60,20,.08)}
+  .substack-box .cta{display:inline-block;margin-top:12px;padding:9px 22px;background:var(--shu);color:#fffaf0;border-radius:999px;text-decoration:none;font-weight:700;font-size:.95rem}
+  .substack-box .cta:hover{opacity:.88}
+</style>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#f4edda">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is this series about?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It re-reads Japanese folktales and classics against the records of their time. Instead of numbers, the lens is documentary: place a familiar tale next to the background of its era and the records written at the time, and its familiar face changes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I read or watch the episodes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The original essays are published in Japanese on note (magazine: Kiroku de Yominaosu) and the video versions on YouTube. English essays from the series are serialized on Substack under the name Shirokuro Lab. Each episode card on this page links to the Japanese original."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How are sources shown?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each episode cites the historical records and documents it draws on, inside the essay and the video, so that the tale itself and the reading based on records can be told apart."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens when scholars disagree?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Where a question is unsettled, the series does not present one side as settled fact. It shows that opinion is divided, and makes clear which interpretation a given reading rests on."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often is the series updated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no fixed weekday. New episodes appear on note and YouTube as they are ready, and are added to the episode list on this page. English essays follow on Substack."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a href="/portal/" style="display:block;text-align:center;padding:12px 10px;background:linear-gradient(92deg,#8c2f22,#6b4a2a);color:#fff;font-weight:900;font-size:16px;text-decoration:none;letter-spacing:.05em;position:relative;z-index:99">Back to the AI Kenkyubu Portal →</a>
+<div class="wrap">
+
+  <p class="crumb"><a href="/portal/">AI Kenkyubu Portal</a> ＞ Stories &amp; Culture</p>
+
+  <header class="hero">
+    <div class="tate">当時の記録でもう一度読む</div>
+    <h1><span class="grad">Japanese Tales, Re-read Against the Records</span></h1>
+    <p class="tagline">Familiar folktales and classics, read once more — this time alongside the documents of their age.</p>
+    <div class="marmot-face"><img src="placard-marmot.webp" alt="Hideyoshi, the old-man marmot who guides the series"></div>
+    <div class="stats">
+      <div class="stat"><span class="num">7</span><span class="lbl">episodes (6 published, 1 coming soon)</span></div>
+      <div class="stat"><span class="num">8th c.</span><span class="lbl">oldest records consulted</span></div>
+      <div class="stat"><span class="num">~37,000</span><span class="lbl">characters of essays so far (Japanese)</span></div>
+      <div class="stat"><span class="num">3</span><span class="lbl">places to read: note, YouTube, Substack</span></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>About this series</h2>
+    <div class="panel">
+      <p>Most of AI Kenkyubu's work checks the world with numbers. This series uses a different instrument: <strong>documents</strong>. Take a tale everyone knows, and read it next to the background of the era that produced it and the records written at the time — and the story's familiar face changes.</p>
+      <p style="margin-top:10px">Each episode keeps two layers separate: the tale itself, and the reading that the records support, with sources cited along the way. Where scholarship is unsettled, we do not crown one side as fact; <strong>we show the split itself</strong>, and make clear which interpretation a reading rests on.</p>
+      <p style="margin-top:10px">The original essays are published in Japanese on note, with video versions on YouTube. English essays from this series are serialized on our Substack, <em>Shirokuro Lab</em> (see below).</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>What to look for</h2>
+    <div class="hl-grid">
+      <div class="hl-card">
+        <h3>The other face of a familiar tale</h3>
+        <p>Even a story everyone knows shifts when it is set beside the background of its era and the records of the time. This series follows those shifts, episode by episode.</p>
+      </div>
+      <div class="hl-card">
+        <h3>Sources, kept separate</h3>
+        <p>Every episode cites the records and documents it uses, so you can always tell where the tale ends and the record-based reading begins.</p>
+      </div>
+      <div class="hl-card">
+        <h3>Split questions stay split</h3>
+        <p>Where scholars disagree, we say so — no side is presented as settled fact, and each reading is labelled with the interpretation it stands on.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Episodes</h2>
+    <div class="ep-list">
+
+      <div class="ep-card">
+        <div class="ep-thumb"><img src="thumb-ep01.webp" alt="Episode 1, the Heart Sutra — a travelling monk" loading="lazy"></div>
+        <div class="ep-body">
+          <div class="ep-head"><span class="ep-num">Episode 1</span><span class="ep-title">The Heart Sutra: 262 Characters and a 17-Year Journey</span></div>
+          <p class="ep-desc">One of Buddhism's shortest scriptures, traced along the road it travelled. The monk Xuanzang spent 17 years going to India and back — and a Tang-dynasty catalogue records the very day and place he translated this text. Yet where the sutra itself was composed has kept specialists divided for more than thirty years.</p>
+          <dl class="ep-meta">
+            <div><dt>Background</dt><dd>7th-century Tang China. Xuanzang returned from his 17-year journey to India and, four years later, produced this translation.</dd></div>
+            <div><dt>Records</dt><dd>The Tang catalogue <em>Kaiyuan Shijiao Lu</em> preserves the date and place of translation: 24 May 649, at Cuiwei Palace in the Zhongnan mountains. The text is usually counted at 262 characters — though counts of 260 and 276 also circulate.</dd></div>
+          </dl>
+          <div class="ep-comment"><img src="placard-marmot.webp" alt="The marmot guide"><p><span class="who">A WORD FROM OUR MARMOT</span>Only 262 characters — and scholars have argued over its birthplace for three decades. Never underestimate a short text.</p></div>
+          <div class="ep-links">
+            <a href="https://note.com/calm_dbai/n/nd3206c4140a1" target="_blank" rel="noopener">Read in Japanese (note)</a>
+            <a href="https://youtu.be/G2BxvV6N9Ec" target="_blank" rel="noopener">Watch on YouTube</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-thumb"><img src="thumb-ep02.webp" alt="Episode 2, Momotaro — a child born from a peach" loading="lazy"></div>
+        <div class="ep-body">
+          <div class="ep-head"><span class="ep-num">Episode 2</span><span class="ep-title">Momotaro: The Ogre Who Enters the Records 900 Years Late</span></div>
+          <p class="ep-desc">Japan's most famous folktale hero fights an ogre named Ura — but Ura's name appears in no ancient chronicle. This episode follows the legend of Okayama and the long road by which the tale changed shape from the Edo period to the Meiji textbooks that fixed the version everyone knows today.</p>
+          <dl class="ep-meta">
+            <div><dt>Background</dt><dd>The legend of the ogre Ura, handed down in Okayama, and a folktale that kept changing form from the Edo period into Meiji.</dd></div>
+            <div><dt>Records</dt><dd>Ura appears in neither the <em>Kojiki</em> nor the <em>Nihon Shoki</em>; the name first surfaces in writing in a 1583 shrine document. The hero being born directly from a peach dates only to the early 19th century, and the standard form was settled by Meiji state textbooks.</dd></div>
+          </dl>
+          <div class="ep-comment"><img src="placard-marmot.webp" alt="The marmot guide"><p><span class="who">A WORD FROM OUR MARMOT</span>The ogre shows up in writing some 900 years after the old chronicles. That gap between legend and record is the whole point of this episode.</p></div>
+          <div class="ep-links">
+            <a href="https://note.com/calm_dbai/n/nf409232f1c97" target="_blank" rel="noopener">Read in Japanese (note)</a>
+            <a href="https://youtu.be/-e49FPi_B94" target="_blank" rel="noopener">Watch on YouTube</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-thumb"><img src="thumb-ep03.webp" alt="Episode 3, Urashima Taro — the palace beneath the sea" loading="lazy"></div>
+        <div class="ep-body">
+          <div class="ep-head"><span class="ep-num">Episode 3</span><span class="ep-title">Urashima Taro: A Story Assembled Piece by Piece</span></div>
+          <p class="ep-desc">A fisherman, a rescued turtle, a palace under the sea, and a box that must never be opened. The tale feels timeless — but its parts were not all there from the start. This episode dates each piece: when the turtle rescue, the sea palace, the princess and the forbidden box each entered the story.</p>
+          <dl class="ep-meta">
+            <div><dt>Background</dt><dd>The prototype is the story of "Urashima-ko," preserved in 8th-century records. The full set of elements — turtle, palace, princess, box — was assembled over time, not present from the beginning.</dd></div>
+            <div><dt>Records</dt><dd>In the oldest records, such as the surviving fragments of the <em>Tango Fudoki</em>, the souvenir box is written not as "tamatebako" but as "tamukushige." Each component of the tale can be traced to when it joined.</dd></div>
+          </dl>
+          <div class="ep-comment"><img src="placard-marmot.webp" alt="The marmot guide"><p><span class="who">A WORD FROM OUR MARMOT</span>The box's older name is "tamukushige." Date the parts one by one, and a story you thought you knew turns into a different story.</p></div>
+          <div class="ep-links">
+            <a href="https://note.com/calm_dbai/n/n81a5fdd968a0" target="_blank" rel="noopener">Read in Japanese (note)</a>
+            <a href="https://youtu.be/dofYMO_nXgo" target="_blank" rel="noopener">Watch on YouTube</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-thumb"><img src="thumb-ep04.webp" alt="Episode 4, Kaguya-hime — the bamboo cutter's daughter" loading="lazy"></div>
+        <div class="ep-body">
+          <div class="ep-head"><span class="ep-num">Episode 4</span><span class="ep-title">Kaguya-hime: The Suitors Were Real, the "Sin" Is Nowhere</span></div>
+          <p class="ep-desc">Japan's oldest surviving tale, <em>The Tale of the Bamboo Cutter</em>, sends five nobles courting a girl from the Moon — and three of them bear the real names of real high officials from two centuries earlier. Meanwhile the "sin" for which Kaguya must return to the Moon is mentioned only by the Moon's messengers, and never explained anywhere in the text.</p>
+          <dl class="ep-meta">
+            <div><dt>Background</dt><dd>Composed between the late 9th and early 10th century, the oldest work of Japanese narrative fiction. Its suitors were modelled on real high officials who had lived about 200 years before.</dd></div>
+            <div><dt>Records</dt><dd>The text of <em>Taketori Monogatari</em> itself. The reason for Kaguya's return — her "sin" — appears only in the words of the Moon's envoys; its content is written nowhere in the tale. Three of the five suitors carry the real names of historical figures.</dd></div>
+          </dl>
+          <div class="ep-comment"><img src="placard-marmot.webp" alt="The marmot guide"><p><span class="who">A WORD FROM OUR MARMOT</span>The contents of her "sin" are simply not in the book. How later ages filled that blank is where this one gets interesting.</p></div>
+          <div class="ep-links">
+            <a href="https://note.com/calm_dbai/n/n4245670605ee" target="_blank" rel="noopener">Read in Japanese (note)</a>
+            <a href="https://youtu.be/y74IZc7R2wM" target="_blank" rel="noopener">Watch on YouTube</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-thumb"><img src="thumb-ep05.webp" alt="Episode 5, Kachi-Kachi Yama — the mud boat and the tanuki" loading="lazy"></div>
+        <div class="ep-body">
+          <div class="ep-head"><span class="ep-num">Episode 5</span><span class="ep-title">Kachi-Kachi Yama &amp; the Crab and the Monkey: Tales Rewritten, Edition by Edition</span></div>
+          <p class="ep-desc">Two classic tales whose endings were rewritten from edition to edition, from Edo-period chapbooks to modern picture books. A scene-by-scene comparison of 136 picture books shows exactly when the violence was softened — the old woman's death is drawn without exception until 1948, and becomes "just an injury" from 1949 onward.</p>
+          <dl class="ep-meta">
+            <div><dt>Background</dt><dd>Folktales whose endings kept being revised, from Edo red-covered chapbooks (<em>akahon</em>) to Showa-era picture books. The earliest known record of Kachi-Kachi Yama is the early-Edo chapbook <em>Usagi no Tegara</em> ("The Rabbit's Feat").</dd></div>
+            <div><dt>Records</dt><dd>A study comparing 136 picture books from the Edo period to today, scene by scene: the scene of the old woman's death appears in every edition up to 1948, and turns into an injury from the editions of 1949. The rewriting had already begun in Meiji-era classrooms.</dd></div>
+          </dl>
+          <div class="ep-comment"><img src="placard-marmot.webp" alt="The marmot guide"><p><span class="who">A WORD FROM OUR MARMOT</span>If your picture book ended differently, your memory isn't wrong. The rewrites left a clear timeline — that's the fun of this episode.</p></div>
+          <div class="ep-links">
+            <a href="https://note.com/calm_dbai/n/nda34831d40a8" target="_blank" rel="noopener">Read in Japanese (note)</a>
+            <a href="https://youtu.be/q8yr4Zukt0E" target="_blank" rel="noopener">Watch on YouTube</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-thumb"><img src="thumb-ep06.webp" alt="Episode 6, Hatsuyume — Fuji, a hawk, an eggplant and a treasure ship" loading="lazy"></div>
+        <div class="ep-body">
+          <div class="ep-head"><span class="ep-num soon">Episode 6 — Coming soon</span><span class="ep-title">Hatsuyume: When Did "First Fuji, Second Hawk, Third Eggplant" Become a Ranking?</span></div>
+          <p class="ep-desc">The famous ranking of lucky first dreams of the New Year feels ancient — it isn't. Coming in late December: how the ranking was born in the Edo period, and how the custom behind it is older than the ranking itself.</p>
+          <dl class="ep-meta">
+            <div><dt>Background</dt><dd>The ranking is not an age-old rule but a saying born in the Edo period. The custom of sleeping with a picture of a treasure ship under one's pillow is recorded two to three centuries earlier.</dd></div>
+            <div><dt>Records</dt><dd>The earliest example dictionaries cite is a 1784 kyoka poem by Ota Nanpo. In early-Edo usage the third place was not yet fixed, and the extended sequence "fourth, a fan; fifth, tobacco; sixth, a blind monk" traces back to the late-Edo dictionary <em>Riganshuran</em>.</dd></div>
+          </dl>
+          <div class="ep-comment"><img src="placard-marmot.webp" alt="The marmot guide"><p><span class="who">A WORD FROM OUR MARMOT</span>There was a time when the third chair in that ranking stood empty. Look forward to it.</p></div>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-thumb"><img src="thumb-ep07.webp" alt="Episode 7, Hanasaka Jiisan — the old man scattering ashes over cherry trees" loading="lazy"></div>
+        <div class="ep-body">
+          <div class="ep-head"><span class="ep-num">Episode 7</span><span class="ep-title">The Old Man Who Made Flowers Bloom — and His 8th-Century Twin</span></div>
+          <p class="ep-desc">The kind old man who makes dead trees bloom has a greedy neighbour who imitates him and fails. Read beside it the legend of Somin Shorai, recorded in the 8th century: a poor brother who hosts a travelling god, and a rich brother who refuses. The skeletons of the two stories match to a surprising degree. (Essay only.)</p>
+          <dl class="ep-meta">
+            <div><dt>Background</dt><dd>The Somin Shorai legend, preserved in 8th-century records, and Hanasaka Jiisan, whose form settled in Edo chapbooks. A poor elder brother and a rich younger one, and hospitality to a travelling god — the framework is strikingly similar.</dd></div>
+            <div><dt>Records</dt><dd>The original Somin Shorai text survives as a fragment of the <em>Bingo Fudoki</em>, quoted in <em>Shaku Nihongi</em>. Who exactly the "all" were that the god destroyed is not named in the original, and readings split three ways. The folklorist Yanagita Kunio noted the parallel between the two tales — a remark, though, not a proven lineage.</dd></div>
+          </dl>
+          <div class="ep-comment"><img src="placard-marmot.webp" alt="The marmot guide"><p><span class="who">A WORD FROM OUR MARMOT</span>A relative of the "neighbour old man" was already standing in an 8th-century record. The 900-year gap between the two remains a mystery.</p></div>
+          <div class="ep-links">
+            <a href="https://note.com/calm_dbai/n/ncf5d5cf62253" target="_blank" rel="noopener">Read in Japanese (note)</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="adslot admax-slot"><!-- admax --><script src="https://adm.shinobi.jp/s/0fa86914b2fe80d8d6af60b2792f37d8"></script><!-- admax --></div>
+
+  <section>
+    <h2>Read in English on Substack</h2>
+    <div class="substack-box">
+      <p>The English essays of this series — the tales re-read against the records, written for readers outside Japan — are serialized on our Substack, <strong>Shirokuro Lab</strong>. New English pieces appear there as they are ready, alongside our other English series, <em>Japan Life Data</em>, which checks everyday Japanese life in numbers.</p>
+      <a class="cta" href="https://ai12819419.substack.com" target="_blank" rel="noopener">Shirokuro Lab on Substack →</a>
+      <p class="note-small" style="margin-top:10px">Free to read. The Japanese originals remain on note and YouTube (links in each episode above).</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Read &amp; watch in Japanese</h2>
+    <div class="relgrid">
+      <div class="relcard"><a href="https://note.com/calm_dbai/m/m86e1fd9f432a" target="_blank" rel="noopener">note magazine "Kiroku de Yominaosu"</a><p>All essays of the series, collected in a dedicated magazine on note (in Japanese).</p></div>
+      <div class="relcard"><a href="https://www.youtube.com/playlist?list=PLQrRtr678W74" target="_blank" rel="noopener">YouTube playlist "Kiroku de Yominaosu"</a><p>The video versions, collected in one playlist (in Japanese).</p></div>
+      <div class="relcard"><a href="monogatari.html">The Japanese page for this series</a><p>The full episode guide in Japanese, with sources and the marmot's comments in the original.</p></div>
+      <div class="relcard"><a href="https://ai-kenkyubu.com/shirokuro-lab/">Shirokuro Lab (Japanese)</a><p>Our other laboratory: everyday questions of Japanese life, checked in numbers.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <div class="panel">
+      <div class="faq-item">
+        <p class="faq-q">What is this series about?</p>
+        <p class="faq-a">It re-reads Japanese folktales and classics against the records of their time. Instead of numbers, the lens is documentary: place a familiar tale next to the background of its era and the records written at the time, and its familiar face changes.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Where can I read or watch the episodes?</p>
+        <p class="faq-a">The original essays are published in Japanese on note (magazine: Kiroku de Yominaosu) and the video versions on YouTube. English essays from the series are serialized on Substack under the name Shirokuro Lab. Each episode card on this page links to the Japanese original.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">How are sources shown?</p>
+        <p class="faq-a">Each episode cites the historical records and documents it draws on, inside the essay and the video, so that the tale itself and the reading based on records can be told apart.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">What happens when scholars disagree?</p>
+        <p class="faq-a">Where a question is unsettled, the series does not present one side as settled fact. It shows that opinion is divided, and makes clear which interpretation a given reading rests on.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">How often is the series updated?</p>
+        <p class="faq-a">There is no fixed weekday. New episodes appear on note and YouTube as they are ready, and are added to the episode list on this page. English essays follow on Substack.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>More from AI Kenkyubu</h2>
+    <div class="relgrid">
+      <div class="relcard"><a href="/portal/">AI Kenkyubu Portal</a><p>The front door: verified predictions for keirin, boat racing, horse racing and autorace, plus all our labs.</p></div>
+      <div class="relcard"><a href="data.html">Open datasets</a><p>Verification data compiled by AI Kenkyubu, published as CSV/JSON.</p></div>
+      <div class="relcard"><a href="ai-prompts.html">How to ask an AI (prompt collection)</a><p>Example questions for analysing our open datasets with an AI assistant (in Japanese).</p></div>
+      <div class="relcard"><a href="monogatari.html">Kiroku de Yominaosu (Japanese)</a><p>The Japanese counterpart of this page.</p></div>
+    </div>
+  </section>
+
+  <div class="adslot admax-slot"><!-- admax --><script src="https://adm.shinobi.jp/s/0fa86914b2fe80d8d6af60b2792f37d8"></script><!-- admax --></div>
+    <script>
+  // 広告が配信されなかった場合は、300x250の空白枠が残らないよう枠ごと畳む。
+  // 旧方式（load後3秒に1回だけ「admax-banner要素があり中身が空なら畳む」）は、
+  // ・バナー要素自体が挿入されなかった場合（ad=null）に畳めない
+  // ・空の子要素（iframe等）を持つ300x250コンテナが挿入された場合に畳めない
+  // という欠陥があったため、複数回チェック＋監視で「実際に描画された素材があるか」を判定する。
+  (function(){
+    var CHECK_DELAYS = [2500, 5000, 9000, 14000]; // load後(ms)：この時刻に状態を判定
+    var HIDE_FROM = 5000;                          // この時刻以降、素材が無ければ畳む
+    var OBSERVE_LIMIT = 20000;                     // 監視の上限(ms)：遅れて入った広告を再表示するため
+
+    function isRealSrc(el){
+      var src = el.getAttribute('src');
+      return !!src && src !== 'about:blank';
+    }
+    function hasCreative(slot){
+      // 実際に描画された広告素材（高さを持つ iframe/画像/動画等）があるか
+      var media = slot.querySelectorAll('iframe,img,video,canvas,svg,object,embed');
+      for(var i = 0; i < media.length; i++){
+        var el = media[i];
+        if((el.tagName === 'IFRAME' || el.tagName === 'IMG') && !isRealSrc(el)) continue;
+        var r = el.getBoundingClientRect();
+        if(r.width > 0 && r.height > 0) return true;
+      }
+      // テキスト広告：バナー要素に文字が描画されている場合
+      var banner = slot.querySelector('[id^="admax-banner"]');
+      if(banner && banner.textContent.replace(/\s+/g, '') !== '' && banner.getBoundingClientRect().height > 0) return true;
+      return false;
+    }
+
+    function setup(slot){
+      if(!slot) return;
+      var done = false;
+      var observer = null;
+
+      function measure(){
+        // 畳んだ状態では高さが測れないので、一時的に表示を戻して測り、素材が無ければ畳み直す
+        var wasHidden = slot.style.display === 'none';
+        if(wasHidden) slot.style.display = '';
+        var filled = hasCreative(slot);
+        if(!filled && wasHidden) slot.style.display = 'none';
+        return filled;
+      }
+      function finish(){
+        done = true;
+        if(observer) observer.disconnect();
+      }
+      function evaluate(elapsed, isFinal){
+        if(done) return;
+        if(measure()){
+          slot.style.display = ''; // 広告あり：表示を確定
+          finish();
+        } else if(isFinal){
+          slot.style.display = 'none';
+          finish();
+        } else if(elapsed >= HIDE_FROM){
+          slot.style.display = 'none'; // 仮畳み（後から広告が入れば observer が再表示）
+        }
+      }
+
+      if('MutationObserver' in window){
+        observer = new MutationObserver(function(){
+          if(done) return;
+          if(measure()){ slot.style.display = ''; finish(); }
+        });
+        observer.observe(slot, {childList: true, subtree: true});
+        setTimeout(function(){ if(observer) observer.disconnect(); }, OBSERVE_LIMIT);
+      }
+
+      window.addEventListener('load', function(){
+        CHECK_DELAYS.forEach(function(ms){
+          setTimeout(function(){ evaluate(ms, ms === CHECK_DELAYS[CHECK_DELAYS.length - 1]); }, ms);
+        });
+      });
+    }
+
+    document.querySelectorAll('.admax-slot').forEach(function(slot){ setup(slot); });
+  })();
+  </script>
+
+  <footer>
+    <p>AI Kenkyubu — a prediction-verification lab.<br>
+    This site is produced using AI tools.</p>
+    <nav>
+      <a href="/portal/">Portal</a>
+      <a href="monogatari.html">This series in Japanese</a>
+      <a href="keirin.html">Keirin</a>
+      <a href="boat.html">Boat racing</a>
+      <a href="horses.html">Horse racing</a>
+      <a href="autorace.html">Autorace</a>
+      <a href="privacy.html">Privacy policy</a>
+    </nav>
+  </footer>
+
+</div>
+</body>
+</html>
