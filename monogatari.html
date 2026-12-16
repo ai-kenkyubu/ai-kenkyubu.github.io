@@ -64,6 +64,29 @@
   .relcard{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 18px;box-shadow:0 1px 4px rgba(90,60,20,.08)}
   .relcard a{font-weight:700;text-decoration:none}
   .relcard p{color:var(--muted);font-size:.88rem;margin-top:4px}
+  .stats{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:10px 18px;text-align:center;box-shadow:0 1px 4px rgba(90,60,20,.08);min-width:130px}
+  .stat .num{display:block;font-size:1.45rem;font-weight:800;color:var(--shu);line-height:1.3}
+  .stat .lbl{font-size:.78rem;color:var(--muted);letter-spacing:.05em}
+  .hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:760px){.hl-grid{grid-template-columns:1fr}}
+  .hl-card{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--shu);border-radius:6px;padding:16px 18px;box-shadow:0 1px 4px rgba(90,60,20,.08)}
+  .hl-card h3{font-size:1.02rem;margin-bottom:6px}
+  .hl-card p{color:var(--muted);font-size:.88rem}
+  .ep-card{display:flex;gap:18px}
+  .ep-thumb{flex:none;width:250px}
+  .ep-thumb img{width:250px;height:156px;object-fit:cover;border-radius:4px;border:1px solid var(--line);display:block}
+  .ep-body{flex:1;min-width:0}
+  @media(max-width:640px){.ep-card{flex-direction:column}.ep-thumb{width:100%}.ep-thumb img{width:100%;height:auto;aspect-ratio:8/5}}
+  .ep-meta{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:.86rem}
+  .ep-meta div{display:flex;gap:8px;margin-top:3px}
+  .ep-meta dt{flex:none;font-weight:700;color:var(--ai);white-space:nowrap}
+  .ep-meta dd{color:var(--muted)}
+  .ep-comment{display:flex;gap:10px;align-items:flex-start;margin-top:12px;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:10px 12px}
+  .ep-comment img{width:44px;height:44px;object-fit:cover;border-radius:50%;border:2px solid var(--shu);flex:none}
+  .ep-comment p{font-size:.86rem;line-height:1.7}
+  .ep-comment .who{display:block;font-size:.72rem;color:var(--shu);font-weight:700;letter-spacing:.06em}
+  .adslot{text-align:center;margin-top:40px}
 </style>
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#f4edda">
@@ -128,6 +151,12 @@
     <h1><span class="grad">記録で読み直す</span></h1>
     <p class="tagline">昔話を、当時の記録でもう一度読む。</p>
     <div class="marmot-face"><img src="placard-marmot.webp" alt="おっさんマーモット"></div>
+    <div class="stats">
+      <div class="stat"><span class="num">7話</span><span class="lbl">エピソード（公開6話＋近日公開1話）</span></div>
+      <div class="stat"><span class="num">8世紀</span><span class="lbl">当たった最古の記録</span></div>
+      <div class="stat"><span class="num">約3.7万字</span><span class="lbl">これまでの記事の総文字数</span></div>
+      <div class="stat"><span class="num">2媒体</span><span class="lbl">note記事＋YouTube動画</span></div>
+    </div>
   </header>
 
   <section>
@@ -140,69 +169,145 @@
   </section>
 
   <section>
+    <h2>シリーズの見どころ</h2>
+    <div class="hl-grid">
+      <div class="hl-card">
+        <h3>知っている話の「別の顔」</h3>
+        <p>誰もが知っている昔話でも、成立した時代の背景や同時代の記録と並べて読むと、印象が変わる場面があります。その変化を追いかけるのがこのシリーズです。</p>
+      </div>
+      <div class="hl-card">
+        <h3>出典を分けて示す</h3>
+        <p>各話で参照した当時の記録・資料は、記事と動画の中で出典を示します。物語の内容と、記録にもとづく読みとを分けて読めるようにしています。</p>
+      </div>
+      <div class="hl-card">
+        <h3>割れている話は、割れたまま</h3>
+        <p>学説が定まっていない論点は、片側を定説として断定しません。意見が割れていること自体を示し、どの説にもとづく話なのかが分かる書き方を心がけています。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
     <h2>エピソード一覧</h2>
     <div class="ep-list">
 
       <div class="ep-card">
-        <div class="ep-head"><span class="ep-num">第1話</span><span class="ep-title">般若心経</span></div>
-        <p class="ep-desc">短いお経の言葉が伝わってきた道のりを、当時の記録とあわせてたどる。</p>
-        <div class="ep-links">
-          <a href="https://note.com/calm_dbai/n/nd3206c4140a1" target="_blank" rel="noopener">noteで読む</a>
-          <a href="https://youtu.be/G2BxvV6N9Ec" target="_blank" rel="noopener">YouTubeで見る</a>
+        <div class="ep-thumb"><img src="thumb-ep01.webp" alt="第1話 般若心経のイラスト（旅する僧）" loading="lazy"></div>
+        <div class="ep-body">
+          <div class="ep-head"><span class="ep-num">第1話</span><span class="ep-title">般若心経</span></div>
+          <p class="ep-desc">短いお経の言葉が伝わってきた道のりを、当時の記録とあわせてたどる。</p>
+          <dl class="ep-meta">
+            <div><dt>時代背景</dt><dd>7世紀の唐。玄奘がインドへの往復17年の旅を終え、帰国から4年後にこの経を訳した。</dd></div>
+            <div><dt>出典・記録</dt><dd>唐代の経典目録『開元釈教録』には、訳した日付と場所（649年5月24日、終南山の翠微宮）まで残っている。本文は262字とされるが、数え方で260字・276字ともなる。</dd></div>
+          </dl>
+          <div class="ep-comment"><img src="placard-marmot.webp" alt="おっさんマーモット"><p><span class="who">おっさんマーモットの一言</span>262字しかないのに、生まれた場所をめぐって専門家が30年以上も割れ続けとる。短いからって侮れんのう。</p></div>
+          <div class="ep-links">
+            <a href="https://note.com/calm_dbai/n/nd3206c4140a1" target="_blank" rel="noopener">noteで読む</a>
+            <a href="https://youtu.be/G2BxvV6N9Ec" target="_blank" rel="noopener">YouTubeで見る</a>
+          </div>
         </div>
       </div>
 
       <div class="ep-card">
-        <div class="ep-head"><span class="ep-num">第2話</span><span class="ep-title">桃太郎</span></div>
-        <p class="ep-desc">誰もが知る昔話を、古い記録とあわせて読み直す。</p>
-        <div class="ep-links">
-          <a href="https://note.com/calm_dbai/n/nf409232f1c97" target="_blank" rel="noopener">noteで読む</a>
-          <a href="https://youtu.be/-e49FPi_B94" target="_blank" rel="noopener">YouTubeで見る</a>
+        <div class="ep-thumb"><img src="thumb-ep02.webp" alt="第2話 桃太郎のイラスト（桃から生まれる子）" loading="lazy"></div>
+        <div class="ep-body">
+          <div class="ep-head"><span class="ep-num">第2話</span><span class="ep-title">桃太郎</span></div>
+          <p class="ep-desc">誰もが知る昔話を、古い記録とあわせて読み直す。</p>
+          <dl class="ep-meta">
+            <div><dt>時代背景</dt><dd>岡山に伝わる鬼・温羅の伝説と、江戸から明治にかけて形を変えてきた昔話。</dd></div>
+            <div><dt>出典・記録</dt><dd>『日本書紀』『古事記』に温羅の名はなく、温羅が文書に現れるのは1583年の『備中吉備津宮勧進帳』とされる。桃から直接生まれる形は19世紀初頭からで、標準型が固まったのは明治の国定教科書だった。</dd></div>
+          </dl>
+          <div class="ep-comment"><img src="placard-marmot.webp" alt="おっさんマーモット"><p><span class="who">おっさんマーモットの一言</span>鬼の名が記録に出てくるのは、記紀から約900年も後のことじゃ。伝説と記録のあいだの距離が、よう分かる回じゃな。</p></div>
+          <div class="ep-links">
+            <a href="https://note.com/calm_dbai/n/nf409232f1c97" target="_blank" rel="noopener">noteで読む</a>
+            <a href="https://youtu.be/-e49FPi_B94" target="_blank" rel="noopener">YouTubeで見る</a>
+          </div>
         </div>
       </div>
 
       <div class="ep-card">
-        <div class="ep-head"><span class="ep-num">第3話</span><span class="ep-title">浦島太郎</span></div>
-        <p class="ep-desc">竜宮城の物語を、時代背景の記録とあわせて読み直す。</p>
-        <div class="ep-links">
-          <a href="https://note.com/calm_dbai/n/n81a5fdd968a0" target="_blank" rel="noopener">noteで読む</a>
-          <a href="https://youtu.be/dofYMO_nXgo" target="_blank" rel="noopener">YouTubeで見る</a>
+        <div class="ep-thumb"><img src="thumb-ep03.webp" alt="第3話 浦島太郎のイラスト（竜宮城）" loading="lazy"></div>
+        <div class="ep-body">
+          <div class="ep-head"><span class="ep-num">第3話</span><span class="ep-title">浦島太郎</span></div>
+          <p class="ep-desc">竜宮城の物語を、時代背景の記録とあわせて読み直す。</p>
+          <dl class="ep-meta">
+            <div><dt>時代背景</dt><dd>8世紀の記録に残る「浦嶋子」の物語が原型。亀助け・竜宮・乙姫・玉手箱が全部そろった形は、最初からあったわけではない。</dd></div>
+            <div><dt>出典・記録</dt><dd>『丹後国風土記』逸文など最古の記録では、お土産の箱は「玉手箱」ではなく「玉匣（たまくしげ）」と書かれている。部品ひとつひとつが、いつ物語に入ったのかを当たった。</dd></div>
+          </dl>
+          <div class="ep-comment"><img src="placard-marmot.webp" alt="おっさんマーモット"><p><span class="who">おっさんマーモットの一言</span>玉手箱の古い名は「玉匣」。部品の古さをひとつずつ当たると、知っとるはずの話が別の顔になるんじゃ。</p></div>
+          <div class="ep-links">
+            <a href="https://note.com/calm_dbai/n/n81a5fdd968a0" target="_blank" rel="noopener">noteで読む</a>
+            <a href="https://youtu.be/dofYMO_nXgo" target="_blank" rel="noopener">YouTubeで見る</a>
+          </div>
         </div>
       </div>
 
       <div class="ep-card">
-        <div class="ep-head"><span class="ep-num">第4話</span><span class="ep-title">かぐや姫</span></div>
-        <p class="ep-desc">『竹取物語』を、当時の記録とあわせて読み直す。</p>
-        <div class="ep-links">
-          <a href="https://note.com/calm_dbai/n/n4245670605ee" target="_blank" rel="noopener">noteで読む</a>
-          <a href="https://youtu.be/y74IZc7R2wM" target="_blank" rel="noopener">YouTubeで見る</a>
+        <div class="ep-thumb"><img src="thumb-ep04.webp" alt="第4話 かぐや姫のイラスト" loading="lazy"></div>
+        <div class="ep-body">
+          <div class="ep-head"><span class="ep-num">第4話</span><span class="ep-title">かぐや姫</span></div>
+          <p class="ep-desc">『竹取物語』を、当時の記録とあわせて読み直す。</p>
+          <dl class="ep-meta">
+            <div><dt>時代背景</dt><dd>成立は9世紀後半から10世紀前半とされる、日本最古の物語。求婚者たちは、約200年前の実在の高官たちがモデルだった。</dd></div>
+            <div><dt>出典・記録</dt><dd>『竹取物語』の本文。姫が月に帰る理由とされる「罪」は、月の使者の言葉の中にしか出てこず、その中身は本文のどこにも書かれていない。求婚者5人のうち3人は実在の人物の実名である。</dd></div>
+          </dl>
+          <div class="ep-comment"><img src="placard-marmot.webp" alt="おっさんマーモット"><p><span class="who">おっさんマーモットの一言</span>姫の「罪」の中身は、本文のどこにも書かれとらん。その空白を後世がどう埋めてきたか、そこが見どころじゃ。</p></div>
+          <div class="ep-links">
+            <a href="https://note.com/calm_dbai/n/n4245670605ee" target="_blank" rel="noopener">noteで読む</a>
+            <a href="https://youtu.be/y74IZc7R2wM" target="_blank" rel="noopener">YouTubeで見る</a>
+          </div>
         </div>
       </div>
 
       <div class="ep-card">
-        <div class="ep-head"><span class="ep-num">第5話</span><span class="ep-title">かちかち山／さるかに合戦</span></div>
-        <p class="ep-desc">二つの昔話を並べて、記録とあわせて読み直す。</p>
-        <div class="ep-links">
-          <a href="https://note.com/calm_dbai/n/nda34831d40a8" target="_blank" rel="noopener">noteで読む</a>
-          <a href="https://youtu.be/q8yr4Zukt0E" target="_blank" rel="noopener">YouTubeで見る</a>
+        <div class="ep-thumb"><img src="thumb-ep05.webp" alt="第5話 かちかち山のイラスト（泥の舟と狸）" loading="lazy"></div>
+        <div class="ep-body">
+          <div class="ep-head"><span class="ep-num">第5話</span><span class="ep-title">かちかち山／さるかに合戦</span></div>
+          <p class="ep-desc">二つの昔話を並べて、記録とあわせて読み直す。</p>
+          <dl class="ep-meta">
+            <div><dt>時代背景</dt><dd>江戸時代の赤本から昭和の絵本まで、結末が版ごとに書き換えられてきた昔話。かちかち山の最古の記録とされるのは、江戸時代前期の赤小本『兎の手柄』。</dd></div>
+            <div><dt>出典・記録</dt><dd>江戸期から現代までの絵本136冊を場面ごとに比較した調査では、婆が亡くなる場面は1948年の作品まで例外なく描かれ、1949年の作品から「怪我だけ」になっていく。書き換えは明治の教育の現場にもすでにあった。</dd></div>
+          </dl>
+          <div class="ep-comment"><img src="placard-marmot.webp" alt="おっさんマーモット"><p><span class="who">おっさんマーモットの一言</span>絵本で結末が違うのは、記憶違いじゃなかったんじゃ。書き換えの年表がはっきり残っとるのが、この回の面白いところじゃな。</p></div>
+          <div class="ep-links">
+            <a href="https://note.com/calm_dbai/n/nda34831d40a8" target="_blank" rel="noopener">noteで読む</a>
+            <a href="https://youtu.be/q8yr4Zukt0E" target="_blank" rel="noopener">YouTubeで見る</a>
+          </div>
         </div>
       </div>
 
       <div class="ep-card">
-        <div class="ep-head"><span class="ep-num soon">第6話・近日公開</span><span class="ep-title">初夢（一富士二鷹三茄子）</span></div>
-        <p class="ep-desc">初夢の順位は、いつ決まったのか。12月下旬に公開予定です。</p>
+        <div class="ep-thumb"><img src="thumb-ep06.webp" alt="第6話 初夢のイラスト（富士・鷹・茄子と宝船）" loading="lazy"></div>
+        <div class="ep-body">
+          <div class="ep-head"><span class="ep-num soon">第6話・近日公開</span><span class="ep-title">初夢（一富士二鷹三茄子）</span></div>
+          <p class="ep-desc">初夢の順位は、いつ決まったのか。12月下旬に公開予定です。</p>
+          <dl class="ep-meta">
+            <div><dt>時代背景</dt><dd>この順位は太古からの決まり事ではなく、江戸時代に生まれた言い回し。宝船の絵を枕の下に敷いて寝る習俗の方が、2〜3世紀も古くから記録にある。</dd></div>
+            <div><dt>出典・記録</dt><dd>辞典が挙げる最古の用例は1784年の狂歌（大田南畝）。江戸前期の用例では三番目が定まっておらず、続きの「四扇五煙草六座頭」は江戸後期の辞書『俚言集覧』に行き着く。</dd></div>
+          </dl>
+          <div class="ep-comment"><img src="placard-marmot.webp" alt="おっさんマーモット"><p><span class="who">おっさんマーモットの一言</span>順位表には、三番目の椅子が空いとった時期があるんじゃよ。公開を楽しみにしとくれ。</p></div>
+        </div>
       </div>
 
       <div class="ep-card">
-        <div class="ep-head"><span class="ep-num">第7話</span><span class="ep-title">花咲か爺の「隣の爺」は、8世紀の記録にもいた</span></div>
-        <p class="ep-desc">花咲か爺と蘇民将来の伝承を並べて読み直す。この回は記事のみの公開です。</p>
-        <div class="ep-links">
-          <a href="https://note.com/calm_dbai/n/ncf5d5cf62253" target="_blank" rel="noopener">noteで読む</a>
+        <div class="ep-thumb"><img src="thumb-ep07.webp" alt="第7話 花咲か爺のイラスト（灰をまく爺と桜）" loading="lazy"></div>
+        <div class="ep-body">
+          <div class="ep-head"><span class="ep-num">第7話</span><span class="ep-title">花咲か爺の「隣の爺」は、8世紀の記録にもいた</span></div>
+          <p class="ep-desc">花咲か爺と蘇民将来の伝承を並べて読み直す。この回は記事のみの公開です。</p>
+          <dl class="ep-meta">
+            <div><dt>時代背景</dt><dd>8世紀の記録に残る蘇民将来の伝承と、江戸の赤本で型が固まったとされる花咲か爺。貧しい兄と裕福な弟、旅の神への接待という骨格が、驚くほど似ている。</dd></div>
+            <div><dt>出典・記録</dt><dd>蘇民将来の原典は『備後国風土記』逸文（『釈日本紀』所引）。滅ぼされた「皆」が誰なのか、原文は名指ししておらず、解釈は3通りに割れる。両者を「同じ型」と結びつけた言及は柳田國男の文章に残るが、系譜の証明ではない。</dd></div>
+          </dl>
+          <div class="ep-comment"><img src="placard-marmot.webp" alt="おっさんマーモット"><p><span class="who">おっさんマーモットの一言</span>「隣の爺」の親戚みたいな人物が、8世紀の記録におったとはのう。8世紀と江戸のあいだ約900年の空白は、まだ謎のままじゃ。</p></div>
+          <div class="ep-links">
+            <a href="https://note.com/calm_dbai/n/ncf5d5cf62253" target="_blank" rel="noopener">noteで読む</a>
+          </div>
         </div>
       </div>
 
     </div>
   </section>
+
+  <div class="adslot admax-slot"><!-- admax --><script src="https://adm.shinobi.jp/s/0fa86914b2fe80d8d6af60b2792f37d8"></script><!-- admax --></div>
 
   <section>
     <h2>まとめて読む・見る</h2>
@@ -247,6 +352,19 @@
       <div class="relcard"><a href="ai-prompts.html">AIへの聞き方（プロンプト集）</a><p>公開データセットをAIで分析するための聞き方の例。</p></div>
     </div>
   </section>
+
+  <div class="adslot admax-slot"><!-- admax --><script src="https://adm.shinobi.jp/s/0fa86914b2fe80d8d6af60b2792f37d8"></script><!-- admax --></div>
+  <script>
+  // 広告が配信されなかった場合は、空白枠が残らないよう枠ごと畳む
+  window.addEventListener('load', function(){
+    setTimeout(function(){
+      document.querySelectorAll('.admax-slot').forEach(function(slot){
+        var ad = slot.querySelector('[id^="admax-banner"]');
+        if(ad && ad.childElementCount === 0) slot.style.display = 'none';
+      });
+    }, 3000);
+  });
+  </script>
 
   <footer>
     <p>AI研究部 予想検証ラボ<br>
