@@ -160,16 +160,84 @@ a{color:#c2410c}
   </section>
 
   <div class="adslot admax-slot"><!-- admax --><script src="https://adm.shinobi.jp/s/0fa86914b2fe80d8d6af60b2792f37d8"></script><!-- admax --></div>
-  <script>
-  // 広告が配信されなかった場合は、空白枠が残らないよう枠ごと畳む
-  window.addEventListener('load', function(){
-    setTimeout(function(){
-      document.querySelectorAll('.admax-slot').forEach(function(slot){
-        var ad = slot.querySelector('[id^="admax-banner"]');
-        if(ad && ad.childElementCount === 0) slot.style.display = 'none';
+    <script>
+  // 広告が配信されなかった場合は、300x250の空白枠が残らないよう枠ごと畳む。
+  // 旧方式（load後3秒に1回だけ「admax-banner要素があり中身が空なら畳む」）は、
+  // ・バナー要素自体が挿入されなかった場合（ad=null）に畳めない
+  // ・空の子要素（iframe等）を持つ300x250コンテナが挿入された場合に畳めない
+  // という欠陥があったため、複数回チェック＋監視で「実際に描画された素材があるか」を判定する。
+  (function(){
+    var CHECK_DELAYS = [2500, 5000, 9000, 14000]; // load後(ms)：この時刻に状態を判定
+    var HIDE_FROM = 5000;                          // この時刻以降、素材が無ければ畳む
+    var OBSERVE_LIMIT = 20000;                     // 監視の上限(ms)：遅れて入った広告を再表示するため
+
+    function isRealSrc(el){
+      var src = el.getAttribute('src');
+      return !!src && src !== 'about:blank';
+    }
+    function hasCreative(slot){
+      // 実際に描画された広告素材（高さを持つ iframe/画像/動画等）があるか
+      var media = slot.querySelectorAll('iframe,img,video,canvas,svg,object,embed');
+      for(var i = 0; i < media.length; i++){
+        var el = media[i];
+        if((el.tagName === 'IFRAME' || el.tagName === 'IMG') && !isRealSrc(el)) continue;
+        var r = el.getBoundingClientRect();
+        if(r.width > 0 && r.height > 0) return true;
+      }
+      // テキスト広告：バナー要素に文字が描画されている場合
+      var banner = slot.querySelector('[id^="admax-banner"]');
+      if(banner && banner.textContent.replace(/\s+/g, '') !== '' && banner.getBoundingClientRect().height > 0) return true;
+      return false;
+    }
+
+    function setup(slot){
+      if(!slot) return;
+      var done = false;
+      var observer = null;
+
+      function measure(){
+        // 畳んだ状態では高さが測れないので、一時的に表示を戻して測り、素材が無ければ畳み直す
+        var wasHidden = slot.style.display === 'none';
+        if(wasHidden) slot.style.display = '';
+        var filled = hasCreative(slot);
+        if(!filled && wasHidden) slot.style.display = 'none';
+        return filled;
+      }
+      function finish(){
+        done = true;
+        if(observer) observer.disconnect();
+      }
+      function evaluate(elapsed, isFinal){
+        if(done) return;
+        if(measure()){
+          slot.style.display = ''; // 広告あり：表示を確定
+          finish();
+        } else if(isFinal){
+          slot.style.display = 'none';
+          finish();
+        } else if(elapsed >= HIDE_FROM){
+          slot.style.display = 'none'; // 仮畳み（後から広告が入れば observer が再表示）
+        }
+      }
+
+      if('MutationObserver' in window){
+        observer = new MutationObserver(function(){
+          if(done) return;
+          if(measure()){ slot.style.display = ''; finish(); }
+        });
+        observer.observe(slot, {childList: true, subtree: true});
+        setTimeout(function(){ if(observer) observer.disconnect(); }, OBSERVE_LIMIT);
+      }
+
+      window.addEventListener('load', function(){
+        CHECK_DELAYS.forEach(function(ms){
+          setTimeout(function(){ evaluate(ms, ms === CHECK_DELAYS[CHECK_DELAYS.length - 1]); }, ms);
+        });
       });
-    }, 3000);
-  });
+    }
+
+    document.querySelectorAll('.admax-slot').forEach(function(slot){ setup(slot); });
+  })();
   </script>
 
   <footer>
