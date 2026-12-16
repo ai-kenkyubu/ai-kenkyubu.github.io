@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>公営競技 予想検証ポータル｜AI研究部 予想検証ラボ</title>
+<meta name="description" content="AI研究部の公営競技の入口。競馬・競艇・競輪・オートレースの4競技について、AI予想の全レース検証（的中率・回収率）を数字のまま公開しています。競技ごとの入口はこちらから。">
+<link rel="canonical" href="https://ai-kenkyubu.com/racing.html">
+<meta property="og:title" content="公営競技 予想検証ポータル｜AI研究部 予想検証ラボ">
+<meta property="og:description" content="競馬・競艇・競輪・オートレースの4競技、AI予想の検証記録を数字のまま公開。競技ごとの入口ポータルです。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-kenkyubu.com/racing.html">
+<meta property="og:image" content="https://ai-kenkyubu.com/banner-4sports.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+--bg:#070b1a; --panel:#0e1530; --panel2:#111a3d;
+--cyan:#22d3ee; --violet:#a78bfa; --green:#34d399;
+--text:#e8ecf8; --muted:#b8c3e4; --line:#23305e;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:radial-gradient(900px 480px at 15% -80px,rgba(34,211,238,.14),transparent 60%),radial-gradient(900px 480px at 85% -80px,rgba(167,139,250,.14),transparent 60%),var(--bg);color:var(--text);font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;line-height:1.7}
+a{color:var(--cyan)}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px 64px}
+.portal-bar{margin-top:14px}
+.portal-bar a{display:inline-block;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--panel2);color:var(--text);text-decoration:none;font-size:.86rem;font-weight:600}
+.portal-bar a:hover{border-color:var(--cyan)}
+header.hero{padding:18px 0 8px;text-align:center}
+.yomi-face{margin:10px auto 0;text-align:center}
+.yomi-face img{width:92px;height:92px;object-fit:cover;border-radius:50%;border:2px solid var(--cyan);box-shadow:0 0 18px rgba(34,211,238,.25)}
+.yomi-face .yomi-cap{display:block;margin-top:6px;font-size:.8rem;color:var(--muted);letter-spacing:.12em}
+.tagline{margin:16px 0 4px;font-size:1.05rem;color:var(--muted)}
+h1{font-size:2rem;letter-spacing:.05em}
+h1.grad{background:linear-gradient(90deg,var(--cyan),var(--violet),var(--green));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:720px;margin:10px auto 0;color:var(--muted);font-size:.95rem}
+section{margin-top:44px}
+h2{font-size:1.35rem;border-left:4px solid var(--cyan);padding-left:10px;margin-bottom:16px}
+.hub{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:720px){.hub{grid-template-columns:1fr}}
+.sport-card{--acc:#22d3ee;--acc2:#a78bfa;--acc3:#34d399;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;position:relative;display:flex;flex-direction:column}
+.sport-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--acc),var(--acc2),var(--acc3));z-index:1}
+.sport-card .ph{display:block;line-height:0}
+.sport-card .ph img{width:100%;height:170px;object-fit:cover;display:block}
+.sport-card .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.sport-card h3{font-size:1.45rem;letter-spacing:.04em}
+.sport-card h3 .en{font-size:.78rem;color:var(--acc);letter-spacing:.18em;display:block;font-weight:700}
+.sport-card .desc{color:var(--muted);font-size:.92rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stats .st{background:rgba(7,11,26,.55);border:1px solid var(--line);border-radius:10px;padding:9px 6px;text-align:center}
+.stats .st .l{color:var(--muted);font-size:.72rem;letter-spacing:.05em}
+.stats .st .v{font-size:1.22rem;font-weight:700;color:var(--acc)}
+.stats .st .v small{font-size:.72rem;color:var(--muted);font-weight:400}
+.go-main{margin-top:auto;display:block;text-align:center;padding:12px;border-radius:12px;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#0b0f22;font-weight:700;text-decoration:none;font-size:1rem}
+.go-main:hover{opacity:.88}
+.subs{display:flex;flex-wrap:wrap;gap:8px}
+.subs a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--panel2);color:var(--text);text-decoration:none;font-size:.82rem}
+.subs a:hover{border-color:var(--acc)}
+.s-keiba{--acc:#4ade80;--acc2:#22c55e;--acc3:#a3e635}
+.s-boat{--acc:#38bdf8;--acc2:#3b82f6;--acc3:#22d3ee}
+.s-keirin{--acc:#f97316;--acc2:#ef4444;--acc3:#fbbf24}
+.s-auto{--acc:#c084fc;--acc2:#a855f7;--acc3:#facc15}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.link-card{display:block;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:18px;text-decoration:none;color:var(--text);transition:border-color .15s,transform .15s}
+.link-card:hover{border-color:var(--cyan);transform:translateY(-2px)}
+.link-card .t{font-weight:700;font-size:1.05rem}
+.link-card .d{color:var(--muted);font-size:.88rem;margin-top:6px}
+.link-card .arrow{color:var(--cyan);font-weight:700}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+.note-small{color:var(--muted);font-size:.85rem}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center}
+footer a{color:var(--muted)}
+img{max-width:100%}
+html,body{overflow-x:clip}
+@media(max-width:640px){
+h1{font-size:1.5rem}
+h2{font-size:1.18rem}
+.sport-card .ph img{height:140px}
+.stats .st .v{font-size:1.05rem}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="portal-bar"><a href="https://ai-kenkyubu.com/portal/">← AI研究部ポータルへ戻る</a></div>
+
+<header class="hero">
+  <div class="yomi-face"><img src="placard-yomi.webp" alt="公営競技マスコット ヨミ"><span class="yomi-cap">公営競技マスコット ヨミ</span></div>
+  <p class="tagline">AI予想を、ぜんぶ検証する。</p>
+  <h1 class="grad">公営競技 予想検証ポータル</h1>
+  <p class="lead">競馬・競艇・競輪・オートレースの4競技について、AIに予想させて毎晩ぜんぶ答え合わせ。当たっても外れても、的中率と回収率を数字のまま公開しています。まずは競技を選んでください。これは検証データの公開であり、購入の推奨ではありません。</p>
+</header>
+
+<section>
+  <h2>競技を選ぶ</h2>
+  <div class="hub">
+
+    <article class="sport-card s-keiba">
+      <a class="ph" href="horses.html"><img src="eyecatch-keiba.webp" alt="競馬のイメージ"></a>
+      <div class="body">
+        <h3><span class="en">KEIBA</span>競馬</h3>
+        <p class="desc">JRAの重賞レースだけを対象に検証。改善ルールR1〜R10で全頭チェックし、買い目との照合まで記録しています。有馬記念などの特集もこちら。</p>
+        <div class="stats">
+          <div class="st"><div class="l">累計検証</div><div class="v">20<small> レース</small></div></div>
+          <div class="st"><div class="l">三連単的中率</div><div class="v">0.0<small> %</small></div></div>
+          <div class="st"><div class="l">回収率</div><div class="v">15.8<small> %</small></div></div>
+        </div>
+        <p class="note-small">※ 馬連は3件的中（15.0%）。検証は重賞のみ・少数レースからの集計です。</p>
+        <a class="go-main" href="horses.html">競馬トップへ →</a>
+        <div class="subs">
+          <a href="arima2026.html">有馬記念2026特集</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="sport-card s-boat">
+      <a class="ph" href="boat.html"><img src="banner-boat.webp" alt="競艇のイメージ"></a>
+      <div class="body">
+        <h3><span class="en">BOAT RACE</span>競艇</h3>
+        <p class="desc">全レースの予想と検証を毎日公開。ダッシュボード、選手データ、24場の場別データはこちら。グランプリ開催中は特集ページで追います。</p>
+        <div class="stats">
+          <div class="st"><div class="l">累計検証</div><div class="v">3,630<small> レース</small></div></div>
+          <div class="st"><div class="l">三連単的中率</div><div class="v">20.5<small> %</small></div></div>
+          <div class="st"><div class="l">回収率</div><div class="v">72.5<small> %</small></div></div>
+        </div>
+        <a class="go-main" href="boat.html">競艇トップへ →</a>
+        <div class="subs">
+          <a href="boat-gp2026.html">SGグランプリ2026特集（大村）</a>
+          <a href="boat-riders.html">選手データ</a>
+          <a href="venues-boat.html">場別データ</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="sport-card s-keirin">
+      <a class="ph" href="keirin.html"><img src="banner-keirin.webp" alt="競輪のイメージ"></a>
+      <div class="body">
+        <h3><span class="en">KEIRIN</span>競輪</h3>
+        <p class="desc">全レースの予想と検証を毎日公開。ダッシュボード、選手データ、競輪場データ、KEIRINグランプリ2026特集はこちら。</p>
+        <div class="stats">
+          <div class="st"><div class="l">累計検証</div><div class="v">2,867<small> レース</small></div></div>
+          <div class="st"><div class="l">三連単的中率</div><div class="v">21.0<small> %</small></div></div>
+          <div class="st"><div class="l">回収率</div><div class="v">72.0<small> %</small></div></div>
+        </div>
+        <a class="go-main" href="keirin.html">競輪トップへ →</a>
+        <div class="subs">
+          <a href="gp2026.html">KEIRINグランプリ2026特集</a>
+          <a href="riders.html">選手データ</a>
+          <a href="venues-keirin.html">場別データ</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="sport-card s-auto">
+      <a class="ph" href="autorace.html"><img src="banner-autorace.webp" alt="オートレースのイメージ"></a>
+      <div class="body">
+        <h3><span class="en">AUTO RACE</span>オートレース</h3>
+        <p class="desc">4つ目の競技として検証を開始。試走タイムを軸にした予想と、毎日の答え合わせを公開しています。</p>
+        <div class="stats">
+          <div class="st"><div class="l">累計検証</div><div class="v">243<small> レース</small></div></div>
+          <div class="st"><div class="l">三連単的中率</div><div class="v">2.5<small> %</small></div></div>
+          <div class="st"><div class="l">回収率</div><div class="v">46.2<small> %</small></div></div>
+        </div>
+        <a class="go-main" href="autorace.html">オートレーストップへ →</a>
+      </div>
+    </article>
+
+  </div>
+  <p class="note-small" style="margin-top:12px">※ 看板数字は2026年12月15日時点の累計（出典：当サイトの検証集計 panels.json）。日々の最新値は各競技のトップページで更新しています。</p>
+</section>
+
+<section>
+  <h2>特集</h2>
+  <div class="links">
+    <a class="link-card" href="gp2026.html"><span class="t">KEIRINグランプリ2026特集</span><div class="d">12月30日・いわき平。出場9名の顔ぶれとバンク特性をまとめています。</div><span class="arrow">特集ページへ →</span></a>
+    <a class="link-card" href="boat-gp2026.html"><span class="t">SG第41回グランプリ特集（大村）</span><div class="d">12月15日〜20日・大村。出場18名と大村の場別データで展望します。</div><span class="arrow">特集ページへ →</span></a>
+    <a class="link-card" href="arima2026.html"><span class="t">有馬記念2026特集</span><div class="d">12月27日・中山。騎手と馬のコンビごとに戦績と血統を特集します。</div><span class="arrow">特集ページへ →</span></a>
+  </div>
+</section>
+
+<section>
+  <h2>選手データ・場別データ</h2>
+  <div class="links">
+    <a class="link-card" href="riders.html"><span class="t">競輪 選手データ</span><div class="d">GP出場選手、S級競走得点トップ10、注目のA級選手などを週次更新。</div><span class="arrow">選手データへ →</span></a>
+    <a class="link-card" href="boat-riders.html"><span class="t">競艇 選手データ</span><div class="d">GP出場圏内の選手、全国勝率トップ10、注目のA1・女子選手を週次更新。</div><span class="arrow">選手データへ →</span></a>
+    <a class="link-card" href="venues-boat.html"><span class="t">競艇 場別データ</span><div class="d">24場のコース別成績・決まり手・配当傾向。場ごとの専用ページもあります。</div><span class="arrow">場別データへ →</span></a>
+    <a class="link-card" href="venues-keirin.html"><span class="t">競輪 場別データ</span><div class="d">全国43競輪場のバンク情報と、場別「荒れ度」集計への入口です。</div><span class="arrow">場別データへ →</span></a>
+  </div>
+</section>
+
+<section>
+  <div class="panel">
+    <p><b>この検証について</b></p>
+    <p class="note-small">AI研究部は、AIに公営競技の予想をさせ、その結果をすべて検証・公開する実験プロジェクトです。予想は検証のための記録であり、購入の推奨ではありません。的中率・回収率は外れたレースも含めた全レースの集計で、都合の悪い数字もそのまま出しています。</p>
+  </div>
+</section>
+
+<footer>
+  <p><a href="https://ai-kenkyubu.com/portal/">AI研究部ポータル</a> ｜ <a href="https://ai-kenkyubu.com/privacy.html">プライバシーポリシー</a></p>
+  <p style="margin-top:6px">AI研究部 予想検証ラボ</p>
+</footer>
+
+</div>
+</body>
+</html>
