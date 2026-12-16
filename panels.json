@@ -1,30 +1,29 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "stats": {
-  "hpVisitors": 13,
-  "noteViews": 56,
-  "followers": 71,
-  "date": "2026-12-15"
+  "hpVisitors": 66,
+  "noteViews": 107,
+  "followers": 81,
+  "date": "2026-12-16"
  },
  "results": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "keirin": {
-   "races": 79,
-   "trifectaHits": 20,
-   "exactaHits": 36,
-   "returnRate": 72.9,
-   "simPnl": -17860,
-   "returnRateDiff": 40.3,
+   "races": 72,
+   "trifectaHits": 13,
+   "exactaHits": 34,
+   "returnRate": 60.7,
+   "simPnl": -25210,
+   "returnRateDiff": -12.2,
    "cumulative": {
-    "races": 2867,
-    "trifectaHits": 602,
-    "exactaHits": 1102,
-    "returnRate": 72.0,
-    "simPnl": -693400,
-    "totalRaces": 2867
+    "races": 2939,
+    "trifectaHits": 615,
+    "exactaHits": 1136,
+    "returnRate": 71.7,
+    "simPnl": -718610,
+    "totalRaces": 2939
    },
    "trend": [
-    60.9,
     137.8,
     58.9,
     84.0,
@@ -37,27 +36,27 @@
     80.1,
     75.1,
     32.6,
-    72.9
+    72.9,
+    60.7
    ]
   },
   "boat": {
-   "date": "2026-12-14",
-   "races": 168,
-   "trifectaHits": 43,
-   "exactaHits": 71,
-   "returnRate": 69.6,
-   "simPnl": -50760,
-   "returnRateDiff": 4.6,
+   "date": "2026-12-15",
+   "races": 144,
+   "trifectaHits": 31,
+   "exactaHits": 67,
+   "returnRate": 78.7,
+   "simPnl": -30480,
+   "returnRateDiff": 9.1,
    "cumulative": {
-    "races": 3630,
-    "trifectaHits": 745,
-    "exactaHits": 1385,
-    "returnRate": 72.5,
-    "simPnl": -987830,
-    "totalRaces": 3630
+    "races": 3774,
+    "trifectaHits": 776,
+    "exactaHits": 1452,
+    "returnRate": 72.8,
+    "simPnl": -1018310,
+    "totalRaces": 3774
    },
    "trend": [
-    61.0,
     64.5,
     62.4,
     62.5,
@@ -70,24 +69,25 @@
     95.2,
     63.6,
     65.0,
-    69.6
+    69.6,
+    78.7
    ]
   },
   "autorace": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "races": 20,
-   "trifectaHits": 0,
-   "exactaHits": 0,
-   "returnRate": 0.0,
-   "simPnl": -18000,
-   "returnRateDiff": -188.1,
+   "trifectaHits": 1,
+   "exactaHits": 2,
+   "returnRate": 265.2,
+   "simPnl": 29070,
+   "returnRateDiff": 265.2,
    "cumulative": {
-    "races": 243,
-    "trifectaHits": 6,
-    "exactaHits": 14,
-    "returnRate": 46.2,
-    "simPnl": -118240,
-    "totalRaces": 243
+    "races": 263,
+    "trifectaHits": 7,
+    "exactaHits": 16,
+    "returnRate": 62.4,
+    "simPnl": -89170,
+    "totalRaces": 263
    },
    "trend": [
     7.2,
@@ -101,7 +101,8 @@
     89.5,
     6.3,
     188.1,
-    0.0
+    0.0,
+    265.2
    ]
   },
   "horses": {
