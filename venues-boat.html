@@ -74,6 +74,10 @@
   .secbody{padding-top:14px}
   .secbody > h2{margin-top:28px}
 
+
+  .venav{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+  .venav a{background:var(--panel2,#111a3d);border:1px solid var(--line,#23305e);border-radius:999px;padding:5px 13px;text-decoration:none;font-size:.9rem}
+  .venav span.cur{background:var(--cyan,#22d3ee);color:#070b1a;border:1px solid var(--cyan,#22d3ee);border-radius:999px;padding:5px 13px;font-size:.9rem;font-weight:700}
 </style>
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#0b0f1a">
@@ -93,6 +97,16 @@
     <div class="panel">
       <p><strong>このページの統計について</strong></p>
       <p class="note-small" style="margin-top:6px">場別統計は当サイトの検証データから実際に計算した値です。競艇は2026年11月21日〜23日（全492レース）が対象で、まだサンプルが少ない場もあります。対象期間に開催がなかった場は「データ蓄積中」と表示しています。数字は検証の記録であり、的中や利益を約束するものではありません。水質などの固定情報は公表資料をもとに数値・事実のみを記載しています。</p>
+    </div>
+  </section>
+
+
+  <section id="venue-pages">
+    <h2>場別データページ（全24場・公式成績1年分）</h2>
+    <div class="panel">
+      <p>2025年12月1日〜2026年11月30日の公式成績56,137レースから集計した、場ごとの専用ページです。コース別勝率・決まり手・配当と荒れ度・当サイトの検証成績を掲載しています。下の一覧（当サイトの検証3日分の数字）より母数が大きいので、場の傾向を見るならこちらが確かです。</p>
+      <div class="venav"><a href="boat-venue-kiryu.html">桐生</a><a href="boat-venue-toda.html">戸田</a><a href="boat-venue-edogawa.html">江戸川</a><a href="boat-venue-heiwajima.html">平和島</a><a href="boat-venue-tamagawa.html">多摩川</a><a href="boat-venue-hamanako.html">浜名湖</a><a href="boat-venue-gamagori.html">蒲郡</a><a href="boat-venue-tokoname.html">常滑</a><a href="boat-venue-tsu.html">津</a><a href="boat-venue-mikuni.html">三国</a><a href="boat-venue-biwako.html">びわこ</a><a href="boat-venue-suminoe.html">住之江</a><a href="boat-venue-amagasaki.html">尼崎</a><a href="boat-venue-naruto.html">鳴門</a><a href="boat-venue-marugame.html">丸亀</a><a href="boat-venue-kojima.html">児島</a><a href="boat-venue-miyajima.html">宮島</a><a href="boat-venue-tokuyama.html">徳山</a><a href="boat-venue-shimonoseki.html">下関</a><a href="boat-venue-wakamatsu.html">若松</a><a href="boat-venue-ashiya.html">芦屋</a><a href="boat-venue-fukuoka.html">福岡</a><a href="boat-venue-karatsu.html">唐津</a><a href="boat-venue-omura.html">大村</a></div>
+      <p class="note-small" style="margin-top:10px">1コース勝率は下関61.9%が最も高く、戸田41.6%が最も低い水準でした。万舟率の1位は児島19.2%です。同じ集計の元データは<a href="data.html">公開データセット</a>でも公開しています。</p>
     </div>
   </section>
 
@@ -276,6 +290,5 @@
   openFromHash();
 })();
 </script>
-<div style="margin:16px 0;padding:12px;border:1px solid #2a3550;border-radius:8px">場別データページ: <a href="boat-venue-omura.html">大村</a> / <a href="boat-venue-toda.html">戸田</a> / <a href="boat-venue-edogawa.html">江戸川</a></div>
 </body>
 </html>

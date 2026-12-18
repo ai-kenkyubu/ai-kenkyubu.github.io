@@ -40,7 +40,7 @@
   .ic{width:1.05em;height:1.05em;vertical-align:-.17em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
   img{max-width:100%}
   html,body{overflow-x:clip}
-  @media(max-width:640px){ h1{font-size:1.4rem} h2{font-size:1.15rem} table{font-size:13px} }
+  @media(max-width:640px){ h1{font-size:1.4rem} h2{font-size:1.15rem} table{font-size:13px} .panel{padding:14px} th,td{padding:7px 4px} th,td.num,th.num{white-space:normal} }
   .big-nums{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px}
   .big-num{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 18px;flex:1;min-width:180px}
   .big-num .label{color:var(--muted);font-size:.85rem}
@@ -56,6 +56,10 @@
   .relcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
   .relcard a{font-weight:700;text-decoration:none}
   .relcard p{color:var(--muted);font-size:.88rem;margin-top:4px}
+
+  .venav{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+  .venav a{background:var(--panel2,#111a3d);border:1px solid var(--line,#23305e);border-radius:999px;padding:5px 13px;text-decoration:none;font-size:.9rem}
+  .venav span.cur{background:var(--cyan,#22d3ee);color:#070b1a;border:1px solid var(--cyan,#22d3ee);border-radius:999px;padding:5px 13px;font-size:.9rem;font-weight:700}
 </style>
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#0b0f1a">
@@ -211,6 +215,10 @@
       <div class="relcard"><a href="boat.html">競艇トップ（予想・検証）</a><p>毎日の予想と検証結果はこちら。</p></div>
       <div class="relcard"><a href="boat-venue-omura.html">ボートレース大村の特徴とデータ</a><p>1コース勝率61.3%・三連単平均配当6,700円。</p></div>
       <div class="relcard"><a href="boat-venue-edogawa.html">ボートレース江戸川の特徴とデータ</a><p>1コース勝率46.4%・三連単平均配当7,826円。</p></div>
+    </div>
+    <div class="panel" style="margin-top:14px">
+      <p><strong>場別データページ（全24場）</strong></p>
+      <div class="venav"><a href="boat-venue-kiryu.html">桐生</a><span class="cur">戸田</span><a href="boat-venue-edogawa.html">江戸川</a><a href="boat-venue-heiwajima.html">平和島</a><a href="boat-venue-tamagawa.html">多摩川</a><a href="boat-venue-hamanako.html">浜名湖</a><a href="boat-venue-gamagori.html">蒲郡</a><a href="boat-venue-tokoname.html">常滑</a><a href="boat-venue-tsu.html">津</a><a href="boat-venue-mikuni.html">三国</a><a href="boat-venue-biwako.html">びわこ</a><a href="boat-venue-suminoe.html">住之江</a><a href="boat-venue-amagasaki.html">尼崎</a><a href="boat-venue-naruto.html">鳴門</a><a href="boat-venue-marugame.html">丸亀</a><a href="boat-venue-kojima.html">児島</a><a href="boat-venue-miyajima.html">宮島</a><a href="boat-venue-tokuyama.html">徳山</a><a href="boat-venue-shimonoseki.html">下関</a><a href="boat-venue-wakamatsu.html">若松</a><a href="boat-venue-ashiya.html">芦屋</a><a href="boat-venue-fukuoka.html">福岡</a><a href="boat-venue-karatsu.html">唐津</a><a href="boat-venue-omura.html">大村</a></div>
     </div>
   </section>
 

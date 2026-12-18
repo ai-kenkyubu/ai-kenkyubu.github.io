@@ -12,6 +12,42 @@
 <meta property="og:url" content="https://ai-kenkyubu.com/data.html">
 <meta property="og:image" content="https://ai-kenkyubu.com/banner.webp">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "競艇（ボートレース）場別統計｜全24場・56,137レース",
+  "description": "AI研究部がボートレース公式成績1年分を場ごとに集計したデータセット。全24場と全国計について、コース別成績（1〜6コースの勝率・2連対率・3連対率）、決まり手分布、三連単の平均配当・中央値、万舟率を収録しています。出典を明記すれば商用・非商用を問わず無料で利用できます。",
+  "url": "https://ai-kenkyubu.com/data.html",
+  "creator": {
+    "@type": "Organization",
+    "name": "AI研究部",
+    "url": "https://ai-kenkyubu.com/"
+  },
+  "temporalCoverage": "2025-12-01/2026-11-30",
+  "spatialCoverage": "日本のボートレース全24場",
+  "isAccessibleForFree": true,
+  "conditionsOfAccess": "出典を明記すれば、商用・非商用を問わず無料で利用できます。再配布も出典明記で可能です。",
+  "measurementTechnique": "ボートレース公式成績のうち勝者（1着）が確定した56,137レース（不成立・中止等を除く）を対象に、各率の分母をその場の対象レース数として集計。進入コースは本番の進入コース。",
+  "variableMeasured": ["レース数", "コース別勝率", "コース別2連対率", "コース別3連対率", "決まり手分布", "三連単平均配当", "三連単中央値", "万舟率"],
+  "keywords": ["競艇", "ボートレース", "場別統計", "1コース勝率", "三連単", "万舟率", "オープンデータ"],
+  "inLanguage": "ja",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "boat-venue-stats.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://ai-kenkyubu.com/data/boat-venue-stats.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "boat-venue-stats.json",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://ai-kenkyubu.com/data/boat-venue-stats.json"
+    }
+  ]
+}
+</script>
 <style>
   :root{
     --bg:#070b1a; --panel:#0e1530; --panel2:#111a3d;
