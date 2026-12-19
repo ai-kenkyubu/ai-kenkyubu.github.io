@@ -6,12 +6,6 @@
 <title>公営競技 予想検証ポータル｜AI研究部 予想検証ラボ</title>
 <meta name="description" content="AI研究部の公営競技の入口。競馬・競艇・競輪・オートレースの4競技について、AI予想の全レース検証（的中率・回収率）を数字のまま公開しています。競技ごとの入口はこちらから。">
 <link rel="canonical" href="https://ai-kenkyubu.com/racing.html">
-<meta property="og:title" content="公営競技 予想検証ポータル｜AI研究部 予想検証ラボ">
-<meta property="og:description" content="競馬・競艇・競輪・オートレースの4競技、AI予想の検証記録を数字のまま公開。競技ごとの入口ポータルです。">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://ai-kenkyubu.com/racing.html">
-<meta property="og:image" content="https://ai-kenkyubu.com/hero-racing.webp">
-<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{
 --bg:#070b1a; --panel:#0e1530; --panel2:#111a3d;
@@ -90,7 +84,59 @@ h2{font-size:1.18rem}
 .sport-card .ph img{height:140px}
 .stats .st .v{font-size:1.05rem}
 }
+
+  /* 場別ページへのナビ（2026-12-19。場別ページ側の .venav と同じ見た目） */
+  .venav{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .venav a{background:var(--panel2,#111a3d);border:1px solid var(--line,#23305e);border-radius:999px;padding:5px 13px;text-decoration:none;font-size:.9rem;color:var(--cyan,#22d3ee)}
+  .venav a:hover{border-color:var(--cyan,#22d3ee)}
 </style>
+<!--HP_META_START hash=9ba5318d140aafd1 modified=2026-12-20 -->
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:title" content="公営競技 予想検証ポータル｜AI研究部 予想検証ラボ">
+<meta property="og:description" content="AI研究部の公営競技の入口。競馬・競艇・競輪・オートレースの4競技について、AI予想の全レース検証（的中率・回収率）を数字のまま公開しています。競技ごとの入口はこちらから。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-kenkyubu.com/racing.html">
+<meta property="og:site_name" content="AI研究部">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://ai-kenkyubu.com/hero-racing.webp">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="628">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai-kenkyubu.com/hero-racing.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://ai-kenkyubu.com/racing.html",
+  "description": "AI研究部の公営競技の入口。競馬・競艇・競輪・オートレースの4競技について、AI予想の全レース検証（的中率・回収率）を数字のまま公開しています。競技ごとの入口はこちらから。",
+  "inLanguage": "ja",
+  "image": [
+    "https://ai-kenkyubu.com/hero-racing.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "AI研究部",
+    "url": "https://ai-kenkyubu.com/portal/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AI研究部",
+    "url": "https://ai-kenkyubu.com/portal/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ai-kenkyubu.com/portal/assets/logo.webp"
+    }
+  },
+  "name": "公営競技 予想検証ポータル｜AI研究部 予想検証ラボ",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "AI研究部",
+    "url": "https://ai-kenkyubu.com/portal/"
+  },
+  "dateModified": "2026-12-20"
+}
+</script>
+<!--HP_META_END-->
 </head>
 <body>
 <div class="wrap">
@@ -158,8 +204,8 @@ h2{font-size:1.18rem}
         <h3><span class="en">BOAT RACE</span>競艇</h3>
         <p class="desc">全レースの予想と検証を毎日公開。ダッシュボード、選手データ、24場の場別データはこちら。グランプリ開催中は特集ページで追います。</p>
         <div class="stats">
-          <div class="st"><div class="l">累計検証</div><div class="v">3,942<small> レース</small></div></div>
-          <div class="st"><div class="l">三連単的中率</div><div class="v">20.6<small> %</small></div></div>
+          <div class="st"><div class="l">累計検証</div><div class="v">4,253<small> レース</small></div></div>
+          <div class="st"><div class="l">三連単的中率</div><div class="v">21.1<small> %</small></div></div>
           <div class="st"><div class="l">回収率</div><div class="v">72.6<small> %</small></div></div>
         </div>
         <a class="go-main" href="boat.html">競艇トップへ →</a>
@@ -177,9 +223,9 @@ h2{font-size:1.18rem}
         <h3><span class="en">KEIRIN</span>競輪</h3>
         <p class="desc">全レースの予想と検証を毎日公開。ダッシュボード、選手データ、競輪場データ、KEIRINグランプリ2026特集はこちら。</p>
         <div class="stats">
-          <div class="st"><div class="l">累計検証</div><div class="v">3,059<small> レース</small></div></div>
-          <div class="st"><div class="l">三連単的中率</div><div class="v">20.8<small> %</small></div></div>
-          <div class="st"><div class="l">回収率</div><div class="v">71.3<small> %</small></div></div>
+          <div class="st"><div class="l">累計検証</div><div class="v">3,131<small> レース</small></div></div>
+          <div class="st"><div class="l">三連単的中率</div><div class="v">20.7<small> %</small></div></div>
+          <div class="st"><div class="l">回収率</div><div class="v">71.0<small> %</small></div></div>
         </div>
         <a class="go-main" href="keirin.html">競輪トップへ →</a>
         <div class="subs">
@@ -196,16 +242,16 @@ h2{font-size:1.18rem}
         <h3><span class="en">AUTO RACE</span>オートレース</h3>
         <p class="desc">4つ目の競技として検証を開始。試走タイムを軸にした予想と、毎日の答え合わせを公開しています。</p>
         <div class="stats">
-          <div class="st"><div class="l">累計検証</div><div class="v">303<small> レース</small></div></div>
-          <div class="st"><div class="l">三連単的中率</div><div class="v">4.6<small> %</small></div></div>
-          <div class="st"><div class="l">回収率</div><div class="v">60.4<small> %</small></div></div>
+          <div class="st"><div class="l">累計検証</div><div class="v">323<small> レース</small></div></div>
+          <div class="st"><div class="l">三連単的中率</div><div class="v">5.9<small> %</small></div></div>
+          <div class="st"><div class="l">回収率</div><div class="v">69.3<small> %</small></div></div>
         </div>
         <a class="go-main" href="autorace.html">オートレーストップへ →</a>
       </div>
     </article>
 
   </div>
-  <p class="note-small" style="margin-top:12px">※ 看板数字は2026年の通算累計（12月18日のルール改定で区切る前の分も含む。競輪・オートレースは12月18日時点、競艇は12月16日時点、競馬は12月13日時点。出典：当サイトの検証集計）。日々の最新値は各競技のトップページで更新しています。</p>
+  <p class="note-small" style="margin-top:12px">※ 看板数字は2026年の通算累計（12月18日のルール改定で区切る前の分も含む。競輪・オートレースは12月19日時点、競艇は12月18日時点、競馬は12月13日時点。出典：当サイトの検証集計）。日々の最新値は各競技のトップページで更新しています。</p>
 </section>
 
 <section>
@@ -220,12 +266,30 @@ h2{font-size:1.18rem}
 <section>
   <h2>選手データ・場別データ</h2>
   <div class="links">
-    <a class="link-card" href="riders.html"><span class="t">競輪 選手データ</span><div class="d">GP出場選手、S級競走得点トップ10、注目のA級選手などを週次更新。</div><span class="arrow">選手データへ →</span></a>
-    <a class="link-card" href="boat-riders.html"><span class="t">競艇 選手データ</span><div class="d">GP出場圏内の選手、全国勝率トップ10、注目のA1・女子選手を週次更新。</div><span class="arrow">選手データへ →</span></a>
+    <a class="link-card" href="riders.html"><span class="t">競輪 選手データ</span><div class="d">KEIRINグランプリ出場決定選手（JKA発表）。</div><span class="arrow">選手データへ →</span></a>
+    <a class="link-card" href="boat-riders.html"><span class="t">競艇 選手データ</span><div class="d">ボートレースグランプリ出場決定選手。</div><span class="arrow">選手データへ →</span></a>
     <a class="link-card" href="venues-boat.html"><span class="t">競艇 場別データ</span><div class="d">24場のコース別成績・決まり手・配当傾向。場ごとの専用ページもあります。</div><span class="arrow">場別データへ →</span></a>
-    <a class="link-card" href="venues-keirin.html"><span class="t">競輪 場別データ</span><div class="d">全国43競輪場のバンク情報と、場別「荒れ度」集計への入口です。</div><span class="arrow">場別データへ →</span></a>
+    <a class="link-card" href="venues-keirin.html"><span class="t">競輪 場別データ</span><div class="d">全国43競輪場のバンク情報と、開催のあった40場の場別ページ・「荒れ度」集計への入口です。</div><span class="arrow">場別データへ →</span></a>
   </div>
 </section>
+
+<!--VENAV_START-->
+<section id="venue-pages">
+  <h2>場別データページ ― 競艇24場・競輪40場</h2>
+  <div class="panel">
+    <p><strong>競艇（全24場・公式成績1年分）</strong></p>
+    <p class="note-small" style="margin-top:6px">2025年12月1日〜2026年11月30日の公式成績56,137レースから集計した、場ごとの専用ページです。コース別勝率・決まり手・配当と荒れ度・当サイトの検証成績を掲載しています。1コース勝率は下関61.9%が最も高く、戸田41.6%が最も低い水準でした。</p>
+    <div class="venav"><a href="boat-venue-kiryu.html">桐生</a><a href="boat-venue-toda.html">戸田</a><a href="boat-venue-edogawa.html">江戸川</a><a href="boat-venue-heiwajima.html">平和島</a><a href="boat-venue-tamagawa.html">多摩川</a><a href="boat-venue-hamanako.html">浜名湖</a><a href="boat-venue-gamagori.html">蒲郡</a><a href="boat-venue-tokoname.html">常滑</a><a href="boat-venue-tsu.html">津</a><a href="boat-venue-mikuni.html">三国</a><a href="boat-venue-biwako.html">びわこ</a><a href="boat-venue-suminoe.html">住之江</a><a href="boat-venue-amagasaki.html">尼崎</a><a href="boat-venue-naruto.html">鳴門</a><a href="boat-venue-marugame.html">丸亀</a><a href="boat-venue-kojima.html">児島</a><a href="boat-venue-miyajima.html">宮島</a><a href="boat-venue-tokuyama.html">徳山</a><a href="boat-venue-shimonoseki.html">下関</a><a href="boat-venue-wakamatsu.html">若松</a><a href="boat-venue-ashiya.html">芦屋</a><a href="boat-venue-fukuoka.html">福岡</a><a href="boat-venue-karatsu.html">唐津</a><a href="boat-venue-omura.html">大村</a></div>
+    <p class="note-small" style="margin-top:10px">横並びの比較は<a href="venues-boat.html">競艇場データ一覧</a>と<a href="boat-1course.html">場別1コース勝率ランキング</a>へ。</p>
+  </div>
+  <div class="panel" style="margin-top:14px">
+    <p><strong>競輪（開催のあった40場・公式結果27,822レース）</strong></p>
+    <p class="note-small" style="margin-top:6px">2025年11月28日〜2026年12月3日のKEIRIN.JP公式結果27,822レースから集計した、場ごとの専用ページです。バンク仕様・決まり手の分布・配当と荒れ度・当サイトの検証成績を掲載しています。荒れ度の1位は大宮（万車券率32.8%）、最も荒れなかったのは広島（万車券率23.0%）でした。この期間に開催のなかった千葉・京都向日町・高松は、数字が作れないのでページを作っていません。</p>
+    <div class="venav"><a href="keirin-venue-hakodate.html">函館</a><a href="keirin-venue-aomori.html">青森</a><a href="keirin-venue-iwakitaira.html">いわき平</a><a href="keirin-venue-yahiko.html">弥彦</a><a href="keirin-venue-maebashi.html">前橋</a><a href="keirin-venue-toride.html">取手</a><a href="keirin-venue-utsunomiya.html">宇都宮</a><a href="keirin-venue-omiya.html">大宮</a><a href="keirin-venue-seibuen.html">西武園</a><a href="keirin-venue-keiokaku.html">京王閣</a><a href="keirin-venue-tachikawa.html">立川</a><a href="keirin-venue-matsudo.html">松戸</a><a href="keirin-venue-kawasaki.html">川崎</a><a href="keirin-venue-hiratsuka.html">平塚</a><a href="keirin-venue-odawara.html">小田原</a><a href="keirin-venue-ito.html">伊東</a><a href="keirin-venue-shizuoka.html">静岡</a><a href="keirin-venue-nagoya.html">名古屋</a><a href="keirin-venue-gifu.html">岐阜</a><a href="keirin-venue-ogaki.html">大垣</a><a href="keirin-venue-toyohashi.html">豊橋</a><a href="keirin-venue-toyama.html">富山</a><a href="keirin-venue-matsusaka.html">松阪</a><a href="keirin-venue-yokkaichi.html">四日市</a><a href="keirin-venue-fukui.html">福井</a><a href="keirin-venue-nara.html">奈良</a><a href="keirin-venue-wakayama.html">和歌山</a><a href="keirin-venue-kishiwada.html">岸和田</a><a href="keirin-venue-tamano.html">玉野</a><a href="keirin-venue-hiroshima.html">広島</a><a href="keirin-venue-hofu.html">防府</a><a href="keirin-venue-komatsushima.html">小松島</a><a href="keirin-venue-kochi.html">高知</a><a href="keirin-venue-matsuyama.html">松山</a><a href="keirin-venue-kokura.html">小倉</a><a href="keirin-venue-kurume.html">久留米</a><a href="keirin-venue-takeo.html">武雄</a><a href="keirin-venue-sasebo.html">佐世保</a><a href="keirin-venue-beppu.html">別府</a><a href="keirin-venue-kumamoto.html">熊本</a></div>
+    <p class="note-small" style="margin-top:10px">横並びの比較は<a href="venues-keirin.html">競輪場データ一覧（全国43場のバンク情報）</a>と<a href="keirin-venue-rough.html">場別「荒れ度」ランキング</a>へ。競輪と競艇をまとめた入口は<a href="venues.html">競輪場・競艇場データ</a>です。数字は検証の記録で、買い推奨ではありません。</p>
+  </div>
+</section>
+<!--VENAV_END-->
 
 <section>
   <div class="panel">
@@ -322,5 +386,6 @@ h2{font-size:1.18rem}
 </footer>
 
 </div>
+<!--HP_AGE_START--><p style="text-align:center;font-size:.85rem;opacity:.75;margin:24px 16px 32px;line-height:1.7">20歳未満の方は投票券を購入できません。当サイトは公式ではなく、AI研究部の予想と検証の記録です。予想の販売や買い推奨はしていません。</p><!--HP_AGE_END-->
 </body>
 </html>

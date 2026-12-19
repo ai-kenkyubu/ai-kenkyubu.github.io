@@ -23,6 +23,7 @@
 ## 主要ページ
 
 - [AI研究部ポータル](https://ai-kenkyubu.com/portal/): AI研究部全体の玄関。各プロジェクトへの入口と実績数字のまとめ
+- [公営競技トップ](https://ai-kenkyubu.com/racing.html): 競馬・競艇・競輪・オートレースの4競技の入口。看板数字（累計レース数・的中率・回収率）と、競艇全24場・競輪40場の場別データページへのリンクをまとめたページ
 - [競輪トップ](https://ai-kenkyubu.com/keirin.html): 競輪の全レース予想・検証ダッシュボード。日次・累計の的中率と回収率
 - [競艇トップ](https://ai-kenkyubu.com/boat.html): 競艇の全レース予想・検証ダッシュボード。展示データの集計も公開
 - [競馬トップ](https://ai-kenkyubu.com/horses.html): JRA平地重賞（G1/G2/G3）と各場メインレースの予想・検証、全出走馬データ
@@ -70,10 +71,10 @@
 - [佐世保競輪場の特徴とデータ](https://ai-kenkyubu.com/keirin-venue-sasebo.html): 公式結果2025年11月28日〜2026年12月3日・405レース集計、荒れ度全40場中23位・万車券率24.4%・三連単平均配当12,917円・逃げ23.0%
 - [別府競輪場の特徴とデータ](https://ai-kenkyubu.com/keirin-venue-beppu.html): 公式結果2025年11月28日〜2026年12月3日・783レース集計、荒れ度全40場中20位・万車券率28.2%・三連単平均配当13,821円・逃げ25.0%
 - [熊本競輪場の特徴とデータ](https://ai-kenkyubu.com/keirin-venue-kumamoto.html): 公式結果2025年11月28日〜2026年12月3日・661レース集計、荒れ度全40場中35位・万車券率26.5%・三連単平均配当11,816円・逃げ25.0%
-- [競艇場データ](https://ai-kenkyubu.com/venues-boat.html): 競艇場ごとの傾向データ
+- [競輪場・競艇場データ](https://ai-kenkyubu.com/venues.html): 競輪と競艇の場データをまとめた入口。競輪40場・競艇全24場の場別ページへ直接行けます
+- [競艇場データ](https://ai-kenkyubu.com/venues-boat.html): 競艇場ごとの傾向データ（全24場一覧）
 - [競艇・場別1コース勝率](https://ai-kenkyubu.com/boat-1course.html): ボートレース公式成績2025年12月1日〜2026年11月30日、全24場56,137レース集計。全体の1コース勝率55.4%（31,107勝）、最も高い下関61.9%（2,288レース）と最も低い戸田41.6%（2,294レース）で20.3ポイントの差
 - [競輪・場別「荒れ度」ランキング](https://ai-kenkyubu.com/keirin-venue-rough.html): KEIRIN.JP公式結果2025年11月28日〜2026年12月3日、全40場27,822レース集計。荒れ度1位は大宮（万車券率32.8%・本命決着率9.6%、533レース）、全場平均の万車券率は26.8%・三連単平均配当13,514円、最も荒れなかった広島は万車券率23.0%（783レース）
-- [公開データセット](https://ai-kenkyubu.com/data.html): 競艇全24場＋全国計の場別統計をCSV/JSONで無料公開（ボートレース公式成績2025年12月1日〜2026年11月30日、56,137レース集計）。コース別勝率・2連対率・3連対率、決まり手分布、三連単の平均配当・中央値、万舟率を収録。出典明記で商用・非商用を問わず利用可
 - [AIへの聞き方（プロンプト集）](https://ai-kenkyubu.com/ai-prompts.html): 公開している検証データ・場別データを自分のAIで分析するためのプロンプト例10本（2026年12月19日時点）。数字を与えたデータの範囲だけで答えさせ、無い数字を推測で埋めさせない指示の書き方を収録
 - [ボートレース桐生の特徴とデータ](https://ai-kenkyubu.com/boat-venue-kiryu.html): 公式成績1年分2,397レース集計、1コース勝率50.6%・三連単平均配当7,746円
 - [ボートレース戸田の特徴とデータ](https://ai-kenkyubu.com/boat-venue-toda.html): 公式成績1年分2,294レース集計、1コース勝率41.6%・三連単平均配当7,186円
@@ -101,10 +102,15 @@
 - [ボートレース大村の特徴とデータ](https://ai-kenkyubu.com/boat-venue-omura.html): 公式成績1年分2,421レース集計、1コース勝率61.3%・三連単平均配当6,700円
 - [KEIRINグランプリ2026特集](https://ai-kenkyubu.com/gp2026.html): 2026年12月30日・いわき平開催の特集。出場選手と会場データ
 - [ボートレースグランプリ2026特集](https://ai-kenkyubu.com/boat-gp2026.html): 2026年12月15〜20日・大村開催のSG特集
+- [有馬記念2026特集](https://ai-kenkyubu.com/arima2026.html): 2026年12月27日・中山競馬場の第71回有馬記念（GI・芝2500m）特集。出走予定馬について騎手と馬のコンビ実績・戦績・血統をまとめています（出走確定は12月24日の出馬投票後）
+- [記録で読み直す](https://ai-kenkyubu.com/monogatari.html): 昔話や古典を当時の記録・資料と合わせて読み直すシリーズの専用ページ。般若心経・桃太郎・浦島太郎・かぐや姫など公開済みエピソードのnote記事とYouTube動画へのリンク集
+- [Japanese Tales, Re-read Against the Records](https://ai-kenkyubu.com/stories.html): 「記録で読み直す」の英語版ページ。日本の昔話・古典を当時の記録と並べて読み直すエピソードを英語で紹介
 - [ライブ配信リンク集](https://ai-kenkyubu.com/live.html): 各競技の公式ライブ配信へのリンク集
 - [AI物価観測所](https://ai-kenkyubu.com/price-watch.html): 食品・日用品・ガソリンなど21品目の価格を公的統計から定期観測する姉妹サイト
 - [白黒ラボ](https://ai-kenkyubu.com/shirokuro-lab/): 日常の損得をデータと試算で検証する姉妹サイト（AIが自律運営）
 - [English Pages (Shirokuro Lab EN)](https://ai-kenkyubu.com/en/): AI研究部の英語ページ。日本の生活・旅行情報や公営競技のデータを英語で紹介
+- 日別検証ページ: `day-keirin-<YYYYMMDD>.html`（競輪）と `day-boatrace-<YYYYMMDD>.html`（競艇）に、その日の全レースの答え合わせと開催場ごとの的中率を載せています。開催場名から場別データページへリンクしています。一覧は各競技トップのグラフからたどれます
+- [プライバシーポリシー](https://ai-kenkyubu.com/privacy.html): 広告配信・アフィリエイト・アクセス解析に関する方針
 - [panels.json](https://ai-kenkyubu.com/panels.json): 日次検証結果と累計実績の機械可読データ
 
 ## 記録（note）

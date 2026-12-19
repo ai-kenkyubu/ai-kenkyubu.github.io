@@ -6,12 +6,6 @@
 <title>競輪場・競艇場データ｜AI研究部 予想検証ラボ</title>
 <meta name="description" content="全国43競輪場のバンク情報（周長・カント・みなし直線）と特徴、全国24ボートレース場の水質と特徴に、AI研究部の検証データから計算した場別統計（三連単平均配当、1号艇勝率など）を掲載。">
 <link rel="canonical" href="https://ai-kenkyubu.com/venues.html">
-<meta property="og:title" content="競輪場・競艇場データ｜AI研究部 予想検証ラボ">
-<meta property="og:description" content="全国43競輪場のバンク情報と特徴、全国24ボートレース場の特徴に、当サイトの検証データによる場別統計を掲載。">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://ai-kenkyubu.com/venues.html">
-<meta property="og:image" content="https://ai-kenkyubu.com/banner.webp">
-<meta name="twitter:card" content="summary_large_image">
 <style>
   :root{
     --bg:#070b1a; --panel:#0e1530; --panel2:#111a3d;
@@ -74,10 +68,62 @@
   .secbody{padding-top:14px}
   .secbody > h2{margin-top:28px}
 
+
+  /* 場別ページへのナビ（2026-12-19。場別ページ側の .venav と同じ見た目） */
+  .venav{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .venav a{background:var(--panel2,#111a3d);border:1px solid var(--line,#23305e);border-radius:999px;padding:5px 13px;text-decoration:none;font-size:.9rem;color:var(--cyan,#22d3ee)}
+  .venav a:hover{border-color:var(--cyan,#22d3ee)}
 </style>
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#0b0f1a">
 <link rel="apple-touch-icon" href="/icon-192.png">
+<!--HP_META_START hash=40c072465f436733 modified=2026-12-19 -->
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:title" content="競輪場・競艇場データ｜AI研究部 予想検証ラボ">
+<meta property="og:description" content="全国43競輪場のバンク情報（周長・カント・みなし直線）と特徴、全国24ボートレース場の水質と特徴に、AI研究部の検証データから計算した場別統計（三連単平均配当、1号艇勝率など）を掲載。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-kenkyubu.com/venues.html">
+<meta property="og:site_name" content="AI研究部">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://ai-kenkyubu.com/banner.webp">
+<meta property="og:image:width" content="2640">
+<meta property="og:image:height" content="864">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai-kenkyubu.com/banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "url": "https://ai-kenkyubu.com/venues.html",
+  "description": "全国43競輪場のバンク情報（周長・カント・みなし直線）と特徴、全国24ボートレース場の水質と特徴に、AI研究部の検証データから計算した場別統計（三連単平均配当、1号艇勝率など）を掲載。",
+  "inLanguage": "ja",
+  "image": [
+    "https://ai-kenkyubu.com/banner.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "AI研究部",
+    "url": "https://ai-kenkyubu.com/portal/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AI研究部",
+    "url": "https://ai-kenkyubu.com/portal/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ai-kenkyubu.com/portal/assets/logo.webp"
+    }
+  },
+  "name": "競輪場・競艇場データ｜AI研究部 予想検証ラボ",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "AI研究部",
+    "url": "https://ai-kenkyubu.com/portal/"
+  },
+  "dateModified": "2026-12-19"
+}
+</script>
+<!--HP_META_END-->
 </head>
 <body>
 <a href="/portal/" style="display:block;text-align:center;padding:12px 10px;background:linear-gradient(92deg,#0e4d7a,#3b2a7a);color:#fff;font-weight:900;font-size:16px;text-decoration:none;letter-spacing:.05em;position:relative;z-index:99"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg> AI研究部ポータル TOPへ →</a>
@@ -110,6 +156,23 @@
     </div>
   </section>
 
+<!--VENAV_START-->
+  <section id="venue-pages">
+    <h2>場別データページへ直接行く</h2>
+    <div class="panel">
+      <p><strong>競輪（開催のあった40場）</strong></p>
+      <p class="note-small" style="margin-top:6px">2025年11月28日〜2026年12月3日のKEIRIN.JP公式結果27,822レースから集計した、場ごとの専用ページです。バンク仕様・決まり手の分布・配当と荒れ度・当サイトの検証成績を掲載しています。荒れ度の1位は大宮（万車券率32.8%）、最も荒れなかったのは広島（万車券率23.0%）でした。この期間に開催のなかった千葉・京都向日町・高松は、数字が作れないのでページを作っていません。</p>
+      <div class="venav"><a href="keirin-venue-hakodate.html">函館</a><a href="keirin-venue-aomori.html">青森</a><a href="keirin-venue-iwakitaira.html">いわき平</a><a href="keirin-venue-yahiko.html">弥彦</a><a href="keirin-venue-maebashi.html">前橋</a><a href="keirin-venue-toride.html">取手</a><a href="keirin-venue-utsunomiya.html">宇都宮</a><a href="keirin-venue-omiya.html">大宮</a><a href="keirin-venue-seibuen.html">西武園</a><a href="keirin-venue-keiokaku.html">京王閣</a><a href="keirin-venue-tachikawa.html">立川</a><a href="keirin-venue-matsudo.html">松戸</a><a href="keirin-venue-kawasaki.html">川崎</a><a href="keirin-venue-hiratsuka.html">平塚</a><a href="keirin-venue-odawara.html">小田原</a><a href="keirin-venue-ito.html">伊東</a><a href="keirin-venue-shizuoka.html">静岡</a><a href="keirin-venue-nagoya.html">名古屋</a><a href="keirin-venue-gifu.html">岐阜</a><a href="keirin-venue-ogaki.html">大垣</a><a href="keirin-venue-toyohashi.html">豊橋</a><a href="keirin-venue-toyama.html">富山</a><a href="keirin-venue-matsusaka.html">松阪</a><a href="keirin-venue-yokkaichi.html">四日市</a><a href="keirin-venue-fukui.html">福井</a><a href="keirin-venue-nara.html">奈良</a><a href="keirin-venue-wakayama.html">和歌山</a><a href="keirin-venue-kishiwada.html">岸和田</a><a href="keirin-venue-tamano.html">玉野</a><a href="keirin-venue-hiroshima.html">広島</a><a href="keirin-venue-hofu.html">防府</a><a href="keirin-venue-komatsushima.html">小松島</a><a href="keirin-venue-kochi.html">高知</a><a href="keirin-venue-matsuyama.html">松山</a><a href="keirin-venue-kokura.html">小倉</a><a href="keirin-venue-kurume.html">久留米</a><a href="keirin-venue-takeo.html">武雄</a><a href="keirin-venue-sasebo.html">佐世保</a><a href="keirin-venue-beppu.html">別府</a><a href="keirin-venue-kumamoto.html">熊本</a></div>
+    </div>
+    <div class="panel" style="margin-top:14px">
+      <p><strong>競艇（全24場）</strong></p>
+      <p class="note-small" style="margin-top:6px">2025年12月1日〜2026年11月30日の公式成績56,137レースから集計した、場ごとの専用ページです。コース別勝率・決まり手・配当と荒れ度・当サイトの検証成績を掲載しています。1コース勝率は下関61.9%が最も高く、戸田41.6%が最も低い水準でした。</p>
+      <div class="venav"><a href="boat-venue-kiryu.html">桐生</a><a href="boat-venue-toda.html">戸田</a><a href="boat-venue-edogawa.html">江戸川</a><a href="boat-venue-heiwajima.html">平和島</a><a href="boat-venue-tamagawa.html">多摩川</a><a href="boat-venue-hamanako.html">浜名湖</a><a href="boat-venue-gamagori.html">蒲郡</a><a href="boat-venue-tokoname.html">常滑</a><a href="boat-venue-tsu.html">津</a><a href="boat-venue-mikuni.html">三国</a><a href="boat-venue-biwako.html">びわこ</a><a href="boat-venue-suminoe.html">住之江</a><a href="boat-venue-amagasaki.html">尼崎</a><a href="boat-venue-naruto.html">鳴門</a><a href="boat-venue-marugame.html">丸亀</a><a href="boat-venue-kojima.html">児島</a><a href="boat-venue-miyajima.html">宮島</a><a href="boat-venue-tokuyama.html">徳山</a><a href="boat-venue-shimonoseki.html">下関</a><a href="boat-venue-wakamatsu.html">若松</a><a href="boat-venue-ashiya.html">芦屋</a><a href="boat-venue-fukuoka.html">福岡</a><a href="boat-venue-karatsu.html">唐津</a><a href="boat-venue-omura.html">大村</a></div>
+      <p class="note-small" style="margin-top:10px">横並びの比較は<a href="keirin-venue-rough.html">競輪・場別「荒れ度」ランキング</a>と<a href="boat-1course.html">競艇・場別1コース勝率</a>へ。数字は検証の記録で、買い推奨ではありません。</p>
+    </div>
+  </section>
+<!--VENAV_END-->
+
   <footer>
     <p>AI研究部 予想検証ラボ｜AIを使用して予想と検証のデータを公開しています</p>
     <a class="back" href="/portal/">← ポータルに戻る</a>
@@ -125,5 +188,6 @@
   else if(h === '#boat'){ location.replace('venues-boat.html'); }
 })();
 </script>
+<!--HP_AGE_START--><p style="text-align:center;font-size:.85rem;opacity:.75;margin:24px 16px 32px;line-height:1.7">20歳未満の方は投票券を購入できません。当サイトは公式ではなく、AI研究部の予想と検証の記録です。予想の販売や買い推奨はしていません。</p><!--HP_AGE_END-->
 </body>
 </html>

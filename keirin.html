@@ -6,12 +6,6 @@
 <title>競輪 予想検証｜AI研究部 予想検証ラボ</title>
 <meta name="description" content="AIに競輪の全レース予想をさせて、毎晩ぜんぶ答え合わせ。当たっても外れても、的中率と回収率を全部公開する検証プロジェクト「AI研究部」の競輪ページです。">
 <link rel="canonical" href="https://ai-kenkyubu.com/keirin.html">
-<meta property="og:title" content="競輪 予想検証｜AI研究部 予想検証ラボ">
-<meta property="og:description" content="AIに競輪の全レース予想をさせて、毎晩ぜんぶ答え合わせ。当たっても外れても、的中率と回収率を全部公開する検証プロジェクト「AI研究部」の競輪ページです。">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://ai-kenkyubu.com/keirin.html">
-<meta property="og:image" content="https://ai-kenkyubu.com/banner-keirin.webp">
-<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{
 --bg:#070b1a; --panel:#0e1530; --panel2:#111a3d;
@@ -125,6 +119,11 @@ nav.quick a{padding:10px 4px;font-size:.84rem}
 .acc .chev{color:var(--cyan);transition:transform .25s ease;width:1.25em;height:1.25em}
 .acc[open ] .chev{transform:rotate(180deg)}
 @media(max-width:640px){.acc-title{font-size:1.18rem}.acc-keys{white-space:normal}}
+
+  /* 場別ページへのナビ（2026-12-19。場別ページ側の .venav と同じ見た目） */
+  .venav{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .venav a{background:var(--panel2,#111a3d);border:1px solid var(--line,#23305e);border-radius:999px;padding:5px 13px;text-decoration:none;font-size:.9rem;color:var(--cyan,#22d3ee)}
+  .venav a:hover{border-color:var(--cyan,#22d3ee)}
 </style>
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#0b0f1a">
@@ -139,6 +138,53 @@ body{background:radial-gradient(900px 480px at 15% -80px,rgba(249,115,22,.16),tr
 .yomi-face img{width:92px;height:92px;object-fit:cover;border-radius:50%;border:2px solid var(--cyan);box-shadow:0 0 18px rgba(249,115,22,.16)}
 .yomi-face .yomi-cap{display:block;margin-top:6px;font-size:.8rem;color:var(--muted);letter-spacing:.12em}
 </style>
+<!--HP_META_START hash=27159253a2263ab4 modified=2026-12-20 -->
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:title" content="競輪 予想検証｜AI研究部 予想検証ラボ">
+<meta property="og:description" content="AIに競輪の全レース予想をさせて、毎晩ぜんぶ答え合わせ。当たっても外れても、的中率と回収率を全部公開する検証プロジェクト「AI研究部」の競輪ページです。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-kenkyubu.com/keirin.html">
+<meta property="og:site_name" content="AI研究部">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://ai-kenkyubu.com/banner-keirin.webp">
+<meta property="og:image:width" content="2512">
+<meta property="og:image:height" content="816">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai-kenkyubu.com/banner-keirin.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://ai-kenkyubu.com/keirin.html",
+  "description": "AIに競輪の全レース予想をさせて、毎晩ぜんぶ答え合わせ。当たっても外れても、的中率と回収率を全部公開する検証プロジェクト「AI研究部」の競輪ページです。",
+  "inLanguage": "ja",
+  "image": [
+    "https://ai-kenkyubu.com/banner-keirin.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "AI研究部",
+    "url": "https://ai-kenkyubu.com/portal/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AI研究部",
+    "url": "https://ai-kenkyubu.com/portal/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ai-kenkyubu.com/portal/assets/logo.webp"
+    }
+  },
+  "name": "競輪 予想検証｜AI研究部 予想検証ラボ",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "AI研究部",
+    "url": "https://ai-kenkyubu.com/portal/"
+  },
+  "dateModified": "2026-12-20"
+}
+</script>
+<!--HP_META_END-->
 </head>
 <body>
 <a href="/portal/" style="display:block;text-align:center;padding:12px 10px;background:linear-gradient(92deg,#0e4d7a,#3b2a7a);color:#fff;font-weight:900;font-size:16px;text-decoration:none;letter-spacing:.05em;position:relative;z-index:99"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg> AI研究部ポータル TOPへ →</a>
@@ -186,10 +232,10 @@ body{background:radial-gradient(900px 480px at 15% -80px,rgba(249,115,22,.16),tr
 <section>
 <!--HIGHLIGHT_START-->
 <div class="highlight">
-<div class="h-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s5.5 5.1 5.5 10a5.5 5.5 0 0 1-11 0c0-2.1 1-3.9 2.4-5.4.3 1.1 1 2 2 2.6C10.5 7.4 11 5 12 3z"/></svg> 昨日の検証ハイライト（2026年12月18日）</div>
+<div class="h-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s5.5 5.1 5.5 10a5.5 5.5 0 0 1-11 0c0-2.1 1-3.9 2.4-5.4.3 1.1 1 2 2 2.6C10.5 7.4 11 5 12 3z"/></svg> 昨日の検証ハイライト（2026年12月19日）</div>
 <div class="h-grid">
-<div class="h-item"><div class="l"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="16.5" r="3.4"/><circle cx="18.5" cy="16.5" r="3.4"/><path d="M5.5 16.5L9.8 8.5h5.7l3 8"/><path d="M9.8 8.5L12.3 16.5h6.2"/><path d="M8.2 6h3.2"/></svg> 競輪・三連単</div><div class="v">23.3%</div></div>
-<div class="h-item"><div class="l"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="16.5" r="3.4"/><circle cx="18.5" cy="16.5" r="3.4"/><path d="M5.5 16.5L9.8 8.5h5.7l3 8"/><path d="M9.8 8.5L12.3 16.5h6.2"/><path d="M8.2 6h3.2"/></svg> 競輪・自信度「高」三連単</div><div class="v">33.3%</div></div>
+<div class="h-item"><div class="l"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="16.5" r="3.4"/><circle cx="18.5" cy="16.5" r="3.4"/><path d="M5.5 16.5L9.8 8.5h5.7l3 8"/><path d="M9.8 8.5L12.3 16.5h6.2"/><path d="M8.2 6h3.2"/></svg> 競輪・三連単</div><div class="v">18.1%</div></div>
+<div class="h-item"><div class="l"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="16.5" r="3.4"/><circle cx="18.5" cy="16.5" r="3.4"/><path d="M5.5 16.5L9.8 8.5h5.7l3 8"/><path d="M9.8 8.5L12.3 16.5h6.2"/><path d="M8.2 6h3.2"/></svg> 競輪・自信度「高」三連単</div><div class="v">25.0%</div></div>
 </div>
 </div>
 <!--HIGHLIGHT_END-->
@@ -198,12 +244,12 @@ body{background:radial-gradient(900px 480px at 15% -80px,rgba(249,115,22,.16),tr
 <section id="dashboard">
 <h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="16.5" r="3.4"/><circle cx="18.5" cy="16.5" r="3.4"/><path d="M5.5 16.5L9.8 8.5h5.7l3 8"/><path d="M9.8 8.5L12.3 16.5h6.2"/><path d="M8.2 6h3.2"/></svg> 競輪ダッシュボード</h2>
 <div class="cards">
-<div class="card"><div class="label"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21.5v-19"/><path d="M5 4.5c4-2.2 7 1.8 14 0v8.5c-7 1.8-10-2.2-14 0"/></svg> 検証レース数（累計）</div><div class="value">3,059</div><div class="sub">2026/11/7 開始</div></div>
-<div class="card"><div class="label"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg> 三連単 的中率</div><div class="value">20.8%</div><div class="sub">636 / 3,059</div></div>
-<div class="card"><div class="label"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg> 二車単 的中率</div><div class="value">40.8%</div><div class="sub">1,188 / 2,913</div></div>
-<div class="card"><div class="label"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.6 8.6L12 12l3.4-3.4"/><path d="M9.4 12.6h5.2M9.7 15.4h4.6"/></svg> 100円買いシミュレーション回収率</div><div class="value">71.3%</div><div class="sub">全買い目を100円ずつ買った想定</div></div>
+<div class="card"><div class="label"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21.5v-19"/><path d="M5 4.5c4-2.2 7 1.8 14 0v8.5c-7 1.8-10-2.2-14 0"/></svg> 検証レース数（累計）</div><div class="value">3,131</div><div class="sub">2026/11/7 開始</div></div>
+<div class="card"><div class="label"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg> 三連単 的中率</div><div class="value">20.7%</div><div class="sub">649 / 3,131</div></div>
+<div class="card"><div class="label"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg> 二車単 的中率</div><div class="value">40.9%</div><div class="sub">1,222 / 2,985</div></div>
+<div class="card"><div class="label"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.6 8.6L12 12l3.4-3.4"/><path d="M9.4 12.6h5.2M9.7 15.4h4.6"/></svg> 100円買いシミュレーション回収率</div><div class="value">71.0%</div><div class="sub">全買い目を100円ずつ買った想定</div></div>
 </div>
-<p class="note-small" style="margin-top:8px">※ 2026年12月18日時点の年内累計（12月18日のルール改定前の分も含みます）。1着軸の的中率は44.4%（1,357 / 3,059）、自信度「高」の三連単的中率は34.3%（98 / 286）。100円買いシミュレーションの収支は −760,420円です。毎晩の検証で更新します。</p>
+<p class="note-small" style="margin-top:8px">※ 2026年12月19日時点の年内累計（12月18日のルール改定前の分も含みます）。1着軸の的中率は44.2%（1,384 / 3,131）、自信度「高」の三連単的中率は34.1%（99 / 290）。100円買いシミュレーションの収支は −786,140円です。毎晩の検証で更新します。</p>
 </section>
 
 <section id="graphs">
@@ -213,21 +259,21 @@ body{background:radial-gradient(900px 480px at 15% -80px,rgba(249,115,22,.16),tr
 <!--GRAPHS_START-->
 <p class="note-small">2026年12月のデータ（直近7日分を表示）</p>
 <h3 class="gtitle">競輪・三連単的中率（日別）</h3>
-<a class="brow browlink" href="/day-keirin-20261212.html"><span class="bdate">12/12</span><span class="bbar"><span class="bfill" style="width:69.2%;background:linear-gradient(90deg,#22d3ee,#a78bfa)"></span></span><span class="bval">27.7%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261213.html"><span class="bdate">12/13</span><span class="bbar"><span class="bfill" style="width:34.8%;background:linear-gradient(90deg,#22d3ee,#a78bfa)"></span></span><span class="bval">13.9%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261214.html"><span class="bdate">12/14</span><span class="bbar"><span class="bfill" style="width:24.8%;background:linear-gradient(90deg,#22d3ee,#a78bfa)"></span></span><span class="bval">9.9%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261215.html"><span class="bdate">12/15</span><span class="bbar"><span class="bfill" style="width:63.3%;background:linear-gradient(90deg,#22d3ee,#a78bfa)"></span></span><span class="bval">25.3%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261216.html"><span class="bdate">12/16</span><span class="bbar"><span class="bfill" style="width:45.2%;background:linear-gradient(90deg,#22d3ee,#a78bfa)"></span></span><span class="bval">18.1%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261217.html"><span class="bdate">12/17</span><span class="bbar"><span class="bfill" style="width:29.2%;background:linear-gradient(90deg,#22d3ee,#a78bfa)"></span></span><span class="bval">11.7%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261218.html"><span class="bdate">12/18</span><span class="bbar"><span class="bfill" style="width:58.2%;background:linear-gradient(90deg,#22d3ee,#a78bfa)"></span></span><span class="bval">23.3%</span><span class="bmore">›</span></a>
+<a class="brow browlink" href="/day-keirin-20261219.html"><span class="bdate">12/19</span><span class="bbar"><span class="bfill" style="width:45.2%;background:linear-gradient(90deg,#22d3ee,#a78bfa)"></span></span><span class="bval">18.1%</span><span class="bmore">›</span></a>
 <h3 class="gtitle">競輪・100円買いシミュレーション回収率（日別）</h3>
-<a class="brow browlink" href="/day-keirin-20261212.html"><span class="bdate">12/12</span><span class="bbar"><span class="bfill" style="width:66.8%;background:linear-gradient(90deg,#34d399,#22d3ee)"></span></span><span class="bval">80.1%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261213.html"><span class="bdate">12/13</span><span class="bbar"><span class="bfill" style="width:62.6%;background:linear-gradient(90deg,#34d399,#22d3ee)"></span></span><span class="bval">75.1%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261214.html"><span class="bdate">12/14</span><span class="bbar"><span class="bfill" style="width:27.2%;background:linear-gradient(90deg,#34d399,#22d3ee)"></span></span><span class="bval">32.6%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261215.html"><span class="bdate">12/15</span><span class="bbar"><span class="bfill" style="width:60.8%;background:linear-gradient(90deg,#34d399,#22d3ee)"></span></span><span class="bval">72.9%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261216.html"><span class="bdate">12/16</span><span class="bbar"><span class="bfill" style="width:50.6%;background:linear-gradient(90deg,#34d399,#22d3ee)"></span></span><span class="bval">60.7%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261217.html"><span class="bdate">12/17</span><span class="bbar"><span class="bfill" style="width:50.2%;background:linear-gradient(90deg,#34d399,#22d3ee)"></span></span><span class="bval">60.3%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261218.html"><span class="bdate">12/18</span><span class="bbar"><span class="bfill" style="width:51.9%;background:linear-gradient(90deg,#34d399,#22d3ee)"></span></span><span class="bval">62.3%</span><span class="bmore">›</span></a>
+<a class="brow browlink" href="/day-keirin-20261219.html"><span class="bdate">12/19</span><span class="bbar"><span class="bfill" style="width:50.2%;background:linear-gradient(90deg,#34d399,#22d3ee)"></span></span><span class="bval">60.3%</span><span class="bmore">›</span></a>
 <p class="note-small">回収率100%が損益分岐ライン。シミュレーションは2026/11/9開始。バーをタップするとその日の詳細ページが開きます。</p>
 <details class="gdetails"><summary>全期間のデータを見る（検証開始から全日分）</summary>
 <h3 class="gtitle">競輪・三連単的中率（日別）</h3>
@@ -273,6 +319,7 @@ body{background:radial-gradient(900px 480px at 15% -80px,rgba(249,115,22,.16),tr
 <a class="brow browlink" href="/day-keirin-20261216.html"><span class="bdate">12/16</span><span class="bbar"><span class="bfill" style="width:45.2%;background:linear-gradient(90deg,#22d3ee,#a78bfa)"></span></span><span class="bval">18.1%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261217.html"><span class="bdate">12/17</span><span class="bbar"><span class="bfill" style="width:29.2%;background:linear-gradient(90deg,#22d3ee,#a78bfa)"></span></span><span class="bval">11.7%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261218.html"><span class="bdate">12/18</span><span class="bbar"><span class="bfill" style="width:58.2%;background:linear-gradient(90deg,#22d3ee,#a78bfa)"></span></span><span class="bval">23.3%</span><span class="bmore">›</span></a>
+<a class="brow browlink" href="/day-keirin-20261219.html"><span class="bdate">12/19</span><span class="bbar"><span class="bfill" style="width:45.2%;background:linear-gradient(90deg,#22d3ee,#a78bfa)"></span></span><span class="bval">18.1%</span><span class="bmore">›</span></a>
 <h3 class="gtitle">競輪・100円買いシミュレーション回収率（日別）</h3>
 <a class="brow browlink" href="/day-keirin-20261109.html"><span class="bdate">11/9</span><span class="bbar"><span class="bfill" style="width:68.0%;background:linear-gradient(90deg,#34d399,#22d3ee)"></span></span><span class="bval">81.6%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261110.html"><span class="bdate">11/10</span><span class="bbar"><span class="bfill" style="width:44.8%;background:linear-gradient(90deg,#34d399,#22d3ee)"></span></span><span class="bval">53.7%</span><span class="bmore">›</span></a>
@@ -314,6 +361,7 @@ body{background:radial-gradient(900px 480px at 15% -80px,rgba(249,115,22,.16),tr
 <a class="brow browlink" href="/day-keirin-20261216.html"><span class="bdate">12/16</span><span class="bbar"><span class="bfill" style="width:50.6%;background:linear-gradient(90deg,#34d399,#22d3ee)"></span></span><span class="bval">60.7%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261217.html"><span class="bdate">12/17</span><span class="bbar"><span class="bfill" style="width:50.2%;background:linear-gradient(90deg,#34d399,#22d3ee)"></span></span><span class="bval">60.3%</span><span class="bmore">›</span></a>
 <a class="brow browlink" href="/day-keirin-20261218.html"><span class="bdate">12/18</span><span class="bbar"><span class="bfill" style="width:51.9%;background:linear-gradient(90deg,#34d399,#22d3ee)"></span></span><span class="bval">62.3%</span><span class="bmore">›</span></a>
+<a class="brow browlink" href="/day-keirin-20261219.html"><span class="bdate">12/19</span><span class="bbar"><span class="bfill" style="width:50.2%;background:linear-gradient(90deg,#34d399,#22d3ee)"></span></span><span class="bval">60.3%</span><span class="bmore">›</span></a>
 <p class="note-small">回収率100%が損益分岐ライン。シミュレーションは2026/11/9開始。バーをタップするとその日の詳細ページが開きます。</p>
 </details>
 <!--GRAPHS_END-->
@@ -326,7 +374,7 @@ body{background:radial-gradient(900px 480px at 15% -80px,rgba(249,115,22,.16),tr
 <div class="links">
 <a class="link-card" href="riders.html" style="border-left:4px solid #f472b6">
 <div class="t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M8.8 13.6L7 21l5-2.6L17 21l-1.8-7.4"/></svg> 選手データ・注目選手 <span class="arrow">›</span></div>
-<div class="d">KEIRINグランプリ出場決定選手、競走得点トップ10、S級の注目選手、そしてA級注目選手3名の選出理由と毎日の出走結果の追跡。</div>
+<div class="d">KEIRINグランプリ出場決定選手（JKA発表）と、A級選手の出走結果の追跡。</div>
 </a>
 <a class="link-card" href="venues-keirin.html" style="border-left:4px solid #38bdf8">
 <div class="t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg> 競輪場データ <span class="arrow">›</span></div>
@@ -342,6 +390,17 @@ body{background:radial-gradient(900px 480px at 15% -80px,rgba(249,115,22,.16),tr
 </a>
 </div>
 </section>
+
+<!--VENAV_START-->
+<section id="venue-pages">
+<h2>場別データページ（開催のあった40場）</h2>
+<div class="panel">
+<p>2025年11月28日〜2026年12月3日のKEIRIN.JP公式結果27,822レースから集計した、場ごとの専用ページです。バンク仕様・決まり手の分布・配当と荒れ度・当サイトの検証成績を掲載しています。荒れ度の1位は大宮（万車券率32.8%）、最も荒れなかったのは広島（万車券率23.0%）でした。この期間に開催のなかった千葉・京都向日町・高松は、数字が作れないのでページを作っていません。</p>
+<div class="venav"><a href="keirin-venue-hakodate.html">函館</a><a href="keirin-venue-aomori.html">青森</a><a href="keirin-venue-iwakitaira.html">いわき平</a><a href="keirin-venue-yahiko.html">弥彦</a><a href="keirin-venue-maebashi.html">前橋</a><a href="keirin-venue-toride.html">取手</a><a href="keirin-venue-utsunomiya.html">宇都宮</a><a href="keirin-venue-omiya.html">大宮</a><a href="keirin-venue-seibuen.html">西武園</a><a href="keirin-venue-keiokaku.html">京王閣</a><a href="keirin-venue-tachikawa.html">立川</a><a href="keirin-venue-matsudo.html">松戸</a><a href="keirin-venue-kawasaki.html">川崎</a><a href="keirin-venue-hiratsuka.html">平塚</a><a href="keirin-venue-odawara.html">小田原</a><a href="keirin-venue-ito.html">伊東</a><a href="keirin-venue-shizuoka.html">静岡</a><a href="keirin-venue-nagoya.html">名古屋</a><a href="keirin-venue-gifu.html">岐阜</a><a href="keirin-venue-ogaki.html">大垣</a><a href="keirin-venue-toyohashi.html">豊橋</a><a href="keirin-venue-toyama.html">富山</a><a href="keirin-venue-matsusaka.html">松阪</a><a href="keirin-venue-yokkaichi.html">四日市</a><a href="keirin-venue-fukui.html">福井</a><a href="keirin-venue-nara.html">奈良</a><a href="keirin-venue-wakayama.html">和歌山</a><a href="keirin-venue-kishiwada.html">岸和田</a><a href="keirin-venue-tamano.html">玉野</a><a href="keirin-venue-hiroshima.html">広島</a><a href="keirin-venue-hofu.html">防府</a><a href="keirin-venue-komatsushima.html">小松島</a><a href="keirin-venue-kochi.html">高知</a><a href="keirin-venue-matsuyama.html">松山</a><a href="keirin-venue-kokura.html">小倉</a><a href="keirin-venue-kurume.html">久留米</a><a href="keirin-venue-takeo.html">武雄</a><a href="keirin-venue-sasebo.html">佐世保</a><a href="keirin-venue-beppu.html">別府</a><a href="keirin-venue-kumamoto.html">熊本</a></div>
+<p class="note-small" style="margin-top:10px">場を横並びで比べたいときは<a href="venues-keirin.html">競輪場データ一覧（全国43場のバンク情報）</a>と<a href="keirin-venue-rough.html">場別「荒れ度」ランキング</a>が早いです。各場のページからは、その場が載っている日別検証ページへもたどれます。数字は検証の記録で、買い推奨ではありません。</p>
+</div>
+</section>
+<!--VENAV_END-->
 
 <section id="rules">
 <details class="acc">
@@ -522,5 +581,6 @@ AI研究部｜AI予想の全レース検証データを毎日公開していま�
   }
 })();
 </script>
+<!--HP_AGE_START--><p style="text-align:center;font-size:.85rem;opacity:.75;margin:24px 16px 32px;line-height:1.7">20歳未満の方は投票券を購入できません。当サイトは公式ではなく、AI研究部の予想と検証の記録です。予想の販売や買い推奨はしていません。</p><!--HP_AGE_END-->
 </body>
 </html>
