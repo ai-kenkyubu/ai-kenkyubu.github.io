@@ -51,32 +51,31 @@
    ]
   },
   "boat": {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "races": 144,
-   "trifectaHits": 48,
-   "exactaHits": 73,
-   "returnRate": 76.1,
-   "simPnl": -34450,
-   "returnRateDiff": 16.5,
+   "trifectaHits": 55,
+   "exactaHits": 84,
+   "returnRate": 61.3,
+   "simPnl": -55790,
+   "returnRateDiff": -14.8,
    "cumulative": {
-    "races": 4709,
-    "trifectaHits": 1031,
-    "exactaHits": 1921,
-    "returnRate": 71.7,
-    "simPnl": -1322340,
-    "totalRaces": 4709
+    "races": 4853,
+    "trifectaHits": 1086,
+    "exactaHits": 2005,
+    "returnRate": 71.4,
+    "simPnl": -1378130,
+    "totalRaces": 4853
    },
    "cumulativeBasis": "年内通算（2026年12月18日のルール改定前の分を含む。新方式分はnewRules）",
    "newRules": {
     "from": "2026-12-18",
-    "races": 611,
-    "trifectaHits": 183,
-    "exactaHits": 335,
-    "returnRate": 67.8,
-    "simPnl": -196860
+    "races": 755,
+    "trifectaHits": 238,
+    "exactaHits": 419,
+    "returnRate": 66.5,
+    "simPnl": -252650
    },
    "trend": [
-    73.4,
     57.0,
     49.4,
     95.2,
@@ -89,7 +88,8 @@
     81.4,
     54.3,
     59.6,
-    76.1
+    76.1,
+    61.3
    ]
   },
   "autorace": {
