@@ -3,51 +3,1023 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI研究部ポータルへ移動しました｜AI研究部</title>
-<meta name="description" content="AI研究部のトップページはポータルへ移転しました。競輪・競艇・競馬の検証は各スポーツのトップページで公開しています。">
-<meta http-equiv="refresh" content="0; url=/portal/">
-<link rel="canonical" href="https://ai-kenkyubu.com/portal/">
+<title>AI研究部ポータル｜AIを使って、どこまでできるか</title>
+<meta name="description" content="AI研究部の玄関。公営競技の全レース検証、暮らしの損得検証『白黒ラボ』、昔話と古典を記録で読み直すシリーズ、書いて覚える無料の学習アプリ『学習Lab』まで、AIを使って運営する実験の入口です。">
+<link rel="canonical" href="https://ai-kenkyubu.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "学習Lab ― 無料の学習アプリ",
+  "itemListElement": [
+    {
+      "@type": "ListItem", "position": 1,
+      "item": {
+        "@type": "WebApplication",
+        "name": "語学アプリ（学習Lab）",
+        "url": "https://ai-kenkyubu.com/learn/language.html",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web browser",
+        "inLanguage": "ja",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+        "description": "英語・韓国語・中国語・日本語の4コース×500問＝2,000問、全問に発音つき。キーボードでも手書き（ペン対応）でも書ける無料の語学学習アプリ。勉強すると鳥が育つ育成つき。登録・ログインなし。"
+      }
+    },
+    {
+      "@type": "ListItem", "position": 2,
+      "item": {
+        "@type": "WebApplication",
+        "name": "美文字道場（学習Lab）",
+        "url": "https://ai-kenkyubu.com/learn/handwriting.html",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web browser",
+        "inLanguage": "ja",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+        "description": "日本人向け美文字、外国人向けのかな・漢字、ハングルの3コース・15レッスン。1回に1つのコツを意識し、お手本→薄いガイド→ガイドなしの3段階で練習する無料の美文字・ペン字練習アプリ。ペンの筆圧対応。登録・ログインなし。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://ai-kenkyubu.com/#org",
+      "name": "AI研究部",
+      "url": "https://ai-kenkyubu.com/",
+      "logo": "https://ai-kenkyubu.com/portal/assets/logo.webp",
+      "description": "AIを使って予想とメディア運営を行う実験プロジェクト。公営競技の全レース検証データと、AIを使って運営する検証メディア「白黒ラボ」を公開しています。",
+      "sameAs": [
+        "https://note.com/calm_dbai",
+        "https://x.com/nukodbai",
+        "https://www.youtube.com/@ai-kenkyubu"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ai-kenkyubu.com/#website",
+      "name": "AI研究部ポータル",
+      "url": "https://ai-kenkyubu.com/",
+      "inLanguage": "ja",
+      "publisher": { "@id": "https://ai-kenkyubu.com/#org" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://ai-kenkyubu.com/#webpage",
+      "name": "AI研究部ポータル｜AIを使って、どこまでできるか",
+      "url": "https://ai-kenkyubu.com/",
+      "inLanguage": "ja",
+      "isPartOf": { "@id": "https://ai-kenkyubu.com/#website" },
+      "about": { "@id": "https://ai-kenkyubu.com/#org" }
+    }
+  ]
+}
+</script>
+
+<link rel="icon" href="/portal/assets/logo.webp">
+<link rel="manifest" href="/portal/manifest.json">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="/portal/assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Zen+Maru+Gothic:wght@700;900&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark}
-body{margin:0;background:#070b1a;color:#e8ecf8;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;line-height:1.8;padding:40px 16px}
-.wrap{max-width:640px;margin:0 auto;text-align:center}
-h1{font-size:1.4rem;margin-bottom:12px}
-p{color:#b8c3e4;font-size:.95rem}
-.links{margin-top:24px;display:grid;gap:10px}
-.links a{display:block;background:#111a3d;border:1px solid #23305e;border-radius:12px;padding:14px;color:#e8ecf8;text-decoration:none;font-weight:700}
-.links a:hover{border-color:#22d3ee}
+  :root{
+    --bg:#ffffff; --bg-soft:#f7f7f4; --panel:#ffffff; --panel2:#f7f7f4; --side:#f7f7f4;
+    --line:#e8e8e1; --text:#171717; --body:#333333; --muted:#6f6f68;
+    --accent:#f97316; --accent-deep:#c2410c; --accent-soft:#ffedd5;
+    --cyan:#f97316; --violet:#c2410c; --lime:#c2410c;
+    --pastel-peach:#fff1e4; --pastel-rose:#fdeaf2; --pastel-sky:#e8f2fd; --pastel-mint:#e7f5ec;
+    --ink-peach:#9a4a12; --ink-rose:#8f2a56; --ink-sky:#1d4e89; --ink-mint:#14663c;
+    color-scheme:light;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--body);font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:16px;line-height:1.75}
+  a{color:inherit}
+  h1,h2,h3,.brand .bt .n,.hero .h1line,.card h3,.sport b,.labcard b,.next-card b,.mag b,.bento .bnum,.bento .bignum,.stat .num,.side-stat .n,.hero .hstat .hn{font-family:"Zen Maru Gothic","Noto Sans JP",sans-serif}
+
+  /* ===== top bar ===== */
+  .topbar{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1560px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand img{width:52px;height:52px;border-radius:14px;box-shadow:0 4px 14px rgba(249,115,22,.18)}
+  .brand .bt{line-height:1.25}
+  .brand .bt .n{font-size:23px;font-weight:900;color:var(--text)}
+  .brand .bt .n .grad{color:var(--accent)}
+  .brand .bt .s{font-size:11px;color:var(--muted);letter-spacing:.08em}
+  .topbar .sp{flex:1}
+  .topbar .ext{font-size:13px;font-weight:700;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 13px;background:var(--panel)}
+  .topbar .ext:hover{border-color:var(--accent)}
+
+  /* ===== quick chips ===== */
+  .quickchips{background:var(--bg-soft);border-bottom:1px solid var(--line)}
+  .quickchips-in{max-width:1560px;margin:0 auto;padding:8px 20px;display:flex;flex-wrap:wrap;gap:8px}
+  .quickchips a{font-size:12.5px;font-weight:700;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--body)}
+  .quickchips a:hover{border-color:var(--accent);color:var(--accent-deep)}
+
+  /* ===== layout ===== */
+  .layout{max-width:1560px;margin:0 auto;display:flex;gap:0;align-items:flex-start}
+
+  /* ===== sidebar ===== */
+  aside{width:262px;flex:none;background:var(--side);border-right:1px solid var(--line);min-height:calc(100vh - 73px);position:sticky;top:73px;padding:16px 12px 20px}
+  .side-group{font-size:10px;letter-spacing:.22em;color:var(--muted);font-weight:800;padding:12px 10px 6px}
+  .sitem{display:flex;align-items:center;gap:11px;padding:9px 10px;border-radius:13px;text-decoration:none;margin-bottom:4px;border:1px solid transparent;transition:background .2s,border-color .2s,transform .2s}
+  .sitem:hover{background:#fff;border-color:var(--line);transform:translateX(3px)}
+  .sitem .tile{width:40px;height:40px;flex:none;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:19px;box-shadow:none}
+  .t-portal{background:var(--pastel-peach);color:var(--ink-peach)}
+  .t-gamble{background:var(--pastel-sky);color:var(--ink-sky)}
+  .t-boat{background:var(--pastel-sky);color:var(--ink-sky)}
+  .t-lab{background:var(--pastel-peach);color:var(--ink-peach)}
+  .t-price{background:var(--pastel-peach);color:var(--ink-peach)}
+  .t-keiba{background:var(--pastel-rose);color:var(--ink-rose)}
+  .t-auto{background:var(--pastel-peach);color:var(--ink-peach)}
+  .t-rider{background:var(--pastel-rose);color:var(--ink-rose)}
+  .t-live{background:var(--pastel-rose);color:var(--ink-rose)}
+  .t-note{background:var(--pastel-mint);color:var(--ink-mint)}
+  .t-learn{background:var(--pastel-mint);color:var(--ink-mint)}
+  .t-story{background:var(--pastel-rose);color:var(--ink-rose)}
+  .sitem .stxt{flex:1;min-width:0;line-height:1.35}
+  .sitem .stxt b{display:block;font-size:13.5px;font-weight:800;white-space:nowrap;color:var(--text)}
+  .sitem .stxt small{display:block;font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sitem .badge{flex:none;font-size:9px;font-weight:900;letter-spacing:.08em;color:#fff;background:var(--accent);border-radius:999px;padding:2px 7px}
+  .sitem .chev{flex:none;color:var(--muted);font-size:15px}
+  .side-stat{margin:16px 4px 0;background:#ffffff;border:1px solid var(--line);border-radius:14px;padding:13px 14px}
+  .side-stat .n{font-size:22px;font-weight:900;color:var(--accent-deep)}
+  .side-stat .l{font-size:11px;color:var(--muted);line-height:1.5}
+  main{flex:1;min-width:0;padding:22px 24px 10px}
+  @media(max-width:820px){
+    aside{width:100%;min-height:0;position:static;border-right:none;border-bottom:1px solid var(--line);display:flex;overflow-x:auto;padding:10px;gap:8px;-webkit-overflow-scrolling:touch}
+    .side-group,.side-stat,.sitem .stxt small,.sitem .chev{display:none}
+    .sitem{flex:none;margin:0;padding:7px 12px 7px 8px;background:#fff;border-color:var(--line)}
+    .sitem .tile{width:30px;height:30px;font-size:15px;border-radius:9px}
+    .sitem .stxt b{font-size:12.5px}
+    .layout{flex-direction:column}
+    main{padding:16px}
+    .brand img{width:42px;height:42px}
+    .brand .bt .n{font-size:19px}
+  }
+
+  /* ===== ticker ===== */
+  .ticker{margin-top:14px;background:var(--bg-soft);border:1px solid var(--line);border-radius:10px;overflow:hidden;white-space:nowrap;padding:7px 0;font-size:13px;color:var(--muted)}
+  .ticker-track{display:inline-block;animation:tick 30s linear infinite}
+  .ticker b{color:var(--accent-deep)} .ticker .hit{color:var(--ink-mint);font-weight:700}
+  @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ===== sections ===== */
+  .sec-head{display:flex;align-items:center;gap:12px;margin:30px 0 14px}
+  .sec-head .no{font-size:11px;color:var(--accent-deep);letter-spacing:.25em;font-weight:700}
+  .sec-head h2{font-size:1.45rem;font-weight:900;color:var(--text);display:flex;align-items:center;gap:10px}
+  .sec-head h2::before{content:"";width:12px;height:12px;border-radius:4px;background:var(--accent);flex:none}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:820px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;display:block;box-shadow:0 8px 22px rgba(23,23,23,.05);transition:transform .25s,border-color .25s}
+  .card:hover{transform:translateY(-4px);border-color:var(--accent)}
+  .card .thumb{width:100%;height:170px;object-fit:cover;display:block}
+  .card .body{padding:18px 22px 22px}
+  .card .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.12em;padding:3px 9px;border-radius:999px}
+  .tag-g{background:var(--accent-soft);color:var(--accent-deep);border:1px solid #f5d9bd}
+  .tag-l{background:var(--pastel-rose);color:var(--ink-rose);border:1px solid #f3c9da}
+  .card h3{font-size:19px;font-weight:900;margin:10px 0 2px;color:var(--text)}
+  .card .q{font-size:16px;font-weight:800;margin:6px 0}
+  .card .q em{font-style:normal;color:var(--accent-deep)}
+  .card p{color:var(--muted);font-size:13px}
+  .card .go{margin-top:12px;font-weight:800;font-size:13px;color:var(--accent-deep)}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  @media(max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center;box-shadow:0 6px 16px rgba(23,23,23,.04)}
+  .stat .num{font-size:26px;font-weight:900;color:var(--text)}
+  .stat .lbl{font-size:11px;color:var(--muted)}
+  .mags{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  @media(max-width:820px){.mags{grid-template-columns:1fr}}
+  .mag{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;font-size:13px;color:var(--muted);display:block;box-shadow:0 6px 16px rgba(23,23,23,.04);transition:border-color .25s}
+  .mag:hover{border-color:var(--accent)}
+  .mag b{display:block;color:var(--text);font-size:15px}
+  .why{background:var(--bg-soft);border:1px dashed var(--line);border-radius:14px;padding:18px 20px;color:var(--body);font-size:14px}
+  .why b{color:var(--text)}
+  .sports{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:820px){.sports{grid-template-columns:1fr}}
+  .sport{display:flex;gap:14px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px;text-decoration:none;box-shadow:0 8px 22px rgba(23,23,23,.05);transition:transform .25s,border-color .25s}
+  .sport:hover{transform:translateY(-3px);border-color:var(--accent)}
+  .sport .tile{width:52px;height:52px;flex:none;border-radius:14px;display:flex;align-items:center;justify-content:center;box-shadow:none}
+  .sport .tile svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .sport b{display:block;font-size:17px;font-weight:900;color:var(--text)}
+  .sport p{color:var(--muted);font-size:12.5px;line-height:1.6;margin-top:2px}
+  .sport .go{margin-top:8px;font-weight:800;font-size:12.5px;color:var(--accent-deep)}
+  /* ===== special features ===== */
+  .special-card{display:block;text-decoration:none;background:#ffffff;border:1px solid var(--line);border-radius:20px;padding:20px 22px;color:var(--text);box-shadow:0 8px 22px rgba(23,23,23,.05);transition:transform .25s,border-color .25s}
+  .special-card:hover{transform:translateY(-3px);border-color:var(--accent)}
+  .special-card .stag{display:inline-block;font-size:10.5px;font-weight:900;letter-spacing:.22em;color:#fff;background:var(--accent);border-radius:999px;padding:3px 11px}
+  .special-card h3{font-size:20px;font-weight:900;margin:10px 0 2px;line-height:1.4;color:var(--text)}
+  .special-card .meta{font-weight:700;font-size:14px}
+  .special-card .meta .days{color:var(--accent-deep);font-size:1.15em;font-weight:900}
+  .special-card p{color:var(--muted);font-size:13px;margin-top:4px}
+  .special-card .go{margin-top:10px;font-weight:800;font-size:13px;color:var(--accent-deep)}
+  /* ===== pillar cards ===== */
+  .labcard{display:flex;gap:18px;align-items:flex-start;background:#ffffff;border:1px solid var(--line);border-radius:20px;padding:22px;text-decoration:none;box-shadow:0 8px 22px rgba(23,23,23,.05);transition:transform .25s,border-color .25s}
+  .labcard:hover{transform:translateY(-3px);border-color:var(--accent)}
+  .labcard.p-life{background:var(--pastel-peach)}
+  .labcard.p-story{background:var(--pastel-rose)}
+  .labcard.p-race{background:var(--pastel-sky)}
+  .labcard.p-learn{background:var(--pastel-mint)}
+  .labcard .pimg{width:170px;aspect-ratio:4/3;object-fit:cover;border-radius:16px;flex:none;background:#fff}
+  .labcard .tile{width:64px;height:64px;flex:none;border-radius:16px;display:flex;align-items:center;justify-content:center;box-shadow:none}
+  .labcard .tile svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .labcard b{display:block;font-size:20px;font-weight:900;color:var(--text)}
+  .labcard p{color:var(--body);font-size:13.5px;line-height:1.65;margin-top:3px}
+  .labcard .go{margin-top:9px;font-weight:800;font-size:13px;color:var(--accent-deep);display:inline-block}
+  .labcard .cardthumb{width:100%;max-width:100%;height:190px;object-fit:cover;border-radius:12px;display:block;margin:10px 0 4px}
+  @media(max-width:820px){.labcard{padding:18px;flex-direction:column}.labcard .pimg{width:100%;max-width:300px}.labcard .tile{width:52px;height:52px;border-radius:14px}.labcard .tile svg{width:26px;height:26px}.special-card{padding:18px}}
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+  .reveal.on{opacity:1;transform:none}
+  footer{border-top:1px solid var(--line);margin-top:20px;padding:18px 0 18px;color:var(--muted);font-size:12px;text-align:center}
+.ic{width:1.05em;height:1.05em;vertical-align:-.17em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sitem .tile svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:760px){.sitem .tile svg{width:16px;height:16px}}
+
+/* responsive polish */
+img{max-width:100%}
+html,body{overflow-x:clip}
+@media(max-width:820px){
+main{padding:14px 12px 14px}
+.sec-head{margin:24px 0 12px}
+.why{padding:15px 16px;font-size:13.5px;line-height:1.8}
+.topbar-in{padding:10px 12px;gap:10px}
+.topbar .ext{padding:7px 10px;font-size:12px;white-space:nowrap}
+.mag{padding:13px 14px}
+.quickchips-in{padding:8px 12px}
+}
+@media(max-width:420px){
+.stats{gap:9px}
+.stat .num{font-size:22px}
+}
+@media(max-width:820px){
+.layout{align-items:stretch}
+main{width:100%;min-width:0;box-sizing:border-box}
+aside{scrollbar-width:none}
+aside::-webkit-scrollbar{display:none}
+.reveal{opacity:1 !important;transform:none !important;transition:none !important}
+}
+.next3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  @media(max-width:820px){.next3{grid-template-columns:1fr}}
+  .next-card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:16px 18px;text-decoration:none;display:block;box-shadow:0 6px 16px rgba(23,23,23,.04);transition:border-color .25s}
+  .next-card:hover{border-color:var(--accent)}
+  .next-card b{display:block;font-size:15px;color:var(--text)}
+  .next-card p{color:var(--muted);font-size:13px;margin-top:6px;line-height:1.6}
+  .next-card .go{margin-top:10px;font-weight:800;font-size:13px;color:var(--accent-deep)}
+  .next-card .cardthumb{width:100%;height:130px;object-fit:cover;border-radius:12px;display:block;margin-bottom:10px}
+
+/* ===== Bento UI (NUMBERS section) ===== */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:1fr;gap:12px}
+.bento .bcell{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px;text-decoration:none;display:flex;flex-direction:column;justify-content:center;overflow:hidden;box-shadow:0 6px 16px rgba(23,23,23,.04);transition:transform .2s ease-out,border-color .2s ease-out,box-shadow .2s ease-out}
+a.bcell:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 12px 26px rgba(23,23,23,.08)}
+a.bcell:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.bento .b-total{grid-column:span 2;grid-row:span 2;background:linear-gradient(150deg,var(--accent-soft),var(--pastel-peach));color:var(--text);border-color:#f5d9bd;padding:26px}
+.bento .b-total .bk{font-size:11px;letter-spacing:.22em;font-weight:800;color:var(--accent-deep)}
+.bento .b-total .bignum{font-size:clamp(56px,7.5vw,84px);font-weight:900;line-height:1.05;margin:8px 0 4px;font-variant-numeric:tabular-nums;color:var(--text)}
+.bento .b-total .bl{font-size:13px;color:var(--body);line-height:1.6}
+.bento .b-wide{grid-column:span 2}
+.bento .bk{font-size:10.5px;letter-spacing:.18em;font-weight:800;color:var(--accent-deep)}
+.bento .bnum{font-size:34px;font-weight:900;line-height:1.15;font-variant-numeric:tabular-nums;color:var(--text)}
+.bento .bnum small{font-size:15px;font-weight:800;color:var(--muted)}
+.bento .bl{font-size:12px;color:var(--muted);line-height:1.55;margin-top:2px}
+.bento .bgo{margin-top:8px;font-weight:800;font-size:12.5px;color:var(--accent-deep)}
+.bento .bcell .tile{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:8px;box-shadow:none}
+.bento .bcell .tile svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:820px){
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+  .bento .b-total{grid-column:span 2;grid-row:auto}
+  .bento .b-wide{grid-column:span 2}
+}
+@media(max-width:420px){.bento{grid-template-columns:1fr}.bento .b-total,.bento .b-wide{grid-column:span 1}}
+@media(prefers-reduced-motion:reduce){
+  .bento .bcell{transition:none}
+  a.bcell:hover{transform:none}
+}
+
+/* ===== micro-interactions ===== */
+.card,.sport,.special-card,.labcard{transition:transform .2s ease-out,border-color .2s ease-out}
+.mag,.next-card{transition:border-color .2s ease-out}
+.sitem{transition:background .2s ease-out,border-color .2s ease-out,transform .2s ease-out}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1 !important;transform:none !important;transition:none !important}
+  .ticker-track{animation:none}
+  .card:hover,.sport:hover,.special-card:hover,.labcard:hover{transform:none}
+}
+
+/* ===== learning lab ===== */
+.learn{background:linear-gradient(150deg,var(--accent-soft),#ffffff 78%);border:1.5px solid #f5d9bd;border-radius:20px;padding:20px 22px;box-shadow:0 8px 22px rgba(23,23,23,.05)}
+.learn .lead{font-size:14px;color:var(--body);line-height:1.75}
+.learn .lead b{color:var(--text)}
+.learn-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+@media(max-width:820px){.learn-cards{grid-template-columns:1fr}.learn{padding:17px 16px}}
+.learn-card{background:#ffffff}
+.learn-card .feats{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.learn-card .feats span{font-size:11px;font-weight:700;color:var(--ink-mint);background:var(--pastel-mint);border:1px solid #cfe7d8;border-radius:999px;padding:2px 9px}
+.learn-soon{margin-top:14px;font-size:12.5px;color:var(--muted);border:1.5px dashed var(--line);border-radius:12px;padding:9px 13px;background:rgba(255,255,255,.65)}
+.learn-soon b{color:var(--accent-deep)}
+a.next-card.learn-card{position:relative;overflow:hidden;transition:transform .2s ease-out,border-color .2s ease-out,box-shadow .2s ease-out}
+a.next-card.learn-card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 12px 26px rgba(23,23,23,.09)}
+.learn-card .lvis{display:flex;align-items:center;gap:12px;border-radius:12px;padding:10px 14px;margin-bottom:12px}
+.learn-card .lvis .lv-ic{font-size:30px;line-height:1}
+.learn-card .lvis .lv-stat{font-weight:900;font-size:15.5px;color:var(--text);line-height:1.4;font-family:"Zen Maru Gothic","Noto Sans JP",sans-serif}
+.learn-card .lvis .lv-stat small{display:block;font-size:11.5px;font-weight:700;color:var(--muted)}
+.learn-card .lv-lang{background:linear-gradient(120deg,var(--pastel-peach),var(--accent-soft))}
+.learn-card .lv-hand{background:linear-gradient(120deg,var(--pastel-mint),#eef7f0)}
+.learn-card .lnew{position:absolute;top:12px;right:12px;background:var(--accent);color:#fff;font-size:10.5px;font-weight:900;letter-spacing:.12em;border-radius:999px;padding:2px 9px;box-shadow:0 3px 8px rgba(249,115,22,.35)}
+@media(prefers-reduced-motion:reduce){a.next-card.learn-card{transition:none}a.next-card.learn-card:hover{transform:none}}
+
+/* ===== today updates ===== */
+.sec-head .tdate{font-size:12px;color:var(--muted);font-weight:700}
+.today-card .tnum{font-size:14.5px;font-weight:800;color:var(--text);margin-top:4px;line-height:1.55}
+.today-card .tnum b{color:var(--accent-deep)}
+
+/* ===== hero + pillars + popular (white redesign 2026-12-16) ===== */
+.t-story{background:var(--pastel-rose);color:var(--ink-rose)}
+.hero{background:#ffffff;background-image:radial-gradient(circle at 94% 6%,var(--pastel-peach) 0 70px,transparent 71px),radial-gradient(circle at 97% 94%,var(--pastel-mint) 0 52px,transparent 53px),radial-gradient(circle at 3% 96%,var(--pastel-sky) 0 44px,transparent 45px);border:1px solid var(--line);border-radius:20px;padding:26px 28px;color:var(--text);box-shadow:0 8px 22px rgba(23,23,23,.05);margin-bottom:16px}
+.hero .hk{font-size:11px;letter-spacing:.25em;color:var(--accent-deep);font-weight:800}
+.hero .h1line{font-size:clamp(1.7rem,4.6vw,2.7rem);font-weight:900;line-height:1.45;margin-top:8px;color:var(--text)}
+.hero .h1line .uline{background:linear-gradient(transparent 62%,var(--accent-soft) 62%)}
+.hero .hsub{color:var(--muted);font-size:13.5px;margin-top:6px;line-height:1.7}
+.hero-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.hero-photos img{width:100%;height:118px;object-fit:cover;border-radius:14px;display:block}
+.hero-placards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.hero-placards a.learn img{object-fit:contain;background:var(--pastel-mint)}
+.hero-placards a{text-decoration:none;text-align:center}
+.hero-placards img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px;display:block;border:1px solid var(--line)}
+.hero-placards span{display:block;font-size:12px;font-weight:800;color:var(--body);margin-top:6px}
+.hero .hstats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.hero .hstat{background:var(--bg-soft);border:1px solid var(--line);border-radius:14px;padding:12px 14px;text-align:center}
+.hero .hstat .hn{font-size:26px;font-weight:900;font-variant-numeric:tabular-nums;color:var(--text)}
+.hero .hstat .hn small{font-size:14px;font-weight:800;color:var(--muted)}
+.hero .hstat .hl{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.5}
+@media(max-width:820px){.hero{padding:20px 18px}.hero .hstats{gap:8px}.hero .hstat{padding:10px 8px}.hero .hstat .hn{font-size:20px}.hero-photos img{height:84px}.hero-placards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:420px){.hero .hstats{grid-template-columns:1fr}}
+.pop-tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.1em;color:var(--accent-deep);border:1px solid #f5d9bd;background:var(--accent-soft);border-radius:999px;padding:2px 9px;margin-bottom:6px}
+.sub-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.sub-links a{font-size:12.5px;font-weight:800;color:var(--accent-deep);text-decoration:none;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 13px;transition:border-color .2s ease-out}
+.sub-links a:hover{border-color:var(--accent)}
+
+/* ===== bar graphs (viz) ===== */
+.viz{display:block;height:10px;border-radius:999px;background:var(--bg-soft);border:1px solid var(--line);overflow:hidden;margin:3px 0 9px}
+.viz>span{display:block;height:100%;background:var(--accent);border-radius:999px}
+.viz>span.alt{background:#bdbdb2}
+.viz.light{background:rgba(255,255,255,.65)}
+.viz-row{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--muted);margin-top:6px}
+.viz-val{font-weight:800;color:var(--text);white-space:nowrap}
+.viz-wrap{margin-top:10px}
+
+/* ===== display fixes (2026-12-16, 540px inspection) ===== */
+/* item1: today cards — keep number+unit together (CSS-only; section HTML untouched) */
+.today-card .tnum b{white-space:nowrap}
+/* item3: utility + bar-label wrapping in popular cards */
+.nw{white-space:nowrap}
+.next-card .viz-row>span:first-child{word-break:keep-all}
+.next-card .viz-row{align-items:baseline}
+/* item6: section headings — balanced wrap, slightly smaller on small screens */
+.sec-head h2{text-wrap:balance}
+@media(max-width:820px){.sec-head h2{font-size:1.3rem}}
+/* item7: next-card titles — relaxed line-height/spacing so glyphs never crowd */
+.next-card b{line-height:1.5;letter-spacing:.01em}
+/* item8/9: ad iframes (incl. ones injected after load) must fit the container */
+main iframe,body>iframe{max-width:100%!important}
 </style>
-<link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#0b0f1a">
-<link rel="apple-touch-icon" href="/icon-192.png">
+
+<style>
+/* ===== wide layout: use the whole width (2026-12-16) ===== */
+.adslot{text-align:center;margin:28px 0 8px}
+@media(min-width:1150px){
+  main{padding:26px 32px 10px}
+  .hero{padding:34px 38px}
+  .hero-photos img{height:180px}
+  .hero-placards{max-width:1020px;margin-left:auto;margin-right:auto}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .card .thumb{height:210px}
+  .sports{grid-template-columns:repeat(4,1fr)}
+  .mags{grid-template-columns:repeat(4,1fr)}
+  .labcard .pimg{width:230px}
+  .labcard .cardthumb{height:250px}
+  .next-card .cardthumb{height:170px}
+}
+</style>
+<!--HP_META_START hash=d7ad392bf637dad2 modified=2026-12-23 -->
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:title" content="AI研究部ポータル｜AIを使って、どこまでできるか">
+<meta property="og:description" content="AI研究部の玄関。公営競技の全レース検証、暮らしの損得検証『白黒ラボ』、昔話と古典を記録で読み直すシリーズ、書いて覚える無料の学習アプリ『学習Lab』まで、AIを使って運営する実験の入口です。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-kenkyubu.com/">
+<meta property="og:site_name" content="AI研究部">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://ai-kenkyubu.com/portal/assets/banner.webp">
+<meta property="og:image:width" content="2352">
+<meta property="og:image:height" content="1008">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai-kenkyubu.com/portal/assets/banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://ai-kenkyubu.com/",
+  "description": "AI研究部の玄関。公営競技の全レース検証、暮らしの損得検証『白黒ラボ』、昔話と古典を記録で読み直すシリーズ、書いて覚える無料の学習アプリ『学習Lab』まで、AIを使って運営する実験の入口です。",
+  "inLanguage": "ja",
+  "image": [
+    "https://ai-kenkyubu.com/portal/assets/banner.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "AI研究部",
+    "url": "https://ai-kenkyubu.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AI研究部",
+    "url": "https://ai-kenkyubu.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ai-kenkyubu.com/portal/assets/logo.webp"
+    }
+  },
+  "name": "AI研究部ポータル｜AIを使って、どこまでできるか",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "AI研究部",
+    "url": "https://ai-kenkyubu.com/"
+  },
+  "@id": "https://ai-kenkyubu.com/#webpage",
+  "dateModified": "2026-12-23"
+}
+</script>
+<!--HP_META_END-->
 <script>
 (function(){
-  // 旧トップページへのアンカーリンク（note記事など）を、新構成の該当ページへ振り分ける
-  var map = {
-    '#dashboard': '/keirin.html#dashboard',
-    '#boat': '/boat.html#boat',
-    '#graphs': '/keirin.html#graphs',
-    '#riders': '/riders.html',
-    '#rules': '/keirin.html#rules',
-    '#links': '/portal/',
-    '#projects': '/portal/'
-  };
-  var target = map[location.hash] || '/portal/';
-  location.replace(target);
+  var map = {'#dashboard':'/keirin.html#dashboard','#boat':'/boat.html#boat','#graphs':'/keirin.html#graphs','#riders':'/riders.html','#rules':'/keirin.html#rules'};
+  if (map[location.hash]) location.replace(map[location.hash]);
 })();
 </script>
 </head>
 <body>
-<div class="wrap">
-<h1>AI研究部のトップはポータルへ移転しました</h1>
-<p>自動でポータルへ移動します。移動しない場合は、下のリンクから進んでください。<br>競輪・競艇・競馬の検証は、それぞれのスポーツのトップページで公開しています。</p>
-<div class="links">
-<a href="/portal/">AI研究部ポータル →</a>
-<a href="/keirin.html">競輪 予想検証トップ →</a>
-<a href="/boat.html">競艇 予想検証トップ →</a>
-<a href="/horses.html">競馬 重賞特集トップ →</a>
+
+<div class="topbar"><div class="topbar-in">
+  <a class="brand" href="/">
+    <img src="/portal/assets/logo.webp" alt="AI研究部ロゴ">
+    <span class="bt"><span class="n">AI<span class="grad">研究部</span></span><br><span class="s">AI RESEARCH LAB PORTAL</span></span>
+  </a>
+  <span class="sp"></span>
+  <a class="ext" href="https://note.com/calm_dbai"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5h8L19 7.5v14H6z"/><path d="M13.5 2.5V8H19"/><path d="M9 12.5h6M9 16h6"/></svg> note</a>
+  <a class="ext" href="https://x.com/nukodbai">X</a>
+  <a class="ext" href="https://ai-kenkyubu.com/en/">English</a>
+</div></div>
+<div class="quickchips"><div class="quickchips-in">
+  <a href="https://ai-kenkyubu.com/riders.html">選手データ</a>
+  <a href="https://ai-kenkyubu.com/live.html">ライブ配信リンク集</a>
+      <a href="https://ai-kenkyubu.com/venues-boat.html">競艇 場別データ（全24場）</a>
+      <a href="https://ai-kenkyubu.com/venues-keirin.html">競輪 場別データ（40場）</a>
+      <a href="https://ai-kenkyubu.com/venues.html">競輪場・競艇場データ</a>
+      <a href="https://ai-kenkyubu.com/boat-1course.html">競艇・場別1コース勝率</a>
+      <a href="https://ai-kenkyubu.com/keirin-venue-rough.html">競輪・場別「荒れ度」</a>
+  <a href="https://note.com/calm_dbai">note</a>
+  <a href="https://ai-kenkyubu.com/monogatari.html">記録で読み直す</a>
+  <a href="/shirokuro-lab/">白黒ラボ</a>
+  <a href="https://ai-kenkyubu.com/learn/language.html">語学アプリ（学習Lab）</a>
+  <a href="https://ai-kenkyubu.com/learn/handwriting.html">美文字道場（学習Lab）</a>
+</div></div>
+
+<h1 style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0">AI研究部ポータル｜AIを使って、どこまでできるか</h1>
+<div class="layout">
+
+  <aside>
+    <div class="side-group">MENU</div>
+    <a class="sitem" href="/"><span class="tile t-portal"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg></span><span class="stxt"><b>ポータルTOP</b><small>AI研究部の玄関</small></span><span class="chev">›</span></a>
+    <div class="side-group">実験プロジェクト</div>
+    <a class="sitem" href="/shirokuro-lab/"><span class="tile t-lab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3h5"/><path d="M10.5 3v5.2L5.2 18a2.3 2.3 0 0 0 2 3.5h9.6a2.3 2.3 0 0 0 2-3.5L13.5 8.2V3"/><path d="M7.6 14.5h8.8"/></svg></span><span class="stxt"><b>AI研究部 白黒ラボ</b><small>暮らしの損得を数字で検証</small></span><span class="badge">NEW</span><span class="chev">›</span></a>
+    <a class="sitem" href="#learning"><span class="tile t-learn"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-1.8-1.5-4-2-8-2v14c4 0 6.2.5 8 2 1.8-1.5 4-2 8-2V4c-4 0-6.2.5-8 2z"/><path d="M12 6v14"/></svg></span><span class="stxt"><b>学習Lab</b><small>語学アプリと美文字道場</small></span><span class="badge">NEW</span><span class="chev">›</span></a>
+    <a class="sitem" href="https://ai-kenkyubu.com/price-watch.html"><span class="tile t-price"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 3.5H11L20.5 13a2 2 0 0 1 0 2.8l-4.7 4.7a2 2 0 0 1-2.8 0L3.5 11z"/><circle cx="8" cy="8" r="1.6"/></svg></span><span class="stxt"><b>AI物価観測所</b><small>21品目の値動きを定期観測</small></span><span class="badge">NEW</span><span class="chev">›</span></a>
+    <a class="sitem" href="https://ai-kenkyubu.com/monogatari.html"><span class="tile t-story"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13A2.5 2.5 0 0 1 6.5 3z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/></svg></span><span class="stxt"><b>記録で読み直す</b><small>昔話と古典を記録で読み直す</small></span><span class="badge">NEW</span><span class="chev">›</span></a>
+    <a class="sitem" href="https://ai-kenkyubu.com/keirin.html"><span class="tile t-gamble"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="16.5" r="3.4"/><circle cx="18.5" cy="16.5" r="3.4"/><path d="M5.5 16.5L9.8 8.5h5.7l3 8"/><path d="M9.8 8.5L12.3 16.5h6.2"/><path d="M8.2 6h3.2"/></svg></span><span class="stxt"><b>競輪 予想検証</b><small>全レース検証・ダッシュボード</small></span><span class="chev">›</span></a>
+    <a class="sitem" href="https://ai-kenkyubu.com/boat.html"><span class="tile t-boat"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14.5V5.5"/><path d="M12 5.5l5.5 6H12"/><path d="M4 15.5l1.6 3.5h12.8L20 15.5"/><path d="M2 21.8c2.2 0 2.2 1.4 4.4 1.4S8.6 21.8 10.8 21.8s2.2 1.4 4.4 1.4 2.2-1.4 4.4-1.4"/></svg></span><span class="stxt"><b>競艇 予想検証</b><small>全レース検証・ダッシュボード</small></span><span class="chev">›</span></a>
+    <a class="sitem" href="https://ai-kenkyubu.com/horses.html"><span class="tile t-keiba"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21.5v-19"/><path d="M5 4.5c4-2.2 7 1.8 14 0v8.5c-7 1.8-10-2.2-14 0"/></svg></span><span class="stxt"><b>競馬 重賞検証</b><small>重賞特集・注目馬と騎手</small></span><span class="chev">›</span></a>
+    <a class="sitem" href="https://ai-kenkyubu.com/autorace.html"><span class="tile t-auto"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15a8 8 0 1 1 16 0"/><path d="M12 15l4.2-4.2"/><circle cx="12" cy="15" r="1.3"/></svg></span><span class="stxt"><b>オートレース データ検証</b><small>データ蓄積・傾向分析</small></span><span class="chev">›</span></a>
+    <div class="side-group">データ</div>
+    <a class="sitem" href="https://ai-kenkyubu.com/horses.html"><span class="tile t-keiba"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21.5v-19"/><path d="M5 4.5c4-2.2 7 1.8 14 0v8.5c-7 1.8-10-2.2-14 0"/></svg></span><span class="stxt"><b>競馬 重賞特集</b><small>注目馬と騎手データ</small></span><span class="chev">›</span></a>
+    <a class="sitem" href="https://ai-kenkyubu.com/riders.html"><span class="tile t-rider"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M8.8 13.6L7 21l5-2.6L17 21l-1.8-7.4"/></svg></span><span class="stxt"><b>選手データ</b><small>競輪GP出場選手</small></span><span class="chev">›</span></a>
+    <a class="sitem" href="https://ai-kenkyubu.com/live.html"><span class="tile t-live"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 9.3l5 2.7-5 2.7z" fill="currentColor" stroke="none"/></svg></span><span class="stxt"><b>ライブ配信リンク集</b><small>公式YouTubeまとめ</small></span><span class="chev">›</span></a>
+    <div class="side-group">記録</div>
+    <a class="sitem" href="https://note.com/calm_dbai"><span class="tile t-note"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5h8L19 7.5v14H6z"/><path d="M13.5 2.5V8H19"/><path d="M9 12.5h6M9 16h6"/></svg></span><span class="stxt"><b>note</b><small>毎日の記録と連載</small></span><span class="chev">›</span></a>
+    <div class="side-stat"><div class="n">8,033</div><div class="l">これまでに検証したレース数（競輪＋競艇／競輪は2026年12月22日・競艇は12月21日時点）</div></div>
+  </aside>
+
+  <main>
+    <!-- hero -->
+    <div class="hero reveal">
+      <div class="hk">AI RESEARCH LAB ― AIを使って運営する検証サイト</div>
+      <div class="h1line">予想も、暮らしの検証も、物語の読み直しも。<span class="uline">AIを使って検証して、結果を数字のまま公開します。</span></div>
+      <p class="hsub">公営競技の全レース検証、日常の損得の試算、昔話と古典の読み直し。外れた結果も隠さず、毎日の検証はその夜に公開しています。</p>
+      <div class="hero-photos">
+        <img src="/portal/assets/robot-vacuum.jpg" alt="暮らしの検証のイメージ（ロボット掃除機）">
+        <img src="/portal/assets/bamboo-moon.jpg" alt="物語を読み直すイメージ（竹林と月）">
+        <img src="/portal/assets/keirin.jpg" alt="公営競技の検証イメージ（競輪）">
+      </div>
+      <div class="hero-placards">
+        <a href="/shirokuro-lab/"><img src="/portal/assets/placard-shirokuro.webp" alt="白黒ラボの案内キャラクター"><span>生活 ― 暮らしの検証</span></a>
+        <a href="https://ai-kenkyubu.com/monogatari.html"><img src="/portal/assets/placard-marmot.webp" alt="記録で読み直すの案内キャラクター"><span>物語 ― 記録で読み直す</span></a>
+        <a href="https://ai-kenkyubu.com/racing.html"><img src="/portal/assets/placard-yomi.webp" alt="公営競技の案内キャラクター"><span>公営競技 ― 予想検証</span></a>
+        <a class="learn" href="https://ai-kenkyubu.com/learn/"><img src="https://ai-kenkyubu.com/learn/img/enamaru.webp" alt="学習Labの案内役、シマエナガのエナまる"><span>学習 ― 書いて覚える</span></a>
+      </div>
+      <div class="hstats">
+        <div class="hstat"><div class="hn"><span id="heroRaces">8,033</span></div><div class="hl">検証したレース数（競輪＋競艇・通算）</div></div>
+        <div class="hstat"><div class="hn"><span data-report-count>32</span><small> 本</small></div><div class="hl">白黒ラボ検証レポート</div></div>
+        <div class="hstat"><div class="hn"><span id="heroFollowers">71</span><small> 人</small></div><div class="hl">noteフォロワー</div></div>
+      </div>
+    </div>
+
+    <!-- ticker -->
+    <div class="ticker"><div class="ticker-track" id="tt"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="16.5" r="3.4"/><circle cx="18.5" cy="16.5" r="3.4"/><path d="M5.5 16.5L9.8 8.5h5.7l3 8"/><path d="M9.8 8.5L12.3 16.5h6.2"/><path d="M8.2 6h3.2"/></svg> 競輪 累計3,324レース検証済み・三連単 <b>20.7%</b>　・　<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14.5V5.5"/><path d="M12 5.5l5.5 6H12"/><path d="M4 15.5l1.6 3.5h12.8L20 15.5"/><path d="M2 21.8c2.2 0 2.2 1.4 4.4 1.4S8.6 21.8 10.8 21.8s2.2 1.4 4.4 1.4 2.2-1.4 4.4-1.4"/></svg> 競艇 累計4,709レース・三連単 <b>21.9%</b>　・　<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3h5"/><path d="M10.5 3v5.2L5.2 18a2.3 2.3 0 0 0 2 3.5h9.6a2.3 2.3 0 0 0 2-3.5L13.5 8.2V3"/><path d="M7.6 14.5h8.8"/></svg> 白黒ラボ レポート<span data-report-count>32</span>本公開中　・　<span class="hit">検証は毎日更新中</span>　・　※数字は競輪が2026年12月22日時点、競艇は12月21日分まで　・　</span></div></div>
+
+    <!-- learning lab（学習系アプリの入口。カードはここに足していく） -->
+    <div class="sec-head reveal" id="learning"><span class="no">LEARN</span><h2>学習Lab ― 無料で書いて覚える学習アプリ（語学・美文字）</h2></div>
+    <div class="learn reveal">
+      <p class="lead"><img src="https://ai-kenkyubu.com/learn/img/enamaru-face.webp" alt="学習Labの案内役、シマエナガのエナまる" style="width:52px;height:52px;object-fit:cover;border-radius:50%;vertical-align:middle;margin-right:8px">AI研究部の学習専用ページ「学習Lab」です。語学と美文字の2つのアプリを公開しています。どちらも<b>無料・ログインなし</b>で、進み具合はあなたの端末にだけ保存されます。書いた量と続けた日数が数字で積み上がるので、自分のペースで続けられます。案内役はシマエナガの「エナまる」です。</p>
+      <div class="learn-cards">
+        <a class="next-card learn-card" href="https://ai-kenkyubu.com/learn/language.html" data-goatcounter-click="learn-language">
+          <span class="lnew">NEW</span>
+          <span class="lvis lv-lang"><span class="lv-ic" aria-hidden="true">🐣</span><span class="lv-stat">2,000問・全問発音つき<small>解くほど鳥が育つ育成つき</small></span></span>
+          <span class="pop-tag">学習Lab ｜ 語学</span>
+          <b>語学アプリ ― 英語・韓国語・中国語・日本語</b>
+          <p>4コース×500問＝2,000問、全問に発音つき（フレーズと例文）。「書く」「カード」「4択クイズ」「一覧」の4つの練習方法があり、キーボードでも手書き（ペン対応）でも書けます。勉強すると鳥が卵から育つ育成つきです。</p>
+          <span class="feats"><span>全問発音つき</span><span>手書き・ペン対応</span><span>鳥の育成つき</span><span>無料・ログインなし</span></span>
+          <div class="go">語学アプリを開く →</div>
+        </a>
+        <a class="next-card learn-card" href="https://ai-kenkyubu.com/learn/handwriting.html" data-goatcounter-click="learn-handwriting">
+          <span class="lnew">NEW</span>
+          <span class="lvis lv-hand"><span class="lv-ic" aria-hidden="true">✒️</span><span class="lv-stat">3コース・15レッスン<small>ペンと筆圧で書く練習</small></span></span>
+          <span class="pop-tag">学習Lab ｜ 美文字</span>
+          <b>美文字道場 ― かな・漢字・ハングル</b>
+          <p>日本人向け美文字、外国人向けのかな・漢字、ハングルの3コース・15レッスン。全レッスンに「意識するポイント」と崩れ方の直し方がつき、お手本→薄いガイド→ガイドなしの3段階で練習します。点数で断定はせず、お手本と重ねて自分で比べる方式です。名前や封筒など、実際に書く場面の練習もあります。</p>
+          <span class="feats"><span>ペンの筆圧対応</span><span>3段階の練習</span><span>名前・封筒の練習</span><span>無料・ログインなし</span></span>
+          <div class="go">美文字道場を開く →</div>
+        </a>
+      </div>
+      <p class="learn-soon"><b>順次追加予定</b> ― 学習Labには、新しいコースとレッスンをこれから足していきます。</p>
+    </div>
+
+    <!-- today updates -->
+    <div class="sec-head reveal"><span class="no">TODAY</span><h2>今日の更新</h2><span class="tdate" id="todayDate"></span></div>
+    <div class="next3">
+      <a class="next-card today-card reveal" href="https://ai-kenkyubu.com/keirin.html">
+        <b>競輪 ― 検証結果</b>
+        <div class="tnum" id="todayKeirin">全レースの予想と検証結果を毎晩公開しています</div>
+        <p>今日の予想とダッシュボードはこちら。</p>
+        <div class="go">競輪トップへ →</div>
+      </a>
+      <a class="next-card today-card reveal" href="https://ai-kenkyubu.com/boat.html">
+        <b>競艇 ― 検証結果</b>
+        <div class="tnum" id="todayBoat">全レースの予想と検証を毎日公開</div>
+        <p>今日の予想とダッシュボードはこちら。</p>
+        <div class="go">競艇トップへ →</div>
+      </a>
+      <a class="next-card today-card reveal" href="https://ai-kenkyubu.com/autorace.html">
+        <b>オートレース ― データ検証</b>
+        <div class="tnum" id="todayAuto">毎日の予想検証と累計を公開中</div>
+        <p>毎日の検証結果と累計はこちら。</p>
+        <div class="go">オートレーストップへ →</div>
+      </a>
+      <a class="next-card today-card reveal" href="https://ai-kenkyubu.com/horses.html">
+        <b>競馬 ― 重賞検証</b>
+        <div class="tnum">JRA重賞＋各場メインを検証</div>
+        <p>週末の重賞特集と注目馬・騎手データはこちら。</p>
+        <div class="go">競馬トップへ →</div>
+      </a>
+      <a class="next-card today-card reveal" href="https://note.com/calm_dbai">
+        <b>note ― 新着記事</b>
+        <div class="tnum" id="todayNote">毎日の検証記録と連載を公開しています</div>
+        <p>最新の記事一覧はこちら。</p>
+        <div class="go">noteへ →</div>
+      </a>
+      <a class="next-card today-card reveal" href="https://www.youtube.com/@ai-kenkyubu/videos">
+        <b>YouTube ― 新着動画</b>
+        <div class="tnum">検証動画・特集動画を公開中</div>
+        <p>最新の動画一覧はこちら。</p>
+        <div class="go">YouTubeへ →</div>
+      </a>
+    </div>
+
+    <div class="adslot admax-slot"><!-- admax --><script src="https://adm.shinobi.jp/s/0fa86914b2fe80d8d6af60b2792f37d8"></script><!-- admax --></div>
+
+    <!-- tools -->
+    <div class="sec-head reveal"><span class="no">TOOLS</span><h2>自分の数字で計算できるシート</h2></div>
+    <div class="next3">
+      <a class="next-card reveal" href="/shirokuro-lab/denki-yorutoku-calc.html">
+        <b>夜トク8・12 損益分岐の計算</b>
+        <p>月300kWhのモデルでは夜間割合が約79%を超えないと安くなりませんでした。あなたの使用量と夜に使う割合では何%から安くなるか、その場で出ます。</p>
+        <div class="go">計算シートを使う →</div>
+      </a>
+      <a class="next-card reveal" href="/shirokuro-lab/sim-calc.html">
+        <b>格安SIM 乗り換えの計算</b>
+        <p>明細の4つの数字から、乗り換え先に払ってよい月額の上限を出します。上限に届く会社が無ければ「乗り換えないほうが得」が答えです。</p>
+        <div class="go">計算シートを使う →</div>
+      </a>
+      <a class="next-card reveal" href="/shirokuro-lab/tools.html">
+        <b>道具の一覧</b>
+        <p>計算シートと物価観測所を1か所にまとめました。レポートの結論はモデルケースなので、自分の条件に置き換えたいときはこちらです。</p>
+        <div class="go">一覧を見る →</div>
+      </a>
+    </div>
+
+    <!-- special features -->
+    <!--SPECIAL_START-->
+    <div class="sec-head reveal"><span class="no">SPECIAL</span><h2>特集</h2></div>
+    <a class="special-card reveal" href="https://ai-kenkyubu.com/boat-gp2026.html">
+      <span class="stag">SPECIAL FEATURE ― 開催中</span>
+      <h3>ボートレースグランプリ2026 特集</h3>
+      <div class="meta">2026年12月15日（火）〜20日（日）・ボートレース大村（ナイター） ／ <span class="days" id="boatGpStatusPortal">開催中（優勝戦は12月20日）</span></div>
+      <p>SG第41回グランプリ（賞金王決定戦）は終盤です。4日目（12月18日）終了時点でトライアル2ndの得点首位は山田康二の19点、優勝戦へ進める6位のラインは14点でした。12月19日のトライアル最終戦で優勝戦の6名が決まり、優勝戦は12月20日です。経過表と会場データを特集ページで追っています。</p>
+      <div class="go">特集ページを見る →</div>
+    </a>
+    <script>(function(){var el=document.getElementById('boatGpStatusPortal');if(!el)return;var now=new Date(),st=new Date('2026-12-15T00:00:00+09:00'),en=new Date('2026-12-21T00:00:00+09:00');if(now<st)el.textContent='開催まで あと '+Math.ceil((st-now)/86400000)+' 日';else if(now<en)el.textContent='開催中（優勝戦は12月20日）';else el.textContent='開催は終了しました（12月20日）';})();</script>
+    <a class="special-card reveal" href="https://ai-kenkyubu.com/arima2026.html" style="margin-top:14px">
+      <span class="stag">SPECIAL FEATURE</span>
+      <h3>有馬記念2026 特集</h3>
+      <div class="meta">2026年12月27日（日）・中山競馬場 ／ <span class="days" id="arimaStatusPortal">開催まで あと 8 日</span></div>
+      <p>第71回有馬記念（GI・芝2500m）。騎手と馬のコンビで見る出走予定馬の戦績と血統データを掲載しています。出走確定と枠順は12月24日の出馬投票後で、確定したら特集ページに反映します。</p>
+      <div class="go">特集ページを見る →</div>
+    </a>
+    <script>(function(){var el=document.getElementById('arimaStatusPortal');if(!el)return;var now=new Date(),st=new Date('2026-12-27T00:00:00+09:00'),en=new Date('2026-12-28T00:00:00+09:00');if(now<st)el.textContent='開催まで あと '+Math.ceil((st-now)/86400000)+' 日';else if(now<en)el.textContent='本日開催';else el.textContent='開催は終了しました（12月27日）';})();</script>
+    <a class="special-card reveal" href="https://ai-kenkyubu.com/gp2026.html" style="margin-top:14px">
+      <span class="stag">SPECIAL FEATURE</span>
+      <h3>KEIRINグランプリ2026 特集</h3>
+      <div class="meta">2026年12月30日（水）・いわき平競輪場 ／ <span class="days" id="gpStatusPortal">開催まで あと 11 日</span></div>
+      <p>出場決定9選手と会場データ、AI研究部の検証予告を掲載しています。レース後は結果も特集ページに反映します。</p>
+      <div class="go">特集ページを見る →</div>
+    </a>
+    <script>(function(){var el=document.getElementById('gpStatusPortal');if(!el)return;var now=new Date(),st=new Date('2026-12-30T00:00:00+09:00'),en=new Date('2026-12-31T00:00:00+09:00');if(now<st)el.textContent='開催まで あと '+Math.ceil((st-now)/86400000)+' 日';else if(now<en)el.textContent='本日開催';else el.textContent='開催は終了しました（12月30日）';})();</script>
+    <!--SPECIAL_END-->
+
+    <!-- popular -->
+    <div class="sec-head reveal"><span class="no">POPULAR</span><h2>人気のコンテンツ</h2></div>
+    <div class="next3">
+      <a class="next-card reveal" href="https://youtu.be/HVo1_KqNQJE">
+        <img class="cardthumb" src="/portal/assets/keirin.jpg" alt="KEIRINグランプリ展望のイメージ">
+        <span class="pop-tag">動画 ｜ 展望ロング</span>
+        <b>KEIRINグランプリ2026展望（YouTube）</b>
+        <p>再生<span class="nw">1,503回</span>・クリック率<span class="nw">10.2%</span>（チャンネル平均の<span class="nw">2倍超</span>）で、チャンネルの総再生時間の約<span class="nw">44%</span>をこの1本が占めています。</p>
+        <span class="viz-wrap">
+          <span class="viz-row"><span>総再生時間に占める割合</span><span class="viz-val">44%</span></span>
+          <span class="viz"><span style="width:44%"></span></span>
+          <span class="viz-row"><span>クリック率（CTR）</span><span class="viz-val">10.2%</span></span>
+          <span class="viz"><span style="width:85%"></span></span>
+          <span class="viz-row"><span>チャンネル平均のCTR</span><span class="viz-val">その半分以下</span></span>
+          <span class="viz"><span class="alt" style="width:40%"></span></span>
+        </span>
+        <div class="go">動画を見る →</div>
+      </a>
+      <a class="next-card reveal" href="/shirokuro-lab/report-033.html">
+        <span class="pop-tag">レポート ｜ 白黒ラボ</span>
+        <b>2027年3月JRダイヤ改正、速くなる区間と遅くなる区間はそれぞれ何分か？</b>
+        <p>速くなるのは最大<span class="nw">3分</span>、所要時間が延びるのは最大<span class="nw">36分</span>でした。外部の鉄道サイトから読者が来て、note版は2日で75ビューを取った検証です。</p>
+        <div class="go">レポートを読む →</div>
+      </a>
+      <a class="next-card reveal" href="https://ai-kenkyubu.com/monogatari.html">
+        <img class="cardthumb" src="/portal/assets/kaguya.jpg" alt="かぐや姫のイメージ">
+        <span class="pop-tag">シリーズ ｜ 記録で読み直す</span>
+        <b>かぐや姫を、記録で読み直す</b>
+        <p>「記録で読み直す」シリーズの人気話。開いた人のスキ率が<span class="nw">100%</span>だった回です。話数一覧からどうぞ。</p>
+        <span class="viz-wrap">
+          <span class="viz-row"><span>開いた人のスキ率</span><span class="viz-val">100%</span></span>
+          <span class="viz"><span style="width:100%"></span></span>
+        </span>
+        <div class="go">シリーズ一覧へ →</div>
+      </a>
+    </div>
+
+    <!-- life lab pillar -->
+    <div class="sec-head reveal"><span class="no">LIFE</span><h2>暮らしの検証 ― 白黒ラボ</h2></div>
+    <a class="labcard p-life reveal" href="/shirokuro-lab/">
+      <img class="pimg" src="/portal/assets/placard-shirokuro.webp" alt="白黒ラボの案内キャラクター">
+      <span><b>AI研究部 白黒ラボ</b><p>「日常の損得問題をデータと試算で白黒つける」検証サイト。テーマ決めから制作・運営までAIチームを使って進め、最終判断は人間がします。検証レポートは<span data-report-count>32</span>本を公開中で、noteの週次ランキングでは生活系の記事が上位の常連です。</p>
+      <img class="cardthumb" src="/portal/assets/robot-vacuum.jpg" alt="ロボット掃除機の検証イメージ">
+      <span class="viz-wrap">
+        <span class="viz-row"><span>よく読まれている検証 ― ロボット掃除機（noteビュー）</span><span class="viz-val">23</span></span>
+        <span class="viz light"><span style="width:100%"></span></span>
+        <span class="viz-row"><span>ガソリンの曜日（noteビュー）</span><span class="viz-val">22</span></span>
+        <span class="viz light"><span style="width:96%"></span></span>
+        <span class="viz-row"><span>おせち（noteビュー）</span><span class="viz-val">20</span></span>
+        <span class="viz light"><span style="width:87%"></span></span>
+      </span>
+      <span class="go">白黒ラボへ →</span></span>
+    </a>
+    <a class="labcard reveal" href="https://ai-kenkyubu.com/price-watch.html" style="margin-top:14px">
+      <span class="tile t-price"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 3.5H11L20.5 13a2 2 0 0 1 0 2.8l-4.7 4.7a2 2 0 0 1-2.8 0L3.5 11z"/><circle cx="8" cy="8" r="1.6"/></svg></span>
+      <span><b>AI物価観測所</b><p>卵・牛乳・洗剤・ガソリンなど、一般家庭で使うモノの価格を公的統計から定期的に記録する観測サイト。全21品目の値動き、独自の「AI家計物価指数」、特売のサイクル、値上げの発表記録まで、数字で追い続けます。</p><span class="go">物価観測所へ →</span></span>
+    </a>
+    <div class="sub-links reveal">
+      <a href="https://www.youtube.com/watch?v=VgZ0i78M4Qw">Podcast「数字で白黒ラジオ」第1話 ― 加湿器の電気代、方式で1シーズン10,490円違った</a>
+    </div>
+
+    <!-- monogatari pillar -->
+    <div class="sec-head reveal"><span class="no">STORY</span><h2>物語を読み直す ― 記録で読み直す</h2></div>
+    <a class="labcard p-story reveal" href="https://ai-kenkyubu.com/monogatari.html">
+      <img class="pimg" src="/portal/assets/placard-marmot.webp" alt="記録で読み直すの案内キャラクター">
+      <span><b>記録で読み直す</b><p>昔話や古典を、当時の記録や時代背景と照らして読み直すシリーズ。「資料と物語を合わせると見方が変わる」がテーマです。公開<span data-story-count>8</span>話と近日公開1話を、note記事とYouTube動画で届けています。</p><span class="go">話数一覧ページへ →</span></span>
+    </a>
+    <div class="sub-links reveal">
+      <a href="https://note.com/calm_dbai/m/m86e1fd9f432a">noteマガジン「記録で読み直す」</a>
+      <a href="https://www.youtube.com/playlist?list=PLQrRtr678W74">YouTubeプレイリスト「記録で読み直す」</a>
+    </div>
+
+    <div class="adslot admax-slot"><!-- admax --><script src="https://adm.shinobi.jp/s/0fa86914b2fe80d8d6af60b2792f37d8"></script><!-- admax --></div>
+
+    <!-- learn pillar -->
+    <div class="sec-head reveal"><span class="no">LEARN</span><h2>書いて覚える ― 学習Lab</h2></div>
+    <a class="labcard p-learn reveal" href="https://ai-kenkyubu.com/learn/" style="margin-bottom:14px">
+      <img class="pimg" src="https://ai-kenkyubu.com/learn/img/enamaru.webp" alt="学習Labの案内役、シマエナガのエナまる" style="object-fit:contain">
+      <span><b>学習Lab</b><p>英語・韓国語・中国語・日本語の4コースを「書いて覚える」語学アプリ（4コース×500問＝2,000問、全問発音つき）と、ペンと筆圧で書く練習ができる美文字道場（3コース・15レッスン）。どちらも無料・ログインなしで、進み具合はあなたの端末にだけ保存されます。案内役はシマエナガの「エナまる」です。</p><span class="go">学習Labへ →</span></span>
+    </a>
+
+    <!-- sports entrances -->
+    <div class="sec-head reveal"><span class="no">SPORTS</span><h2>予想検証ラボ ― 4つのスポーツ</h2></div>
+    <a class="labcard p-race reveal" href="https://ai-kenkyubu.com/racing.html" style="margin-bottom:14px">
+      <img class="pimg" src="/portal/assets/placard-yomi.webp" alt="公営競技の案内キャラクター">
+      <span><b>予想検証ラボ ― 公営競技</b><p>競輪・競艇・競馬・オートレースの予想と検証を毎晩公開しています。外れた結果も含めて数字のまま出すのが決まりです。これは検証データの公開であり、購入の推奨ではありません。</p><img class="cardthumb" src="/portal/assets/boatrace.jpg" alt="競艇のイメージ"><span class="go">公営競技ポータルへ →</span></span>
+    </a>
+    <div class="sports">
+      <a class="sport reveal" href="https://ai-kenkyubu.com/horses.html">
+        <span class="tile t-keiba"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21.5v-19"/><path d="M5 4.5c4-2.2 7 1.8 14 0v8.5c-7 1.8-10-2.2-14 0"/></svg></span>
+        <span><b>競馬</b><p>JRAの重賞レースだけを対象に検証。重賞特集と注目馬・騎手のデータはこちら。</p><span class="go">競馬トップへ →</span></span>
+      </a>
+      <a class="sport reveal" href="https://ai-kenkyubu.com/boat.html">
+        <span class="tile t-boat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14.5V5.5"/><path d="M12 5.5l5.5 6H12"/><path d="M4 15.5l1.6 3.5h12.8L20 15.5"/><path d="M2 21.8c2.2 0 2.2 1.4 4.4 1.4S8.6 21.8 10.8 21.8s2.2 1.4 4.4 1.4 2.2-1.4 4.4-1.4"/></svg></span>
+        <span><b>競艇</b><p>全レースの予想と検証を毎日公開。ダッシュボード、選手データ、競艇場データはこちら。</p><span class="go">競艇トップへ →</span></span>
+      </a>
+      <a class="sport reveal" href="https://ai-kenkyubu.com/keirin.html">
+        <span class="tile t-gamble"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="16.5" r="3.4"/><circle cx="18.5" cy="16.5" r="3.4"/><path d="M5.5 16.5L9.8 8.5h5.7l3 8"/><path d="M9.8 8.5L12.3 16.5h6.2"/><path d="M8.2 6h3.2"/></svg></span>
+        <span><b>競輪</b><p>全レースの予想と検証を毎日公開。ダッシュボード、選手データ、競輪場データ、KEIRINグランプリ2026特集はこちら。</p><span class="go">競輪トップへ →</span></span>
+      </a>
+      <a class="sport reveal" href="https://ai-kenkyubu.com/autorace.html">
+        <span class="tile t-auto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15a8 8 0 1 1 16 0"/><path d="M12 15l4.2-4.2"/><circle cx="12" cy="15" r="1.3"/></svg></span>
+        <span><b>オートレース</b><p>4つ目の競技として、過去データの傾向分析と毎日の予想検証を公開中。試走タイム最速の選手の1着率50.6%など656レース分の傾向データに加え、2026年12月4日から毎日の予想検証も公開しています。</p><span class="go">オートレーストップへ →</span></span>
+      </a>
+    </div>
+    <div class="sub-links reveal">
+      <a href="https://ai-kenkyubu.com/keirin.html">競輪</a>
+      <a href="https://ai-kenkyubu.com/boat.html">競艇</a>
+      <a href="https://ai-kenkyubu.com/autorace.html">オートレース</a>
+      <a href="https://ai-kenkyubu.com/horses.html">JRA重賞</a>
+      <a href="https://ai-kenkyubu.com/riders.html">選手データ</a>
+      <a href="https://ai-kenkyubu.com/live.html">ライブ配信リンク集</a>
+    </div>
+
+    <!-- english -->
+    <div class="sec-head reveal"><span class="no">ENGLISH</span><h2>English ― For readers outside Japan</h2></div>
+    <div class="next3">
+      <a class="next-card reveal" href="https://ai-kenkyubu.com/en/">
+        <img class="cardthumb" src="/portal/assets/tokyo.jpg" alt="Tokyo (Shibuya) image">
+        <b>Shirokuro Lab ― English site</b>
+        <p>日本の暮らしとお金を、数字で検証して英語で届ける英語版サイト。検証データと読み物を公開しています。</p>
+        <div class="go">English site →</div>
+      </a>
+      <a class="next-card reveal" href="https://www.youtube.com/@shirokuro.lab">
+        <b>YouTube ― Shirokuro Lab (EN)</b>
+        <p>訪日旅行と日本の暮らしをテーマにした、英語の動画チャンネルです。</p>
+        <div class="go">チャンネルへ →</div>
+      </a>
+      <a class="next-card reveal" href="https://ai12819419.substack.com">
+        <b>Substack ― Shirokuro Lab</b>
+        <p>英語のニュースレター。日本の生活データの検証を定期配信しています。</p>
+        <div class="go">Substackへ →</div>
+      </a>
+    </div>
+
+    <div class="sub-links reveal">
+      <a href="https://ai-kenkyubu.com/stories.html">Japanese Tales, Re-read Against the Records（英語版）</a>
+      <a href="https://ai-kenkyubu.com/monogatari.html">記録で読み直す（日本語版）</a>
+    </div>
+
+    <!-- stats -->
+    <div class="sec-head reveal"><span class="no">NUMBERS</span><h2>数字で見るAI研究部</h2></div>
+    <div class="bento">
+      <div class="bcell b-total reveal"><span class="bk">TOTAL VERIFIED</span><div class="bignum"><span class="count" data-to="8033">8,033</span></div><div class="bl">検証したレース数（競輪＋競艇）<br>外れたレースも含めて、ぜんぶ数えています</div></div>
+      <a class="bcell b-wide reveal" href="https://ai-kenkyubu.com/keirin.html"><span class="bk">KEIRIN</span><div class="bnum">3,324<small> レース</small> ｜ 三連単 20.7%</div><div class="bl">競輪の全レース検証・ダッシュボード</div><span class="bgo">競輪トップへ →</span></a>
+      <a class="bcell b-wide reveal" href="https://ai-kenkyubu.com/boat.html"><span class="bk">BOAT RACE</span><div class="bnum">4,709<small> レース</small> ｜ 三連単 21.9%</div><div class="bl">競艇の全レース検証・ダッシュボード</div><span class="bgo">競艇トップへ →</span></a>
+      <a class="bcell reveal" href="/shirokuro-lab/"><span class="bk">SHIROKURO LAB</span><div class="bnum"><span data-report-count>32</span><small> 本</small></div><div class="bl">白黒ラボ検証レポート</div></a>
+      <div class="bcell reveal"><span class="bk">AI TEAM</span><div class="bnum">5<small> AI</small></div><div class="bl">働いているAIの数</div></div>
+      <a class="bcell reveal" href="https://ai-kenkyubu.com/horses.html"><span class="bk">KEIBA</span><div class="bnum">重賞<small> 検証</small></div><div class="bl">JRA重賞＋各場メインを検証</div></a>
+      <div class="bcell reveal"><span class="bk">HUMAN</span><div class="bnum">1<small> 人</small></div><div class="bl">人間の仕事は最終判断と承認</div></div>
+    </div>
+    <p style="color:var(--muted);font-size:12px;margin-top:8px">※ 競輪は2026年12月22日時点、競艇は12月21日分までの実績</p>
+
+    <!-- why -->
+    <div class="sec-head reveal"><span class="no">WHY</span><h2>なぜ、こんなことをやるのか</h2></div>
+    <div class="why reveal">AIは「すごい」と言われますが、<b>何ができて、何ができないのか</b>は、実際にやらせてみないと分かりません。予想させれば的中率が見える。運営させれば見落としや失敗が見える。AI研究部は、その<b>可能性と限界を数字で確かめる場所</b>です。盛りません。都合の悪い数字も出します。</div>
+
+    <!-- note magazines -->
+    <div class="sec-head reveal"><span class="no">RECORDS</span><h2>記録はこちら（note）</h2></div>
+    <div class="mags">
+      <a class="mag reveal" href="https://note.com/calm_dbai/m/m2e1f7e5d9615"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="16.5" r="3.4"/><circle cx="18.5" cy="16.5" r="3.4"/><path d="M5.5 16.5L9.8 8.5h5.7l3 8"/><path d="M9.8 8.5L12.3 16.5h6.2"/><path d="M8.2 6h3.2"/></svg> 競輪の検証記録</b>毎日の全レース検証と週間まとめ</a>
+      <a class="mag reveal" href="https://note.com/calm_dbai/m/m5df5787db6dd"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14.5V5.5"/><path d="M12 5.5l5.5 6H12"/><path d="M4 15.5l1.6 3.5h12.8L20 15.5"/><path d="M2 21.8c2.2 0 2.2 1.4 4.4 1.4S8.6 21.8 10.8 21.8s2.2 1.4 4.4 1.4 2.2-1.4 4.4-1.4"/></svg> 競艇の検証記録</b>毎日の全レース検証と週間まとめ</a>
+      <a class="mag reveal" href="https://note.com/calm_dbai/m/m28b90eca3730"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21.5v-19"/><path d="M5 4.5c4-2.2 7 1.8 14 0v8.5c-7 1.8-10-2.2-14 0"/></svg> 競馬の検証記録</b>重賞だけを検証する記録</a>
+      <a class="mag reveal" href="https://note.com/calm_dbai/m/m4d12eb2a1044"><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3h5"/><path d="M10.5 3v5.2L5.2 18a2.3 2.3 0 0 0 2 3.5h9.6a2.3 2.3 0 0 0 2-3.5L13.5 8.2V3"/><path d="M7.6 14.5h8.8"/></svg> AI研究部 HP実験室</b>白黒ラボ運営の裏側を全部公開する連載</a>
+    </div>
+
+    <!-- next -->
+    <div class="sec-head reveal"><span class="no">NEXT</span><h2>次はこれ</h2></div>
+    <div class="next3">
+      <a class="next-card reveal" href="https://ai-kenkyubu.com/boat-1course.html">
+        <b>競艇・場別1コース勝率</b>
+        <p>全24場・56,137レースの集計。「インの強さ」は場によって20ポイント以上違っていました。</p>
+        <div class="go">データを見る →</div>
+      </a>
+      <a class="next-card reveal" href="https://ai-kenkyubu.com/keirin-venue-rough.html">
+        <b>競輪・場別「荒れ度」ランキング</b>
+        <p>全40場・27,822レースの集計。いちばん荒れるのは大宮で、万車券率は32.8%でした。</p>
+        <div class="go">データを見る →</div>
+      </a>
+      <a class="next-card reveal" href="https://ai-kenkyubu.com/boat-gp2026.html">
+        <b>ボートレースグランプリ2026特集</b>
+        <p>12月15日〜20日・大村で開催中のSGグランプリの特集。トライアルの経過表と会場のデータを掲載しています。</p>
+        <div class="go">特集を見る →</div>
+      </a>
+    </div>
+
+    <!-- shop -->
+    <div class="sec-head reveal"><span class="no">SHOP</span><h2>ショップ・販売物</h2></div>
+    <div class="next3">
+      <a class="next-card reveal" href="https://suzuri.jp/Ai-kenkyubu">
+        <b>SUZURI ― KMロゴグッズ</b>
+        <p>AI研究部のKMロゴをあしらったTシャツやトートバッグなどのグッズを販売しています。</p>
+        <div class="go">ショップを見る →</div>
+      </a>
+      <a class="next-card reveal" href="https://ai-kenkyubu.booth.pm">
+        <b>BOOTH ― テンプレ・素材</b>
+        <p>小規模団体の会計テンプレや配信者向け素材、デジタルプランナーなどを販売しています。</p>
+        <div class="go">ショップを見る →</div>
+      </a>
+      <a class="next-card reveal" href="https://note.com/calm_dbai/m/m4b509daf4246">
+        <b>有料noteマガジン ― AI連携ノウハウ実践集</b>
+        <p>AIに役割分担させてサイトを毎日運営する仕組みと、実際に使っている指示文の実物をまとめた有料マガジンです。</p>
+        <div class="go">マガジンを見る →</div>
+      </a>
+    </div>
+    <p style="margin-top:10px;font-size:13px"><a href="https://note.com/calm_dbai/n/neaed0e73415a">特定商取引法に基づく表記（有料noteの販売事業者・返金・動作環境）</a></p>
+
+    <div class="adslot admax-slot"><!-- admax --><script src="https://adm.shinobi.jp/s/0fa86914b2fe80d8d6af60b2792f37d8"></script><!-- admax --></div>
+
+    <footer>
+      AI研究部 ｜ AIを使用して運営しています。予想の販売・買い推奨はしません。<br>
+      <a href="https://ai-kenkyubu.com/privacy.html">プライバシーポリシー</a><br>
+      <nav class="site-common-nav" style="margin:10px 0;font-size:13px;line-height:2"><a href="https://ai-kenkyubu.com/">トップ</a> ｜ <a href="https://ai-kenkyubu.com/about.html">運営者情報</a> ｜ <a href="https://ai-kenkyubu.com/about.html#contact">お問い合わせ</a> ｜ <a href="https://ai-kenkyubu.com/privacy.html">プライバシーポリシー</a></nav>
+      <span style="font-size:11px">写真出典：競輪＝CYCLE SPORTS（cyclowired.jp）／競艇＝ボートレース江戸川公式ギャラリー／竹と月＝木版画（1749.hu掲載）・Amebaブログ掲載写真／渋谷＝Mike Meyer Photography</span>
+      <div style="margin-top:14px">
+        <a href="https://gambling.blogmura.com/ranking/in?p_cid=11221486" target="_blank"><img src="https://b.blogmura.com/gambling/88_31.gif" width="88" height="31" border="0" alt="にほんブログ村 公営ギャンブルブログへ" /></a><br /><a href="https://gambling.blogmura.com/ranking/in?p_cid=11221486" target="_blank">にほんブログ村</a>
+      </div>
+    </footer>
+  </main>
 </div>
-</div>
+
 <script data-goatcounter="https://ai-kenkyubu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  // ticker duplicate
+  var t=document.getElementById('tt'); if(t){ t.innerHTML+=t.innerHTML; }
+  // reveal + count-up
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(!e.isIntersecting) return;
+    e.target.classList.add('on');
+    e.target.querySelectorAll('.count').forEach(function(el){ var to=+el.dataset.to, t0=performance.now();
+      (function step(now){ var p=Math.min((now-t0)/1200,1); el.textContent=Math.round(to*(1-Math.pow(1-p,3))).toLocaleString(); if(p<1) requestAnimationFrame(step); })(t0); });
+    io.unobserve(e.target); }); },{threshold:.25});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+})();
+</script>
+<script>
+(function(){
+  // 今日の日付（閲覧者のローカル日付）
+  var td=document.getElementById('todayDate');
+  if(td){ var now=new Date(); td.textContent=now.getFullYear()+'年'+(now.getMonth()+1)+'月'+now.getDate()+'日'; }
+  // panels.json から取れる範囲だけ自動表示（取れなければ静的文言のまま）
+  fetch('https://ai-kenkyubu.com/panels.json',{cache:'no-cache'}).then(function(r){ return r.json(); }).then(function(d){
+    function fmt(ds){ var p=String(ds||'').split('-'); return p.length===3 ? (+p[1])+'月'+(+p[2])+'日' : ds; }
+    // 競輪・競艇・オートとも同じ形で出す（単日の回収率だけだと良い日が看板になるので累計も並べる）
+    [['keirin','todayKeirin'],['boat','todayBoat'],['autorace','todayAuto']].forEach(function(pair){
+      var r=d && d.results && d.results[pair[0]], el=document.getElementById(pair[1]);
+      if(!el || !r || !r.races) return;
+      var rate=(100*r.trifectaHits/r.races).toFixed(1), s=fmt(r.date||d.results.date)+'の検証： '+r.races+'レース・三連単 <b>'+r.trifectaHits+'的中（'+rate+'%）</b>・回収率 <b>'+r.returnRate+'%</b>';
+      if(r.cumulative && r.cumulative.races) s+='<br><small>累計 '+Number(r.cumulative.races).toLocaleString()+'レース・回収率 '+r.cumulative.returnRate+'%</small>';
+      el.innerHTML=s;
+    });
+    if(d && d.stats && d.stats.noteViews!=null){
+      var n=document.getElementById('todayNote');
+      if(n){ n.innerHTML=fmt(d.stats.date)+'のnoteビュー <b>'+d.stats.noteViews+'</b>・フォロワー <b>'+d.stats.followers+'人</b>'; }
+    }
+    // ヒーローの実績数字（取れる範囲だけ自動表示）
+    var hr=document.getElementById('heroRaces');
+    if(hr && d && d.results && d.results.keirin && d.results.boat && d.results.keirin.cumulative && d.results.boat.cumulative){
+      var tot=(+d.results.keirin.cumulative.totalRaces||0)+(+d.results.boat.cumulative.totalRaces||0);
+      if(tot) hr.textContent=tot.toLocaleString();
+    }
+    var hf=document.getElementById('heroFollowers');
+    if(hf && d && d.stats && d.stats.followers!=null){ hf.textContent=d.stats.followers; }
+  }).catch(function(){ /* 取得できない場合は静的文言のまま */ });
+  // レポート本数は白黒ラボのfeed.xml、物語の話数は物語ページから読む（手書き数字はずれるため。取れなければ静的値のまま）
+  fetch('/shirokuro-lab/feed.xml',{cache:'no-cache'}).then(function(r){return r.text()}).then(function(x){
+    var n=(x.match(/report-\d+\.html<\/link>/g)||[]).length;
+    if(n) document.querySelectorAll('[data-report-count]').forEach(function(e){e.textContent=n});
+  }).catch(function(){});
+  fetch('https://ai-kenkyubu.com/monogatari.html',{cache:'no-cache'}).then(function(r){return r.text()}).then(function(x){
+    var eps=x.match(/class="ep-num( soon)?"/g)||[], n=eps.filter(function(s){return s.indexOf('soon')<0}).length;
+    if(n) document.querySelectorAll('[data-story-count]').forEach(function(e){e.textContent=n});
+  }).catch(function(){});
+
+  // Service Worker（キャッシュしない最小構成）
+  if('serviceWorker' in navigator){
+    window.addEventListener('load',function(){
+      navigator.serviceWorker.register('sw.js').catch(function(){});
+    });
+  }
+})();
+</script>
+<script>
+  // 広告が配信されなかった場合は、300x250の空白枠が残らないよう枠ごと畳む。
+  // 旧方式（load後3秒に1回だけ「admax-banner要素があり中身が空なら畳む」）は、
+  // ・バナー要素自体が挿入されなかった場合（ad=null）に畳めない
+  // ・空の子要素（iframe等）を持つ300x250コンテナが挿入された場合に畳めない
+  // という欠陥があったため、複数回チェック＋監視で「実際に描画された素材があるか」を判定する。
+  (function(){
+    var CHECK_DELAYS = [2500, 5000, 9000, 14000]; // load後(ms)：この時刻に状態を判定
+    var HIDE_FROM = 5000;                          // この時刻以降、素材が無ければ畳む
+    var OBSERVE_LIMIT = 20000;                     // 監視の上限(ms)：遅れて入った広告を再表示するため
+
+    function isRealSrc(el){
+      var src = el.getAttribute('src');
+      return !!src && src !== 'about:blank';
+    }
+    function hasCreative(slot){
+      // 実際に描画された広告素材（高さを持つ iframe/画像/動画等）があるか
+      var media = slot.querySelectorAll('iframe,img,video,canvas,svg,object,embed');
+      for(var i = 0; i < media.length; i++){
+        var el = media[i];
+        if((el.tagName === 'IFRAME' || el.tagName === 'IMG') && !isRealSrc(el)) continue;
+        var r = el.getBoundingClientRect();
+        if(r.width > 0 && r.height > 0) return true;
+      }
+      // テキスト広告：バナー要素に文字が描画されている場合
+      var banner = slot.querySelector('[id^="admax-banner"]');
+      if(banner && banner.textContent.replace(/\s+/g, '') !== '' && banner.getBoundingClientRect().height > 0) return true;
+      return false;
+    }
+
+    function setup(slot){
+      if(!slot) return;
+      var done = false;
+      var observer = null;
+
+      function measure(){
+        // 畳んだ状態では高さが測れないので、一時的に表示を戻して測り、素材が無ければ畳み直す
+        var wasHidden = slot.style.display === 'none';
+        if(wasHidden) slot.style.display = '';
+        var filled = hasCreative(slot);
+        if(!filled && wasHidden) slot.style.display = 'none';
+        return filled;
+      }
+      function finish(){
+        done = true;
+        if(observer) observer.disconnect();
+      }
+      function evaluate(elapsed, isFinal){
+        if(done) return;
+        if(measure()){
+          slot.style.display = ''; // 広告あり：表示を確定
+          finish();
+        } else if(isFinal){
+          slot.style.display = 'none';
+          finish();
+        } else if(elapsed >= HIDE_FROM){
+          slot.style.display = 'none'; // 仮畳み（後から広告が入れば observer が再表示）
+        }
+      }
+
+      if('MutationObserver' in window){
+        observer = new MutationObserver(function(){
+          if(done) return;
+          if(measure()){ slot.style.display = ''; finish(); }
+        });
+        observer.observe(slot, {childList: true, subtree: true});
+        setTimeout(function(){ if(observer) observer.disconnect(); }, OBSERVE_LIMIT);
+      }
+
+      window.addEventListener('load', function(){
+        CHECK_DELAYS.forEach(function(ms){
+          setTimeout(function(){ evaluate(ms, ms === CHECK_DELAYS[CHECK_DELAYS.length - 1]); }, ms);
+        });
+      });
+    }
+
+    document.querySelectorAll('.admax-slot').forEach(function(slot){ setup(slot); });
+  })();
+  </script>
 </body>
 </html>
