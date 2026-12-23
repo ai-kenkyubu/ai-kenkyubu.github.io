@@ -3,3 +3,4 @@ Allow: /
 Sitemap: https://ai-kenkyubu.com/sitemap.xml
 Sitemap: https://ai-kenkyubu.com/portal/sitemap.xml
 Sitemap: https://ai-kenkyubu.com/shirokuro-lab/sitemap.xml
+Sitemap: https://ai-kenkyubu.com/learn/sitemap.xml
