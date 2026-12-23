@@ -67,53 +67,6 @@
   .about p + p{margin-top:8px;}
   footer{background:#431407; color:#e7c9a9; font-size:12px; padding:26px 16px; text-align:center; line-height:1.9; letter-spacing:.03em;}
 </style>
-<!--HP_META_START hash=465648ce64ab1eca modified=2026-12-21 -->
-<meta name="robots" content="max-image-preview:large">
-<meta property="og:title" content="AI物価観測所｜一般家庭の物価を毎週記録する">
-<meta property="og:description" content="卵・牛乳・洗剤・ガソリンなど、一般家庭で使うモノの価格をAIが毎週記録し、値動きを観測するサイトです。">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://ai-kenkyubu.com/price-watch.html">
-<meta property="og:site_name" content="AI研究部">
-<meta property="og:locale" content="ja_JP">
-<meta property="og:image" content="https://ai-kenkyubu.com/pw-hero.webp">
-<meta property="og:image:width" content="2736">
-<meta property="og:image:height" content="912">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://ai-kenkyubu.com/pw-hero.webp">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "url": "https://ai-kenkyubu.com/price-watch.html",
-  "description": "卵・牛乳・洗剤・ガソリンなど、一般家庭で使うモノの価格をAIが毎週記録し、値動きを観測するサイトです。",
-  "inLanguage": "ja",
-  "image": [
-    "https://ai-kenkyubu.com/pw-hero.webp"
-  ],
-  "author": {
-    "@type": "Organization",
-    "name": "AI研究部",
-    "url": "https://ai-kenkyubu.com/portal/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "AI研究部",
-    "url": "https://ai-kenkyubu.com/portal/",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://ai-kenkyubu.com/portal/assets/logo.webp"
-    }
-  },
-  "name": "AI物価観測所｜一般家庭の物価を毎週記録する",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "AI研究部",
-    "url": "https://ai-kenkyubu.com/portal/"
-  },
-  "dateModified": "2026-12-21"
-}
-</script>
-<!--HP_META_END-->
 </head>
 <body>
 <div class="portal-bar"><a href="https://ai-kenkyubu.com/portal/">← AI研究部 ポータルへ</a></div>
@@ -187,7 +140,7 @@
 // 燃料＝資源エネルギー庁「石油製品価格調査」2026-11-24調査（税込）
 const STATS_SRC = "総務省 小売物価統計調査・東京都区部（2026年9月平均）";
 const PRICE_DATA = {
-  updated: "2026-12-16", // 週次観測が始まったら最新観測日 "YYYY-MM-DD"
+  updated: "2026-12-23", // 週次観測が始まったら最新観測日 "YYYY-MM-DD"
   items: [
     // 食品
     { id: "egg",      name: "卵",             spec: "サイズ混合・10個入り",     category: "food",    history: [
@@ -262,7 +215,8 @@ const PRICE_DATA = {
       { date: "2026-11-16", price: 169.2, source: "資源エネルギー庁 石油製品価格調査（2026-11-16調査）" },
       { date: "2026-11-24", price: 169.4, source: "資源エネルギー庁 石油製品価格調査（2026-11-24調査）" },
       { date: "2026-11-30", price: 169.2, source: "資源エネルギー庁 石油製品価格調査（2026-11-30調査）" },
-      { date: "2026-12-07", price: 172.1, source: "資源エネルギー庁 石油製品価格調査（2026-12-07調査）" } ] },
+      { date: "2026-12-07", price: 172.1, source: "資源エネルギー庁 石油製品価格調査（2026-12-07調査）" },
+      { date: "2026-12-14", price: 173.6, source: "資源エネルギー庁 石油製品価格調査（2026-12-14調査）" } ] },
     { id: "kerosene", name: "灯油",           spec: "18L（東京都・店頭）", category: "energy",  history: [
       { date: "2026-08-24", price: 2567, source: "資源エネルギー庁 石油製品価格調査（2026-08-24調査）" },
       { date: "2026-08-31", price: 2559, source: "資源エネルギー庁 石油製品価格調査（2026-08-31調査）" },
@@ -278,7 +232,8 @@ const PRICE_DATA = {
       { date: "2026-11-16", price: 2651, source: "資源エネルギー庁 石油製品価格調査（2026-11-16調査）" },
       { date: "2026-11-24", price: 2655, source: "資源エネルギー庁 石油製品価格調査（2026-11-24調査）" },
       { date: "2026-11-30", price: 2658, source: "資源エネルギー庁 石油製品価格調査（2026-11-30調査）" },
-      { date: "2026-12-07", price: 2702, source: "資源エネルギー庁 石油製品価格調査（2026-12-07調査）" } ] },
+      { date: "2026-12-07", price: 2702, source: "資源エネルギー庁 石油製品価格調査（2026-12-07調査）" },
+      { date: "2026-12-14", price: 2717, source: "資源エネルギー庁 石油製品価格調査（2026-12-14調査）" } ] },
     // サービス・公共料金（月次観測で初回取得予定）
     { id: "barber",   name: "理髪料",         spec: "総合調髪（男性）・1回",                category: "service", history: [
       { date: "2025-10", price: 4206, source: "総務省 小売物価統計調査・東京都区部（2025年10月平均）" },
@@ -316,7 +271,10 @@ const PRICE_NEWS = [
   { announced: "2026-12-01", maker: "味の素冷凍食品", item: "家庭用冷凍食品 計10品（「ザ★から揚げ」「やわらか若鶏から揚げ ボリュームパック」「ミックスベジタブル」など）", effective: "2027-02-01納品分から", detail: "出荷価格を約6〜15％引き上げ。鶏肉などの原材料費やエネルギー費の上昇が理由と発表。", source: "味の素冷凍食品発表（2026-12-01）／日本経済新聞・産経新聞報道" },
   { announced: "2026-12-02", maker: "サッポロビール", item: "焼酎・リキュール 計9商品（「和ら麦」「黒和ら麦」など）", effective: "2027-04-01納品分から", detail: "生産者価格を約2〜18％引き上げ。原材料や包装資材、物流コストの上昇が理由と発表。", source: "サッポロビール発表（2026-12-02）／日本経済新聞報道" },
   { announced: "2026-12-03", maker: "雪印メグミルク", item: "市販用市乳商品 計50品（「雪印コーヒー」「ナチュレ 恵 megumi」「牧場の朝ヨーグルト」など）", effective: "2027-02-01出荷分から", detail: "メーカー希望小売価格を約2.6〜8.3％引き上げ（オープン価格商品の出荷価格は約2.5〜11％）。原材料や包装資材、人件費、物流費、エネルギーコストの上昇が理由と発表。", source: "雪印メグミルク発表（2026-12-03）／日本経済新聞・TBS・FNN報道" },
-  { announced: "2026-12-15", maker: "森永製菓", item: "菓子・食品・アイス 計75品（「チョコモナカジャンボ」「おっとっと」「ハイチュウ」「森永ホットケーキミックス」など）", effective: "2027-02-01出荷分から", detail: "出荷価格を約3〜16％引き上げ（アイス8品 約6〜11％、菓子30品 約3〜9％、食品22品 約6〜13％）。原材料費や包装資材費、物流費の上昇が理由と発表。「パックンチョ〈チョコ〉」など菓子3品は2027年4月以降順次、価格を据え置いて内容量を約5〜16％減らす。", source: "森永製菓発表（2026-12-15）／時事通信・共同通信報道" }
+  { announced: "2026-12-15", maker: "森永製菓", item: "菓子・食品・アイス 計75品（「チョコモナカジャンボ」「おっとっと」「ハイチュウ」「森永ホットケーキミックス」など）", effective: "2027-02-01出荷分から", detail: "出荷価格を約3〜16％引き上げ（アイス8品 約6〜11％、菓子30品 約3〜9％、食品22品 約6〜13％）。原材料費や包装資材費、物流費の上昇が理由と発表。「パックンチョ〈チョコ〉」など菓子3品は2027年4月以降順次、価格を据え置いて内容量を約5〜16％減らす。", source: "森永製菓発表（2026-12-15）／時事通信・共同通信報道" },
+  { announced: "2026-12-17", maker: "明治", item: "ヨーグルト・飲料、スポーツ栄養（粉末プロテイン）、ゼリー飲料 計100品（「明治プロビオヨーグルトR-1」「明治ブルガリアヨーグルト」「ザバス ホエイプロテイン100」「即攻元気ゼリー」など）", effective: "2027-02-01出荷および納品分から", detail: "出荷価格を改定。ヨーグルト・飲料75品 約4〜15％、スポーツ栄養（粉末プロテイン）19品 約6〜29％、ゼリー飲料6品 約3〜5％。原材料価格の高騰や人手不足、エネルギーコストの上昇が理由と発表。", source: "明治発表（2026-12-17）／日本経済新聞・FNN報道" },
+  { announced: "2026-12-17", maker: "DM三井製糖", item: "砂糖（精製糖・ビート白糖の全商品）", effective: "2027-02-15納入分から", detail: "出荷価格を約5〜7％引き上げると特約店に通知。原料の粗糖の国際価格上昇や円安によるコスト増加分の転嫁と報道。加工糖製品は10月に値上げ済みで今回は据え置き。", source: "DM三井製糖の通知（2026-12-17）／日本経済新聞報道" },
+  { announced: "2026-12-21", maker: "ウェルネオシュガー", item: "精製糖製品（上白糖・グラニュー糖など）", effective: "2027-02-01出荷分から", detail: "価格を約5〜6％引き上げると取引先に通知。原料となる粗糖の輸入価格上昇の転嫁と報道。", source: "ウェルネオシュガーの通知（2026-12-21）／日本経済新聞報道" }
 ];
 
 </script>
@@ -442,6 +400,5 @@ const PRICE_NEWS = [
   }
 })();
 </script>
-<script data-goatcounter="https://ai-kenkyubu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
