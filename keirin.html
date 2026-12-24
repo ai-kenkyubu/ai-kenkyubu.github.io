@@ -187,6 +187,7 @@ body{background:radial-gradient(900px 480px at 15% -80px,rgba(249,115,22,.16),tr
 <!--HP_META_END-->
 </head>
 <body>
+<div class="site-common-header" style="background:#070b1a;border-bottom:1px solid rgba(255,255,255,.16);padding:9px 12px;font-size:13px;line-height:2;text-align:center"><a href="https://ai-kenkyubu.com/" style="color:#fff;font-weight:900;text-decoration:none">AI研究部</a><span style="color:#8ea3c8"> ｜ </span><a href="https://ai-kenkyubu.com/keirin.html" style="color:#cfe0ff;text-decoration:none">競輪</a><span style="color:#8ea3c8"> ｜ </span><a href="https://ai-kenkyubu.com/boat.html" style="color:#cfe0ff;text-decoration:none">競艇</a><span style="color:#8ea3c8"> ｜ </span><a href="https://ai-kenkyubu.com/horses.html" style="color:#cfe0ff;text-decoration:none">競馬</a><span style="color:#8ea3c8"> ｜ </span><a href="https://ai-kenkyubu.com/autorace.html" style="color:#cfe0ff;text-decoration:none">オートレース</a><span style="color:#8ea3c8"> ｜ </span><a href="https://ai-kenkyubu.com/shirokuro-lab/" style="color:#cfe0ff;text-decoration:none">白黒ラボ</a><span style="color:#8ea3c8"> ｜ </span><a href="https://ai-kenkyubu.com/learn/" style="color:#cfe0ff;text-decoration:none">学習Lab</a><span style="color:#8ea3c8"> ｜ </span><a href="https://ai-kenkyubu.com/about.html" style="color:#cfe0ff;text-decoration:none">運営者情報</a></div>
 <a href="/portal/" style="display:block;text-align:center;padding:12px 10px;background:linear-gradient(92deg,#0e4d7a,#3b2a7a);color:#fff;font-weight:900;font-size:16px;text-decoration:none;letter-spacing:.05em;position:relative;z-index:99"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg> AI研究部ポータル TOPへ →</a>
 <div class="wrap">
 
@@ -410,6 +411,18 @@ body{background:radial-gradient(900px 480px at 15% -80px,rgba(249,115,22,.16),tr
 </section>
 <!--VENAV_END-->
 
+<section id="guide">
+<details class="acc">
+<summary><span class="acc-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.3" cy="6" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.3" cy="12" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.3" cy="18" r="1.15" fill="currentColor" stroke="none"/></svg> 検証のやり方と数字の読み方</span><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="panel">
+<p>このページは、AIに競輪の全レース予想をさせ、毎晩すべてのレースを公式結果と答え合わせする検証の記録です。対象はその日に開催された全場・全レースで、外れたレースも含めて結果をそのまま載せています。</p>
+<p><strong>予想の作り方。</strong>各選手を競走得点と勝率を中心に数値化し、全組み合わせについて「1着になる確率 × 残りから2着になる確率 × 残りから3着になる確率」を計算します。三連単は、確率の上位4点に、1・2着の有力ペアへ別の3着候補を組み合わせた2点を加えた6点、二車単は確率の上位3点で、主買い目は合計9点です。競輪はラインの並びが結果に大きく影響する競技なので、同じラインの選手同士の組み合わせには確率の補正を掛けています。この方式は2026年12月18日に改定したもので、以前の「3着候補を全点に散らす固定テンプレート」は、起こりにくい形にまで点を割いてしまう欠点があったためやめました。</p>
+<p><strong>自信度の付け方。</strong>買い目上位の確率の集中ぐあいを主基準に「高・中・低」を付けます。「高」は集中度が高いことに加え、軸となるラインが明確で、軸の近走が安定していることも条件にします。詳細なデータが揃わない日や、並びが未発表のレースは、自信度を一段下げます。</p>
+<p><strong>数字の読み方。</strong>的中率は「的中したレース数 ÷ 検証したレース数」、回収率は全買い目を1点100円で買ったと仮定したシミュレーションの「払戻の合計 ÷ 投資の合計」です。実際に投票券を購入しているわけではありません。累計は年単位で数え直し、2026年12月18日の方式改定を境に新旧を分けて併記します。改定時に立てた見込みと実績の突き合わせは、2027年1月1日ごろに行う予定です。</p>
+</div>
+</details>
+</section>
+
 <section id="rules">
 <details class="acc">
 <summary><span class="acc-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.3" cy="6" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.3" cy="12" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.3" cy="18" r="1.15" fill="currentColor" stroke="none"/></svg> 検証のルール</span><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
@@ -529,6 +542,7 @@ AI研究部｜AI予想の全レース検証データを毎日公開していま�
 <div style="margin-top:14px">
 <a href="https://gambling.blogmura.com/ranking/in?p_cid=11221486" target="_blank"><img src="https://b.blogmura.com/gambling/88_31.gif" width="88" height="31" border="0" alt="にほんブログ村 公営ギャンブルブログへ" /></a><br /><a href="https://gambling.blogmura.com/ranking/in?p_cid=11221486" target="_blank">にほんブログ村</a>
 </div>
+<nav class="site-common-nav" style="margin:10px 0;font-size:13px;line-height:2"><a href="https://ai-kenkyubu.com/">トップ</a> ｜ <a href="https://ai-kenkyubu.com/about.html">運営者情報</a> ｜ <a href="https://ai-kenkyubu.com/about.html#contact">お問い合わせ</a> ｜ <a href="https://ai-kenkyubu.com/privacy.html">プライバシーポリシー</a></nav>
 </footer>
 
 </div>

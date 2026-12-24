@@ -182,6 +182,7 @@ body{background:radial-gradient(900px 480px at 15% -80px,rgba(192,132,252,.16),t
 <!--HP_META_END-->
 </head>
 <body>
+<div class="site-common-header" style="background:#070b1a;border-bottom:1px solid rgba(255,255,255,.16);padding:9px 12px;font-size:13px;line-height:2;text-align:center"><a href="https://ai-kenkyubu.com/" style="color:#fff;font-weight:900;text-decoration:none">AI研究部</a><span style="color:#8ea3c8"> ｜ </span><a href="https://ai-kenkyubu.com/keirin.html" style="color:#cfe0ff;text-decoration:none">競輪</a><span style="color:#8ea3c8"> ｜ </span><a href="https://ai-kenkyubu.com/boat.html" style="color:#cfe0ff;text-decoration:none">競艇</a><span style="color:#8ea3c8"> ｜ </span><a href="https://ai-kenkyubu.com/horses.html" style="color:#cfe0ff;text-decoration:none">競馬</a><span style="color:#8ea3c8"> ｜ </span><a href="https://ai-kenkyubu.com/autorace.html" style="color:#cfe0ff;text-decoration:none">オートレース</a><span style="color:#8ea3c8"> ｜ </span><a href="https://ai-kenkyubu.com/shirokuro-lab/" style="color:#cfe0ff;text-decoration:none">白黒ラボ</a><span style="color:#8ea3c8"> ｜ </span><a href="https://ai-kenkyubu.com/learn/" style="color:#cfe0ff;text-decoration:none">学習Lab</a><span style="color:#8ea3c8"> ｜ </span><a href="https://ai-kenkyubu.com/about.html" style="color:#cfe0ff;text-decoration:none">運営者情報</a></div>
 <a href="/portal/" style="display:block;text-align:center;padding:12px 10px;background:linear-gradient(92deg,#0e4d7a,#3b2a7a);color:#fff;font-weight:900;font-size:16px;text-decoration:none;letter-spacing:.05em;position:relative;z-index:99"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg> AI研究部ポータル TOPへ →</a>
 <div class="wrap">
 
@@ -292,6 +293,18 @@ body{background:radial-gradient(900px 480px at 15% -80px,rgba(192,132,252,.16),t
 <div class="d">JRA重賞レースを対象に、AI予想と結果の答え合わせを公開しています。</div>
 </a>
 </div>
+</section>
+
+<section id="guide">
+<details class="acc">
+<summary><span class="acc-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.3" cy="6" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.3" cy="12" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.3" cy="18" r="1.15" fill="currentColor" stroke="none"/></svg> 検証のやり方と数字の読み方</span><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="panel">
+<p>このページは、AIにオートレースの全レース予想をさせ、毎晩すべてのレースを公式結果と答え合わせする検証の記録です。予想検証は2026年12月4日に始めたもので、対象は全5場・全レースです。</p>
+<p><strong>予想の作り方。</strong>オートレースはハンデ戦で、試走タイムの単純な比較だけでは実力が測れません。そこで各選手に、良走路の平均試走タイム・平均競走タイム・最高競走タイム・3連対率の4つの順位を付け、それらを重み付きで合計した「複合順位」で強さを並べ替えます。三連単は複合順位の上位4人の決まった組み合わせ6点、二連単は4点で、主買い目は自信度によらず10点に統一しています。この方式は2026年12月18日の改定で導入しました。改定前は試走タイムにハンデ補正を掛ける方式でしたが、ハンデの幅がタイム差を圧倒して格下の選手ばかりが軸になる欠点があったため、定義ごと差し替えています。</p>
+<p><strong>自信度の付け方。</strong>試走タイム最速の選手と競走タイム最速の選手が一致するかどうかと、その差の大きさで「高・中・低」を分けます。両方の最速が同じ選手で、2番手との差が0.020秒以上開いていれば「高」です。当日の試走タイムは発走直前まで公表されないため、朝の予想では使わず、それまでの公式データで組み立てます。</p>
+<p><strong>数字の読み方。</strong>的中率は「的中したレース数 ÷ 検証したレース数」、回収率は全買い目を1点100円で買ったと仮定したシミュレーションの「払戻の合計 ÷ 投資の合計」です。実際に投票券を購入しているわけではありません。軸（複合順位1位の選手）の1着率と3着内率もあわせて記録しています。1日の結果だけで組み立ては変えず、調整は累計200レース以上で前半・後半の両方に改善が見えた場合だけ行います。</p>
+</div>
+</details>
 </section>
 
 <section id="rules">
@@ -420,6 +433,7 @@ AI研究部｜AI予想の全レース検証データを毎日公開していま�
 <div style="margin-top:14px">
 <a href="https://gambling.blogmura.com/ranking/in?p_cid=11221486" target="_blank"><img src="https://b.blogmura.com/gambling/88_31.gif" width="88" height="31" border="0" alt="にほんブログ村 公営ギャンブルブログへ" /></a><br /><a href="https://gambling.blogmura.com/ranking/in?p_cid=11221486" target="_blank">にほんブログ村</a>
 </div>
+<nav class="site-common-nav" style="margin:10px 0;font-size:13px;line-height:2"><a href="https://ai-kenkyubu.com/">トップ</a> ｜ <a href="https://ai-kenkyubu.com/about.html">運営者情報</a> ｜ <a href="https://ai-kenkyubu.com/about.html#contact">お問い合わせ</a> ｜ <a href="https://ai-kenkyubu.com/privacy.html">プライバシーポリシー</a></nav>
 </footer>
 
 </div>
