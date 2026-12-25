@@ -187,17 +187,19 @@
 // 燃料＝資源エネルギー庁「石油製品価格調査」2026-11-24調査（税込）
 const STATS_SRC = "総務省 小売物価統計調査・東京都区部（2026年9月平均）";
 const PRICE_DATA = {
-  updated: "2026-12-23", // 週次観測が始まったら最新観測日 "YYYY-MM-DD"
+  updated: "2026-12-25", // 週次観測が始まったら最新観測日 "YYYY-MM-DD"
   items: [
     // 食品
     { id: "egg",      name: "卵",             spec: "サイズ混合・10個入り",     category: "food",    history: [
       { date: "2026-09", price: 324, source: STATS_SRC },
       { date: "2026-10", price: 324, source: "総務省 小売物価統計調査・東京都区部（2026年10月平均）" },
-      { date: "2026-11", price: 324, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" } ] },
+      { date: "2026-11", price: 324, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" },
+      { date: "2026-12", price: 322, source: "総務省 小売物価統計調査・東京都区部（2026年12月平均）" } ] },
     { id: "milk",     name: "牛乳",           spec: "紙容器 1,000mL",      category: "food",    history: [
       { date: "2026-09", price: 262, source: STATS_SRC },
       { date: "2026-10", price: 262, source: "総務省 小売物価統計調査・東京都区部（2026年10月平均）" },
-      { date: "2026-11", price: 260, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" } ] },
+      { date: "2026-11", price: 260, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" },
+      { date: "2026-12", price: 262, source: "総務省 小売物価統計調査・東京都区部（2026年12月平均）" } ] },
     { id: "rice",     name: "米",             spec: "うるち米B（コシヒカリ以外）5kg袋", category: "food", history: [
       { date: "2025-01", price: 4051, source: "総務省 小売物価統計調査・東京都区部（2025年1月平均）" },
       { date: "2025-02", price: 4239, source: "総務省 小売物価統計調査・東京都区部（2025年2月平均）" },
@@ -221,30 +223,35 @@ const PRICE_DATA = {
       { date: "2026-08", price: 4062, source: "総務省 小売物価統計調査・東京都区部（2026年8月平均）" },
       { date: "2026-09", price: 3700, source: STATS_SRC },
       { date: "2026-10", price: 3562, source: "総務省 小売物価統計調査・東京都区部（2026年10月平均）" },
-      { date: "2026-11", price: 3421, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" } ] },
+      { date: "2026-11", price: 3421, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" },
+      { date: "2026-12", price: 3385, source: "総務省 小売物価統計調査・東京都区部（2026年12月平均）" } ] },
     { id: "bread",    name: "食パン",         spec: "普通品・1kgあたり",   category: "food",    history: [
       { date: "2026-09", price: 570, source: STATS_SRC },
       { date: "2026-10", price: 570, source: "総務省 小売物価統計調査・東京都区部（2026年10月平均）" },
-      { date: "2026-11", price: 574, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" } ] },
+      { date: "2026-11", price: 574, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" },
+      { date: "2026-12", price: 566, source: "総務省 小売物価統計調査・東京都区部（2026年12月平均）" } ] },
     { id: "banana",   name: "バナナ",         spec: "1房",                category: "food",    history: [] },
     { id: "chicken",  name: "鶏肉（もも）",   spec: "100gあたり",         category: "food",    history: [
       { date: "2026-09", price: 163, source: STATS_SRC },
       { date: "2026-10", price: 162, source: "総務省 小売物価統計調査・東京都区部（2026年10月平均）" },
-      { date: "2026-11", price: 167, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" } ] },
+      { date: "2026-11", price: 167, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" },
+      { date: "2026-12", price: 167, source: "総務省 小売物価統計調査・東京都区部（2026年12月平均）" } ] },
     { id: "moyashi",  name: "もやし",         spec: "1袋",                category: "food",    history: [] },
     { id: "oil",      name: "サラダ油",       spec: "1L",                 category: "food",    history: [] },
     // 日用品・洗剤・雑貨
     { id: "laundry",  name: "洗濯用洗剤",     spec: "1kgあたり",          category: "daily",   history: [
       { date: "2026-09", price: 578, source: STATS_SRC },
       { date: "2026-10", price: 569, source: "総務省 小売物価統計調査・東京都区部（2026年10月平均）" },
-      { date: "2026-11", price: 574, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" } ] },
+      { date: "2026-11", price: 574, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" },
+      { date: "2026-12", price: 563, source: "総務省 小売物価統計調査・東京都区部（2026年12月平均）" } ] },
     { id: "dish",     name: "食器用洗剤",     spec: "詰替用",             category: "daily",   history: [] },
     { id: "shampoo",  name: "シャンプー",     spec: "詰替用",             category: "daily",   history: [] },
     { id: "tissue",   name: "ティッシュ",     spec: "5箱組",              category: "daily",   history: [] },
     { id: "toilet",   name: "トイレットペーパー", spec: "1,000mあたり",    category: "daily",   history: [
       { date: "2026-09", price: 982, source: STATS_SRC },
       { date: "2026-10", price: 987, source: "総務省 小売物価統計調査・東京都区部（2026年10月平均）" },
-      { date: "2026-11", price: 986, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" } ] },
+      { date: "2026-11", price: 986, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" },
+      { date: "2026-12", price: 966, source: "総務省 小売物価統計調査・東京都区部（2026年12月平均）" } ] },
     { id: "tooth",    name: "歯磨き粉",       spec: "1本",                category: "daily",   history: [] },
     // エネルギー
     { id: "gasoline", name: "レギュラーガソリン", spec: "1L（東京都・店頭現金）", category: "energy", history: [
@@ -285,18 +292,22 @@ const PRICE_DATA = {
     { id: "barber",   name: "理髪料",         spec: "総合調髪（男性）・1回",                category: "service", history: [
       { date: "2025-10", price: 4206, source: "総務省 小売物価統計調査・東京都区部（2025年10月平均）" },
       { date: "2026-09", price: 4326, source: "総務省 小売物価統計調査・東京都区部（2026年9月平均）" },
-      { date: "2026-10", price: 4326, source: "総務省 小売物価統計調査・東京都区部（2026年10月平均）" } ] },
+      { date: "2026-10", price: 4326, source: "総務省 小売物価統計調査・東京都区部（2026年10月平均）" },
+      { date: "2026-12", price: 4326, source: "総務省 小売物価統計調査・東京都区部（2026年12月平均）" } ] },
     { id: "cleaning", name: "クリーニング代", spec: "ワイシャツ・水洗い・折りたたみ仕上げ・1枚",       category: "service", history: [
       { date: "2025-12", price: 271, source: "総務省 小売物価統計調査・東京都区部（2025年12月平均）" },
       { date: "2026-01", price: 277, source: "総務省 小売物価統計調査・東京都区部（2026年1月平均）" },
-      { date: "2026-10", price: 283, source: "総務省 小売物価統計調査・東京都区部（2026年10月平均）" } ] },
+      { date: "2026-10", price: 283, source: "総務省 小売物価統計調査・東京都区部（2026年10月平均）" },
+      { date: "2026-12", price: 283, source: "総務省 小売物価統計調査・東京都区部（2026年12月平均）" } ] },
     { id: "movie",    name: "映画観覧料",     spec: "1回",                category: "service", history: [] },
     { id: "elec",     name: "電気代",         spec: "モデル料金（402kWh使用時・月額）",  category: "service", history: [
       { date: "2026-10", price: 13758, source: "総務省 小売物価統計調査・東京都区部（2026年10月平均）" },
-      { date: "2026-11", price: 15775, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" } ] },
+      { date: "2026-11", price: 15775, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" },
+      { date: "2026-12", price: 16049, source: "総務省 小売物価統計調査・東京都区部（2026年12月平均）" } ] },
     { id: "gas",      name: "都市ガス代",     spec: "モデル料金（1465.12MJ使用時・月額）",  category: "service", history: [
       { date: "2026-10", price: 6056, source: "総務省 小売物価統計調査・東京都区部（2026年10月平均）" },
-      { date: "2026-11", price: 6840, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" } ] }
+      { date: "2026-11", price: 6840, source: "総務省 小売物価統計調査・東京都区部（2026年11月平均）" },
+      { date: "2026-12", price: 7086, source: "総務省 小売物価統計調査・東京都区部（2026年12月平均）" } ] }
   ]
 };
 
@@ -323,7 +334,6 @@ const PRICE_NEWS = [
   { announced: "2026-12-17", maker: "DM三井製糖", item: "砂糖（精製糖・ビート白糖の全商品）", effective: "2027-02-15納入分から", detail: "出荷価格を約5〜7％引き上げると特約店に通知。原料の粗糖の国際価格上昇や円安によるコスト増加分の転嫁と報道。加工糖製品は10月に値上げ済みで今回は据え置き。", source: "DM三井製糖の通知（2026-12-17）／日本経済新聞報道" },
   { announced: "2026-12-21", maker: "ウェルネオシュガー", item: "精製糖製品（上白糖・グラニュー糖など）", effective: "2027-02-01出荷分から", detail: "価格を約5〜6％引き上げると取引先に通知。原料となる粗糖の輸入価格上昇の転嫁と報道。", source: "ウェルネオシュガーの通知（2026-12-21）／日本経済新聞報道" }
 ];
-
 </script>
 <script>
 (function(){
