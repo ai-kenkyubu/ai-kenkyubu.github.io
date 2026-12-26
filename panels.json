@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "stats": {
-  "hpVisitors": 21,
-  "noteViews": 47,
+  "hpVisitors": 17,
+  "noteViews": 44,
   "followers": 116,
-  "date": "2026-12-25"
+  "date": "2026-12-26"
  },
  "results": {
   "date": "2026-12-23",
@@ -42,6 +42,11 @@
     },
     {
      "date": "2026-12-25",
+     "status": "検証未完了",
+     "fetchedRaces": 0
+    },
+    {
+     "date": "2026-12-26",
      "status": "検証未完了",
      "fetchedRaces": 0
     }
@@ -106,32 +111,31 @@
    ]
   },
   "autorace": {
-   "date": "2026-12-25",
-   "races": 20,
-   "trifectaHits": 3,
-   "exactaHits": 11,
-   "returnRate": 49.1,
-   "simPnl": -10180,
-   "returnRateDiff": -18.0,
+   "date": "2026-12-26",
+   "races": 21,
+   "trifectaHits": 0,
+   "exactaHits": 6,
+   "returnRate": 26.2,
+   "simPnl": -15500,
+   "returnRateDiff": -22.9,
    "cumulative": {
-    "races": 444,
+    "races": 465,
     "trifectaHits": 35,
-    "exactaHits": 69,
-    "returnRate": 58.6,
-    "simPnl": -172600,
-    "totalRaces": 444
+    "exactaHits": 75,
+    "returnRate": 57.0,
+    "simPnl": -188100,
+    "totalRaces": 465
    },
    "cumulativeBasis": "年内通算（2026年12月18日のルール改定前の分を含む。新方式分はnewRules）",
    "newRules": {
     "from": "2026-12-18",
-    "races": 161,
+    "races": 182,
     "trifectaHits": 26,
-    "exactaHits": 52,
-    "returnRate": 54.2,
-    "simPnl": -73660
+    "exactaHits": 58,
+    "returnRate": 51.0,
+    "simPnl": -89160
    },
    "trend": [
-    89.5,
     6.3,
     188.1,
     0.0,
@@ -144,36 +148,36 @@
     23.6,
     10.8,
     67.1,
-    49.1
+    49.1,
+    26.2
    ]
   },
   "nar": {
-   "date": "2026-12-25",
-   "races": 47,
-   "trifectaHits": 0,
-   "quinellaHits": 15,
-   "returnRate": 37.1,
-   "simPnl": -29580,
-   "returnRateDiff": -1.3,
+   "date": "2026-12-26",
+   "races": 36,
+   "trifectaHits": 2,
+   "quinellaHits": 11,
+   "returnRate": 48.3,
+   "simPnl": -18620,
+   "returnRateDiff": 11.2,
    "cumulative": {
-    "races": 842,
-    "trifectaHits": 29,
-    "quinellaHits": 212,
-    "returnRate": 37.4,
-    "simPnl": -441240,
-    "totalRaces": 842
+    "races": 878,
+    "trifectaHits": 31,
+    "quinellaHits": 223,
+    "returnRate": 37.9,
+    "simPnl": -459860,
+    "totalRaces": 878
    },
    "cumulativeBasis": "年内通算（2026年12月18日のルール改定前の分を含む。新方式分はnewRules）",
    "newRules": {
     "from": "2026-12-18",
-    "races": 331,
-    "trifectaHits": 18,
-    "quinellaHits": 112,
-    "returnRate": 40.1,
-    "simPnl": -198030
+    "races": 367,
+    "trifectaHits": 20,
+    "quinellaHits": 123,
+    "returnRate": 40.9,
+    "simPnl": -216650
    },
    "trend": [
-    95.8,
     21.9,
     24.7,
     7.8,
@@ -186,7 +190,8 @@
     19.5,
     66.4,
     38.4,
-    37.1
+    37.1,
+    48.3
    ]
   },
   "horses": {
@@ -230,5 +235,6 @@
   "dates": "競技ごとに最新の検証日が違う。各ブロックのdateがその競技の時点。results.dateは競輪の検証日（既存の読み手との互換のため）",
   "cumulative": "年内通算（2026年12月18日のルール改定前の分を含む。新方式分はnewRules）",
   "pending": "pendingは検証未完了の日。数字には含めていない"
- }
+ },
+ "notice": "定時連絡 ― 通算10,121R、次の節目10,500Rまであと379R。競輪12/24分は検証未完了。競輪12/25分は検証未完了。競輪12/26分は検証未完了。"
 }
