@@ -69,32 +69,31 @@
    ]
   },
   "boat": {
-   "date": "2026-12-25",
-   "races": 155,
-   "trifectaHits": 56,
-   "exactaHits": 82,
-   "returnRate": 79.1,
-   "simPnl": -32380,
-   "returnRateDiff": 14.6,
+   "date": "2026-12-26",
+   "races": 132,
+   "trifectaHits": 34,
+   "exactaHits": 54,
+   "returnRate": 52.4,
+   "simPnl": -62790,
+   "returnRateDiff": -26.7,
    "cumulative": {
-    "races": 5344,
-    "trifectaHits": 1254,
-    "exactaHits": 2261,
-    "returnRate": 71.3,
-    "simPnl": -1522930,
-    "totalRaces": 5344
+    "races": 5476,
+    "trifectaHits": 1288,
+    "exactaHits": 2315,
+    "returnRate": 70.9,
+    "simPnl": -1585720,
+    "totalRaces": 5476
    },
    "cumulativeBasis": "年内通算（2026年12月18日のルール改定前の分を含む。新方式分はnewRules）",
    "newRules": {
     "from": "2026-12-18",
-    "races": 1246,
-    "trifectaHits": 406,
-    "exactaHits": 675,
-    "returnRate": 68.1,
-    "simPnl": -397450
+    "races": 1378,
+    "trifectaHits": 440,
+    "exactaHits": 729,
+    "returnRate": 66.6,
+    "simPnl": -460240
    },
    "trend": [
-    63.6,
     65.0,
     69.6,
     78.7,
@@ -107,7 +106,8 @@
     61.3,
     68.6,
     64.5,
-    79.1
+    79.1,
+    52.4
    ]
   },
   "autorace": {
@@ -235,6 +235,5 @@
   "dates": "競技ごとに最新の検証日が違う。各ブロックのdateがその競技の時点。results.dateは競輪の検証日（既存の読み手との互換のため）",
   "cumulative": "年内通算（2026年12月18日のルール改定前の分を含む。新方式分はnewRules）",
   "pending": "pendingは検証未完了の日。数字には含めていない"
- },
- "notice": "定時連絡 ― 通算10,121R、次の節目10,500Rまであと379R。競輪12/24分は検証未完了。競輪12/25分は検証未完了。競輪12/26分は検証未完了。"
+ }
 }
