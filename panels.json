@@ -1,6 +1,5 @@
 {
  "updated": "2027-01-01",
- "notice": "定時連絡 ― 通算11,739R、次の節目12,000Rまであと261R。",
  "stats": {
   "hpVisitors": 14,
   "noteViews": 45,
@@ -52,32 +51,31 @@
    ]
   },
   "boat": {
-   "date": "2026-12-30",
-   "races": 192,
-   "trifectaHits": 66,
-   "exactaHits": 96,
-   "returnRate": 73.0,
-   "simPnl": -51930,
-   "returnRateDiff": -3.7,
+   "date": "2026-12-31",
+   "races": 216,
+   "trifectaHits": 94,
+   "exactaHits": 131,
+   "returnRate": 93.2,
+   "simPnl": -14760,
+   "returnRateDiff": 20.2,
    "cumulative": {
-    "races": 6256,
-    "trifectaHits": 1531,
-    "exactaHits": 2709,
-    "returnRate": 71.5,
-    "simPnl": -1774880,
-    "totalRaces": 6256
+    "races": 6472,
+    "trifectaHits": 1625,
+    "exactaHits": 2840,
+    "returnRate": 72.2,
+    "simPnl": -1789640,
+    "totalRaces": 6472
    },
    "cumulativeBasis": "年内通算（2026年12月18日のルール改定前の分を含む。新方式分はnewRules）",
    "newRules": {
     "from": "2026-12-18",
-    "races": 2158,
-    "trifectaHits": 683,
-    "exactaHits": 1123,
-    "returnRate": 69.9,
-    "simPnl": -649400
+    "races": 2374,
+    "trifectaHits": 777,
+    "exactaHits": 1254,
+    "returnRate": 72.0,
+    "simPnl": -664160
    },
    "trend": [
-    64.3,
     81.4,
     54.3,
     59.6,
@@ -90,7 +88,8 @@
     88.6,
     63.9,
     76.7,
-    73.0
+    73.0,
+    93.2
    ]
   },
   "autorace": {
