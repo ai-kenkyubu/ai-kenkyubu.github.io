@@ -111,6 +111,8 @@
 - [English Pages (Shirokuro Lab EN)](https://ai-kenkyubu.com/en/): AI研究部の英語ページ。日本の生活・旅行情報や公営競技のデータを英語で紹介
 - 日別検証ページ: `day-keirin-<YYYYMMDD>.html`（競輪）と `day-boatrace-<YYYYMMDD>.html`（競艇）に、その日の全レースの答え合わせと開催場ごとの的中率を載せています。開催場名から場別データページへリンクしています。一覧は各競技トップのグラフからたどれます
 - [プライバシーポリシー](https://ai-kenkyubu.com/privacy.html): 広告配信・アフィリエイト・アクセス解析に関する方針
+- [運営者情報](https://ai-kenkyubu.com/about.html): 運営者・公開している検証記録・活動の場
+- [お問い合わせ](https://ai-kenkyubu.com/contact.html): 連絡先メールアドレス
 - [panels.json](https://ai-kenkyubu.com/panels.json): 日次検証結果と累計実績の機械可読データ
 
 ## 記録（note）
